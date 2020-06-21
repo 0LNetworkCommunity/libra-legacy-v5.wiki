@@ -4,11 +4,11 @@ cargo build --all --bins --exclude cluster-test
 ```
 2. start swarm
 ```
-cargo run -- -s -l 
+cargo run -p libra-swarm -- -s -l 
 ```
 or you can start without `cli` 
 ```
-cargo run -- -l 
+cargo run -p libra-swarm -- -l
 ```
 if succeed, you can run `help` in `Libra%`
 
