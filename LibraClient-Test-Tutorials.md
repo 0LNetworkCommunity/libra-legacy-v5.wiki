@@ -2,6 +2,13 @@
 ```
 cargo build --all --bins --exclude cluster-test
 ```
+
+Build the Move stdlib
+```
+cd language/stdlib
+cargo run --release
+```
+
 2. start swarm
 ```
 cargo run -p libra-swarm -- -s -l 
