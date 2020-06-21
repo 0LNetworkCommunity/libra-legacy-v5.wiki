@@ -19,7 +19,8 @@ cargo run -p libra-swarm -- -l
 ```
 if succeed, you can run `help` in `Libra%`
 
-3 create test accounts
+3. create test accounts
+
 For testing we want to mock 2 accounts, and a transfer between them, before doing the redeem function.
 
 ```
