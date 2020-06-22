@@ -35,6 +35,7 @@ Different than Cargo. New test are not automatically discovered on test runs. Yo
 #### using custom transaction scripts in your e2e tests.
 
 [WARNING There's some seriously tedious set up involved here.]
+
 Create a new .move file and place your script in language/stdlib/src/transaction-scripts
 Then you must MAP the name of that FILENAME to a module name, for the rust test runner in e2e. There are THREE places in this file your module needs to be included.
 /Users/lucas/code/rust/ol/language/stdlib/src/transaction_scripts.rs
