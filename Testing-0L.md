@@ -4,6 +4,10 @@ Evaluates Move modules. This exists primarily for testing Move Stdlib files. Tes
 Run with:
 
 ``` 
+# build your stdlib files first
+cd language/stdlib
+cargo run -- --no-doc
+# run the tests
 cd language/move-lang/functional-tests
 cargo test [optional: test or directory name]
 ```
@@ -14,6 +18,11 @@ Can test transactions and simulate a network with 10 validators. These tests exi
 
 Run with:
 ```
+# build your stdlib files first
+cd language/stdlib
+cargo run -- --no-doc
+
+# run tests 
 cd language/e2e-tests
 cargo xtest -p language-e2e-tests [optional: test name]
 ```
