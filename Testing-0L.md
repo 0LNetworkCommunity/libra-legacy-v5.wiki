@@ -31,3 +31,53 @@ cargo xtest -p language-e2e-tests [optional: test name]
 
 ## Writing tests:
 Different than Cargo. New test are not automatically discovered on test runs. You must update `e2e-tests/src/tests.rs` with the FILENAME of your test which sits in `e2e-test/src/tests`
+
+#### using custom transaction scripts in your e2e tests.
+There's some tedious set up involved here.
+Create a new .move file and place your script in language/stdlib/src/transaction-scripts
+Then you must MAP the name of that FILENAME to a module name, for the rust test runner in e2e. There are THREE places in this file your module needs to be included.
+/Users/lucas/code/rust/ol/language/stdlib/src/transaction_scripts.rs
+
+This looks like this:
+
+```
+impl fmt::Display for StdlibScript {
+    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+        use StdlibScript::*;
+        write!(
+            f,
+            "{}",
+            match self {
+                AddValidator => "add_validator",
+                AddCurrencyToAccount => "add_currency_to_account", // MODULE NAME => FILENAME.move
+                Burn => "burn",
+```
+
+Then you need to go back to the e2e folder, and create *another* helper file in rust, to be able to execute that Move script in the test runner.
+
+For example:
+
+./language/e2e-tests/src/librablock_setup.rs
+
+```
+pub fn librablock_helper_tx(
+    sender: &Account,
+    new_account: &Account,
+    seq_num: u64,
+) -> SignedTransaction {
+    let mut args: Vec<TransactionArgument> = Vec::new();
+
+    sender.create_signed_txn_with_args(
+        StdlibScript::LibraBlockTestHelper
+            .compiled_bytes()
+            .into_vec(),
+        vec![lbr_type_tag()], // TODO: what is this parameter, and why do we need to pass an lbr type? Fails if removed.
+        args, //TODO: Why does args not match the previous param ty_args in length?
+        seq_num,
+        gas_costs::TXN_RESERVED * 3,
+        0,
+        LBR_NAME.to_owned(),
+    )
+}
+
+```
