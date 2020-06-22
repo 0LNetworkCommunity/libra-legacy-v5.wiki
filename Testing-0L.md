@@ -1,0 +1,16 @@
+# functional tests
+Evaluates move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform system level checks.
+
+Run with 
+cd language/move-lang/functional-tests
+cargo test [optional: test or directory name]
+
+
+# e2e tests
+Can test transactions and simulate a network with 10 validators. These tests exist primarily to check system properties by submitting transactions. Tests are written in Rust
+
+Run with:
+cd language/e2e-tests
+cargo xtest -p language-e2e-tests [optional: test name]
+
+
