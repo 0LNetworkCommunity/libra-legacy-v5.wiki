@@ -26,7 +26,7 @@ cargo run -- --no-doc
 
 # run tests 
 cd language/e2e-tests
-cargo xtest -p language-e2e-tests [optional: test name]
+cargo xtest -p language-e2e-tests [optional: test name, eg txn_fees_new_check_distribute_gas ]
 ```
 
 ## Writing tests:
