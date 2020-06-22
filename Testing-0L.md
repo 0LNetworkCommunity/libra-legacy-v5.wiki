@@ -27,4 +27,5 @@ cd language/e2e-tests
 cargo xtest -p language-e2e-tests [optional: test name]
 ```
 
-
+Writing tests:
+Different than Cargo. New test are not automatically discovered on test runs. You must update `e2e-tests/src/tests.rs` with the FILENAME of your test which sits in `e2e-test/src/tests`
