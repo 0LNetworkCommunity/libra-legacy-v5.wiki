@@ -11,7 +11,7 @@ cargo run --release
 
 2. start swarm
 ```
-cargo run -p libra-swarm -- -s -l 
+cargo run -p libra-swarm -- -s -l -c=`~/code`
 ```
 or you can start without `cli` 
 ```
