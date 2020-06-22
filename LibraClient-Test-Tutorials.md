@@ -10,13 +10,23 @@ cargo run --release
 ```
 
 2. start swarm
-```
-cargo run -p libra-swarm -- -s -l -c=`~/code`
-```
-or you can start without `cli` 
+
 ```
 cargo run -p libra-swarm -- -l
 ```
+You must now start a CLI. To do so in a separate process:
+````
+cd /testsuite/cli/
+cargo run -u=[localhost path of the libra-swarm above]
+
+```
+or you can start with `cli`, with the -s arg
+
+```
+cargo run -p libra-swarm -- -s -l
+```
+
+
 if succeed, you can run `help` in `Libra%`
 
 3. create test accounts
