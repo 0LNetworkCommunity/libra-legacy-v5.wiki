@@ -1,6 +1,8 @@
 # functional tests
 Evaluates Move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform basic system level checks.
 
+Notable exceptions: any test that requires a system level information that is not included in the basic checks, needs to be tested with e2e. E.g. If you need information about the validator-set from blockmetadata. This will not be available in functional-tests, because there is only a "faked" VM with state inserted, and that state does not include validator-sets (as of Jun 20 2020).
+
 Run with:
 
 ``` 
