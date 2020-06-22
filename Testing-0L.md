@@ -1,5 +1,5 @@
 # functional tests
-Evaluates move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform system level checks.
+Evaluates Move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform system level checks.
 
 Run with:
 
