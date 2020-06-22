@@ -14,13 +14,13 @@ cargo run --release
 ```
 cargo run -p libra-swarm -- -l
 ```
-You must now start a CLI. To do so in a separate process:
-````
-cd /testsuite/cli/
-cargo run -u=[localhost path of the libra-swarm above]
-
+You must now start a CLI. To do so in a separate process follow the instuctions in the output above. Something like: 
 ```
-or you can start with `cli`, with the -s arg
+To run the Libra CLI client in a separate process and connect to the validator nodes you just spawned, use this command:
+	cargo run --bin cli -- -u http://localhost:58729 -m "/var/folders/0s/7kz0td0j5pqffbc143hq52bm0000gn/T/bbf65f7785477a9bcaf607d35b6a3902/mint.key" --waypoint 0:97adc65e0b34449658b7301c9d5f3574b308de
+```
+
+or you can start libra-swarm with a shell, with the -s arg
 
 ```
 cargo run -p libra-swarm -- -s -l
