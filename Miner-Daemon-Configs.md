@@ -1,0 +1,72 @@
+# Running ol-miner as a service, and restart on fail.
+Note: This guide was written for Ubuntu.
+
+Assuming you have set up your environment correctly: apt-get build-essentials lib-gmp 
+
+systemd, is a linux utility for managing long running services on linux. The miner is a long running service.
+
+note: there are different file paths. (TODO: this could be simplified)
+/user/root/libra/ol-miner: contains the source code
+/user/root/libra/target/release: will contain the build on successful output
+/blocks/: will contain the json files of the blocks.
+
+### build ol-miner files
+If the build fails, you likely haven't configured your service with the proper dependencies.
+-- you're likely getting a cc linker error, (build-essentials package)
+-- or lgmp not found, (libgmp).
+
+build the ol-miner executable. NOTE, by default the targets will be one level up in your path in /libra/target/release.
+
+````
+cargo build --release
+````
+
+## Create the service configurations for Systemd
+cd /lib/systemd/system/
+vim ol-miner.service
+
+```
+[Unit]
+Description=OL Miner Service
+
+[Service]
+# this is where the ol-miner was stored if cargo build was successful. 
+# Note 'start' after ol-miner
+ExecStart=/root/libra/target/release/ol_miner start
+ 
+Restart=on-failure
+RestartSec=10s
+
+StandardOutput=file:/root/miner-logs/output.log # Make sure you CREATE the directory and file for your output.log
+StandardError=file:/root/miner-logs/err.log
+
+[Install]
+WantedBy=multi-user.target
+Alias=ol-miner.service
+```
+
+
+
+### Start the new service
+`systemctl start ol-miner.service`
+
+### Stop the new service
+`systemctl stop ol-miner.service`
+
+### Enable the new service to start on boot
+`systemctl enable ol-miner.service`
+
+### Check status of the new service
+`systemctl status ol-miner.service`
+if you have been successful when you run you will see:
+● ol-miner.service - OL Miner Service
+   Loaded: loaded (/lib/systemd/system/ol-miner.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2020-06-23 16:06:38 UTC; 10min ago
+ Main PID: 15499 (ol_miner)
+    Tasks: 1 (limit: 4915)
+   CGroup: /system.slice/ol-miner.service
+           └─15499 /root/libra/target/release/ol_miner start
+
+
+### When you update the file. *service
+`systemctl reload ol-miner.service`
