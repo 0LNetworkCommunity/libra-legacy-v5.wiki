@@ -8,7 +8,7 @@ systemd, is a linux utility for managing long running services on linux. The min
 note: there are different file paths. (TODO: this could be simplified)
 
 - /user/root/libra/ol-miner: contains the source code
-- /user/root/libra/target/release: will contain the build on successful output
+- /user/root/libra/ol-miner/target/release: will contain the build on successful output
 - /blocks/: will contain the json files of the blocks.
 
 ### build ol-miner files
@@ -18,10 +18,10 @@ If the build fails, you likely haven't configured your service with the proper d
 - `cc linker error`, (`sudo apt-get install -y build-essentials`)
 - `lgmp not found`, (`sudo apt-get install -y libgmp-dev`)
 
-build the ol-miner executable. NOTE, by default the targets will be one level up in your path in /libra/target/release.
+build the ol-miner executable. NOTE, if you don't include `--target-dir ./` by default the targets will be one level up in your path in /libra/target/release.
 
 ````
-cargo build --release
+cargo build --release --target-dir ./
 ````
 
 ## Create the service configurations for Systemd
