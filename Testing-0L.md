@@ -89,9 +89,16 @@ pub fn librablock_helper_tx(
 
 ```
 
-Finally you need to export this module in e2e-tests/src/lib.rs
+Next, you need to export this module in e2e-tests/src/lib.rs
 
 ```
 pub mod librablock_setup;
 pub mod txfee_setup;
+```
+
+Finally, cargo needs to be able to recognize that your test is actually a test. Add the name of your test file to e2e-tests/src/tests.rs
+
+```
+mod librablock_test;
+mod transaction_fees_new;
 ```
