@@ -43,7 +43,7 @@ Then you must MAP the name of that FILENAME to a module name, for the rust test 
 
 NOTE: Whenever you change transaction-scripts, there are multiple places you need to change. If you remove, or comment out a transaction script, you also need to chase down the mappings and remove them.
 
-/Users/lucas/code/rust/ol/language/stdlib/src/transaction_scripts.rs
+./language/stdlib/src/transaction_scripts.rs
 
 This looks like this:
 
@@ -89,7 +89,7 @@ pub fn librablock_helper_tx(
 
 ```
 
-Finally you need to export this module in e2e-tests/src
+Finally you need to export this module in e2e-tests/src/lib.rs
 
 ```
 pub mod librablock_setup;
