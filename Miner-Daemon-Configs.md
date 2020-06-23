@@ -35,7 +35,7 @@ Description=OL Miner Service
 [Service]
 # this is where the ol-miner was stored if cargo build was successful. 
 # Note 'start' after ol-miner
-ExecStart=/root/libra/target/release/ol_miner start
+ExecStart=/root/libra/release/ol_miner start
  
 Restart=always
 RestartSec=10s
