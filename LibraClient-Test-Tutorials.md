@@ -12,7 +12,7 @@ cargo run --release
 2. start swarm
 
 ```
-cargo run -p libra-swarm -- -l
+RUST_LOG="debug" cargo run -p libra-swarm -- -l
 ```
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
 
