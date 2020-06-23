@@ -37,7 +37,7 @@ Description=OL Miner Service
 # Note 'start' after ol-miner
 ExecStart=/root/libra/target/release/ol_miner start
  
-Restart=on-failure
+Restart=always
 RestartSec=10s
 
 StandardOutput=file:/root/miner-logs/output.log # Make sure you CREATE the directory and file for your output.log
