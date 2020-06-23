@@ -1,12 +1,12 @@
 # functional tests
 Evaluates Move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform basic system level checks.
 
-Notable exceptions: any test that requires a system level information that is not included in the basic checks, needs to be tested with e2e. E.g. If you need information about the validator-set from blockmetadata. This will not be available in functional-tests, because there is only a "faked" VM with state inserted, and that state does not include validator-sets (as of Jun 20 2020).
+Notable exceptions: any test that requires a system level information that is not included in the basic checks, needs to be tested with e2e. This is because the executor in the functional test framework does not run consensus protocols (e.g. voting, validator management, etc). The framework also only keeps shallow copies of related information (i.e. simulated number of validators is 10 by default, even though none of them actually exist to vote on blocks). This test framework is described in [this article from Libra blog](https://libra.org/en-US/blog/how-to-use-the-end-to-end-tests-framework-in-move/) (despite the poor naming convention, the article describes functional tests). E.g. If you need information about the validator-set from blockmetadata. This will not be available in functional-tests, because there is only a "faked" VM with state inserted, and that state does not include validator-sets (as of Jun 20 2020).
 
 Run with:
 
 ``` 
-# build your stdlib files first
+# build your stdlib files first. this must be done only when modules or files in stdlib are updated
 cd language/stdlib
 cargo run -- --no-doc
 # run the tests
