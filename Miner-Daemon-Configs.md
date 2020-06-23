@@ -74,4 +74,4 @@ if you have been successful when you run you will see:
 ```
 
 ### When you update the file. *service
-`systemctl reload ol-miner.service`
+`systemctl daemon-reload`
