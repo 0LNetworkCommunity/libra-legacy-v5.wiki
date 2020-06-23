@@ -14,7 +14,7 @@ cargo run --release
 ```
 cargo run -p libra-swarm -- -l
 ```
-You must now start a CLI. To do so in a separate process follow the instuctions in the output above. Something like: 
+You must now start a CLI. To do so in a separate process follow the instructions in the output above. Something like: 
 
 To run the Libra CLI client in a separate process and connect to the validator nodes you just spawned, use this command:
 
