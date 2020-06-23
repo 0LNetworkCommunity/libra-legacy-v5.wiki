@@ -6,7 +6,7 @@ cargo build --all --bins --exclude cluster-test
 Build the Move stdlib
 ```
 cd language/stdlib
-cargo run [Optional: --release]
+cargo run --release
 ```
 
 2. start swarm
