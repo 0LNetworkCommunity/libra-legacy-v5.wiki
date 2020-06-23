@@ -75,3 +75,8 @@ if you have been successful when you run you will see:
 
 ### When you update the file. *service
 `systemctl daemon-reload`
+
+### see systemd logs
+https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
+`journalctl -ex # with explanations and go to end of file`
+
