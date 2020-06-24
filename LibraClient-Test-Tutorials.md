@@ -50,14 +50,7 @@ libra% a c
 INFO 2020-06-21 02:26:55 testsuite/cli/src/libra_client.rs:268 Verified version change to: 236
 Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
 ```
-4. send a transfer transaction
-```
-libra% t 0 1 10 GAS
->> Transferring
-"peer_to_peer_with_metadata.mv"
-Transaction submitted to validator
-To query for transaction status, run: query txn_acc_seq 0 0 <fetch_events=true|false>
-```
+
 5. Send Vdf proof.
 The values that are needed for a correct proof execution are (in Move):
 ```
