@@ -51,7 +51,7 @@ INFO 2020-06-21 02:26:55 testsuite/cli/src/libra_client.rs:268 Verified version 
 Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
 ```
 
-5. Send Vdf proof.
+4. Send Vdf proof.
 The values that are needed for a correct proof execution are (in Move):
 ```
 let difficulty = 100;
