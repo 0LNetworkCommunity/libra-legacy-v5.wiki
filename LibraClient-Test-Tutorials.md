@@ -9,10 +9,13 @@ cd language/stdlib
 cargo run --release
 ```
 
-2. start swarm
+2. start swarm with `libra-swarm`
+
+-  from root path enable rust debugging and 
+- note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
 ```
-RUST_LOG="debug" cargo run -p libra-swarm -- -l
+RUST_LOG="debug" cargo run -p libra-swarm -- -l -c ./0_dev_config
 ```
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
 
