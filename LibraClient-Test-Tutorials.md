@@ -17,6 +17,8 @@ cargo run --release
 ```
 RUST_LOG="debug" cargo run -p libra-swarm -- -l -c ./0_dev_config
 ```
+## Connect a client
+
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
 
 To run the Libra CLI client in a separate process and connect to the validator nodes you just spawned, use this command:
