@@ -1,4 +1,4 @@
-1. build the project
+# 1. build the project
 ```
 cargo build --all --bins --exclude cluster-test
 ```
@@ -9,7 +9,7 @@ cd language/stdlib
 cargo run --release
 ```
 
-2. start swarm with `libra-swarm`
+# 2. start swarm with `libra-swarm`
 
 -  from root path enable rust debugging and 
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
@@ -35,7 +35,7 @@ cargo run -p libra-swarm -- -s -l
 
 if succeed, you can run `help` in `Libra%`
 
-3. create test accounts
+# 3. create test accounts
 
 For testing we want to mock 2 accounts, and a transfer between them, before doing the redeem function.
 
@@ -54,7 +54,7 @@ INFO 2020-06-21 02:26:55 testsuite/cli/src/libra_client.rs:268 Verified version 
 Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
 ```
 
-4. Send Vdf proof.
+#4. Send VDF proof.
 The values that are needed for a correct proof execution are (in Move):
 
 - difficulty: how many iterations (proxy for time) the proof runs for (e.g. 100)
