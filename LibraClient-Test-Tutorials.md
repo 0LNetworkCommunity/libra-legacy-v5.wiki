@@ -1,4 +1,6 @@
 # 1. build the project
+
+## DON'T SKIP THIS STEP, COMPILE WILL TAKE 1+ HRS IF YOU DO
 ```
 cargo build --all --bins --exclude cluster-test
 ```
