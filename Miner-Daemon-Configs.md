@@ -33,14 +33,15 @@ vim ol-miner.service
 Description=OL Miner Service
 
 [Service]
-# this is where the ol-miner was stored if cargo build was successful. 
+# This is where the ol-miner was stored if cargo build was successful. Double check, otherwise systemd will fail without error if it can't find executable.
 # Note 'start' after ol-miner
-ExecStart=/root/libra/release/ol_miner start
+ExecStart=/root/libra/ol-miner/release/ol_miner start
  
 Restart=always
 RestartSec=10s
 
-StandardOutput=file:/root/miner-logs/output.log # Make sure you CREATE the directory and file for your output.log
+# Make sure you CREATE the directory and file for your output.log
+StandardOutput=file:/root/miner-logs/output.log 
 StandardError=file:/root/miner-logs/err.log
 
 [Install]
