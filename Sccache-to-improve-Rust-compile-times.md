@@ -1,5 +1,7 @@
 # Sccache
 
+WARNING: LG isn't getting any "cache hits" by following steps below.
+
 [Sccache](https://github.com/mozilla/sccache) is intended for CI use cases for projects with many workspaces (crates not included in same path). It DOES seem sccache works for the first time you build a large project  (which is one problem we are having.)
 It's not useful for iterative development.
 
