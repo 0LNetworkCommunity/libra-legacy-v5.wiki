@@ -26,7 +26,8 @@ cargo run -- --no-doc
 
 # run tests 
 cd language/e2e-tests
-cargo xtest -p language-e2e-tests [optional: test name, eg txn_fees_new_check_distribute_gas ]
+# use xtext custom cargo task with package language-e2e-tests, matching tests by keyword "ol"
+cargo xtest -p language-e2e-tests ol
 ```
 
 ## Writing tests:
