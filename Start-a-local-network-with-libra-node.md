@@ -27,7 +27,7 @@ You can now connect to this node in another terminal with these parameters:
 Note: if you regenerate the files in 0_dev_config, you should update this string (and this wiki please).
 
 ```
-cargo run -p cli -- -u http://localhost:58729 -m "0_dev_config/mint.key" --waypoint 0:97adc65e0b34449658b7301c9d5f3574b308de
+cargo run -p cli -- -u http://localhost:63845 -m "0_dev_config/mint.key" --waypoint 0:8859e663dfc13a44d2b67b11bfa4bf7679c61691de5fb0c483c4874b4edae35b
 ```
 
 ## Generate new config files
