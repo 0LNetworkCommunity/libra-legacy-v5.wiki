@@ -39,7 +39,7 @@ Step 1:
 Generate config files with the test helper, libra-swarm. Us `cargo run` with -c  <path_to_save_configs> so that it outputs the config files from swarm for saving.
 
 ```
-in project root
+#in project root
 cargo run -p libra-swarm -- -l -c ./0_dev_configs/temp
 ```
 This will create files in 0_dev_configs/temp. Now move the ones we care about one level up and delete /temp/
