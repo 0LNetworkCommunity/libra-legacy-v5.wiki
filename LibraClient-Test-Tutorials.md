@@ -44,18 +44,28 @@ if succeed, you can run `help` in `Libra%`
 For testing we want to mock 2 accounts, and a transfer between them, before doing the redeem function.
 
 ```
-libra% a c
+#create account LOCALLY. No on-chain state is created with this operation. The account will not exist if queried, or tx submitted on behalf of.
+libra% account create
 >> Creating/retrieving next account from wallet
 INFO 2020-06-21 02:26:36 testsuite/cli/src/libra_client.rs:268 Verified version change to: 187
 Created/retrieved account #0 address c497c9396932b9fa9e5b57bcd86e5150
-libra% a m 0 100 GAS
+
+#mint to account and create on-chain state.
+libra% account mint 0 100 GAS
 >> Minting coins
 "mint.mv"
 Mint request submitted
-libra% a c
+
+#query the balance
+libra% query balance 0
 >> Creating/retrieving next account from wallet
 INFO 2020-06-21 02:26:55 testsuite/cli/src/libra_client.rs:268 Verified version change to: 236
 Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
+
+#save a mnemonic file
+libra% account write ./my.mnemonic
+
+
 ```
 
 #4. Send VDF proof.
