@@ -1,6 +1,6 @@
 We have shared configs for starting a libra-node network that is always the same. See  `./0_dev_config/` in the repo. 
 
-NOTE: YOU MUST GENERATE A NEW GENESIS.BLOB IF YOU ARE CHANGING MOVE CODE and using this to test interactively.
+NOTE: YOU MUST GENERATE A NEW GENESIS.BLOB IF YOU ARE CHANGING MOVE CODE and using this to test interactively. See below.
 
 Step 1 (Optional):
 Build whole project. You may need to do this if the .move code has changed, so that the genesis.blob is correct.
@@ -31,7 +31,7 @@ Note: if you regenerate the files in 0_dev_config, you should update this string
 cargo run -p cli -- -u http://localhost:63845 -m "0_dev_config/mint.key" --waypoint 0:8859e663dfc13a44d2b67b11bfa4bf7679c61691de5fb0c483c4874b4edae35b
 ```
 
-## Generate new config files
+## Generate new genesis.blob and config files
 
 The configs stored in 0_dev_config were generated like this:
 
