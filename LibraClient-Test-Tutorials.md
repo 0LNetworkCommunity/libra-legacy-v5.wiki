@@ -2,7 +2,7 @@
 
 `git checkout miner-tx`
 
-## DON'T SKIP THIS STEP, COMPILE WILL TAKE 1+ HRS IF YOU DO
+## DON'T SKIP THIS STEP, compile could take 1+ hrs if you do.
 ```
 cargo build --all --bins --exclude cluster-test
 ```
