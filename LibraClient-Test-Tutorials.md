@@ -7,7 +7,7 @@
 cargo build --all --bins --exclude cluster-test
 ```
 
-Build the Move stdlib
+Build the Move stdlib NOTE: Unclear this needs to be done if `cargo build --all` ran
 ```
 cd language/stdlib
 cargo run --release
