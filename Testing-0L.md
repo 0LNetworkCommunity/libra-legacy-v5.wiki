@@ -26,7 +26,7 @@ cargo run -- --no-doc
 
 # run tests 
 cd language/e2e-tests
-# use xtext custom cargo task with package language-e2e-tests, matching tests by keyword "ol"
+# use xtest custom cargo task with package language-e2e-tests, matching tests by keyword "ol"
 cargo xtest -p language-e2e-tests ol
 
 # or to see all prints
