@@ -6,7 +6,7 @@ Notable exceptions: any test that requires a system level information that is no
 Run with:
 
 ``` 
-# build your stdlib files first. this must be done only when modules or files in stdlib are updated
+# (optional) If you get errors build your stdlib files first, this *should* happend automatically with cargo test below
 cd language/stdlib
 cargo run -- --no-doc
 # run the tests
