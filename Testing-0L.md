@@ -13,6 +13,10 @@ cargo run -- --no-doc
 cd language/move-lang/functional-tests
 cargo test [optional: test or directory name]
 ```
+### Writing tests
+NOTE: TEST SETUP:  By convention, write 0L tests with a dummy validator, to prevent the slow 0L genesis from happening.
+If you add a "validator", functional tests will NOT, run a new_module Genesis, and will instead place the validators defined in functional tests into a plain genesis. such as in `//! account: vivian, 1000000, 0, validator` If you specifically want to test the genesis creation, remove all "validator" accounts. 
+
 
 
 # e2e tests
