@@ -14,8 +14,8 @@ cd language/move-lang/functional-tests
 cargo test [optional: test or directory name]
 ```
 ### Writing tests
-NOTE: TEST SETUP:  By convention, write 0L tests with a dummy validator, to prevent the slow 0L genesis from happening.
-If you add a "validator", functional tests will NOT, run a new_module Genesis, and will instead place the validators defined in functional tests into a plain genesis. such as in `//! account: vivian, 1000000, 0, validator` If you specifically want to test the genesis creation, remove all "validator" accounts. 
+TEST SETUP: If you add a "validator", functional tests will add only that validator to genesis. By default 0L tests load 3 random validators on genesis. This is slow. So adding a dummy validator will only run the initialize_miners once instead of three times, and speeds up testing..
+`//! account: dummy-prevents-genesis-reload, 100000 ,0, validator`
 
 
 
