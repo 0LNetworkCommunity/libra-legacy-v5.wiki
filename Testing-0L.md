@@ -6,12 +6,16 @@ Notable exceptions: any test that requires a system level information that is no
 Run with:
 
 ``` 
-# (optional) If you get errors build your stdlib files first, this *should* happend automatically with cargo test below
+# (optional) If you get errors build your stdlib files first, this *should* happened automatically with cargo test below
 cd language/stdlib
 cargo run -- --no-doc
 # run the tests
 cd language/move-lang/functional-tests
-cargo test [optional: test or directory name]
+cargo test <optional: keyword for test or directory name>
+
+Tests can be parallelized. If you suspect side-effects. Run with 
+cargo test <keyword> -- --test-threads 1
+
 ```
 ### Writing tests
 TEST SETUP: If you add a "validator", functional tests will add only that validator to genesis. By default 0L tests load 3 random validators on genesis. This is slow. So adding a dummy validator will only run the initialize_miners once instead of three times, and speeds up testing..
