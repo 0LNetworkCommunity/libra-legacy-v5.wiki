@@ -16,10 +16,11 @@ cargo run --release
 # 2. start swarm with `libra-swarm`
 
 -  from root path enable rust debugging and 
+- -n <number of nodes to simulate>
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
 ```
-RUST_LOG="debug" cargo run -p libra-swarm -- -l -c ./0_dev_config
+RUST_LOG="debug" cargo run -p libra-swarm -- -n 4 -l -c ./0_dev_config
 ```
 ## Connect a client
 
