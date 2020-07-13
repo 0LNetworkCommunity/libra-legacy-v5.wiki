@@ -47,10 +47,10 @@ Finally, once the native function is written in rust, you must tell move how and
 
 1. In `language/move-vm/natives/src/lib.rs`, add a line to add `pub mod filename` where `filename` is the name of your rust file which contains the native function.
 2. In `language/move-vm/runtime/src/native_functions.rs`
-  - Import the file you just created at the top with `use move_vm_natives::filename`.
-  - Add an entry to the enum `NativeFunction` with any name you choose such as `NameInEnum`.
-  - In the `resolve` function for `NativeFunction`, add a line in the `match case`: `(&CORE_CODE_ADDRESS, "MoveModuleName", "desired_move_fcn_name") => NameInEnum` where `MoveModuleName` is the module in which the function is to be defined, `desired_move_fcn_name` is the name the function should have in your move module.
-  - In the `dispatch` function for `NativeFunction`, add a line in the `match self`: `Self::NameInEnum => filename::desired_move_fcn_name(ctx, t, v)`. You don't need to define `ctx, t,` or `v` as they represent the rust inputs (context, type vec, arguments).
+   - Import the file you just created at the top with `use move_vm_natives::filename`.
+   - Add an entry to the enum `NativeFunction` with any name you choose such as `NameInEnum`.
+   - In the `resolve` function for `NativeFunction`, add a line in the `match case`: `(&CORE_CODE_ADDRESS, "MoveModuleName", "desired_move_fcn_name") => NameInEnum` where `MoveModuleName` is the module in which the function is to be defined, `desired_move_fcn_name` is the name the function should have in your move module.
+   - In the `dispatch` function for `NativeFunction`, add a line in the `match self`: `Self::NameInEnum => filename::desired_move_fcn_name(ctx, t, v)`. You don't need to define `ctx, t,` or `v` as they represent the rust inputs (context, type vec, arguments).
 
 
 Now your function should work!
