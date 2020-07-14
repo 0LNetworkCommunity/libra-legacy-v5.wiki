@@ -14,6 +14,7 @@ The mapping of prefix is available in this table.
 | ------------- |:-------------:| 
 | 1401     | NodeWeight |
 | 1801     | ReconfigureOL |
+|1901      | Subsidy |
 
 
 ## Issue Code
