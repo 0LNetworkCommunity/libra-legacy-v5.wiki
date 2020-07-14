@@ -1,7 +1,7 @@
 The error codes have four components:
 The file prefix (generally the first character and a counter), index of function (found in file), index of errors in that function, and the error issue code (similar to HTTP). 
 
-For instance: Reconfig there could be a general number e.g 1801 appended by an index for the function like e.g 06 for process_outgoing,  then an index of all errors within that function, e.g. on the second assert "02" So then you could have 880602401 
+For instance: Reconfig there could be a general number e.g 1801 appended by an index for the function like e.g 06 for process_outgoing,  then an index of all errors within that function, e.g. on the second assert "02" So then you could have 8806024010 
 
 ## File Prefix
 The file prefix is based on first character.
@@ -17,4 +17,4 @@ The mapping of prefix is available in this table.
 ## Issue Code
 | Code        | Meaning           | 
 | ------------- |:-------------:| 
-| 401      | Unauthorized - only 0x0 address can execute the function |
+| 4010      | Unauthorized - only 0x0 address can execute the function |
