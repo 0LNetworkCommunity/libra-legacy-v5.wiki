@@ -12,7 +12,9 @@ The mapping of prefix is available in this table.
 
 | Code        | Filename           | 
 | ------------- |:-------------:| 
+| 1401     | NodeWeight |
 | 1801     | ReconfigureOL |
+
 
 ## Issue Code
 | Code        | Meaning           | 
