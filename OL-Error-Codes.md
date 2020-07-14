@@ -4,7 +4,7 @@ The file prefix (generally the first character and a counter), index of function
 For instance: Reconfig there could be a general number e.g 1801 appended by an index for the function like e.g 06 for process_outgoing,  then an index of all errors within that function, e.g. on the second assert "02" So then you could have 180106024010 
 
 ## File Prefix
-The file prefix is based on first character.
+The file prefix is generally based on first character and counter. Alphabet to number conversion: a=01, b=02, ... z=26. The next two digits form the counter, which starts at 0 and is incremented if two files have same first character.
 For example: ReconfigureOL = r(18) + counter(00)
 The prefix would be 1801.
 
