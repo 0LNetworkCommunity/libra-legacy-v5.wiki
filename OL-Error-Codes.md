@@ -1,5 +1,5 @@
 The error codes have four components:
-The file prefix (generally the first character and a counter), index of function (found in file), index of errors in that function, and the error issue code (similar to HTTP). 
+The file prefix (generally the first character and a counter), index of function (found in file), index of assets in that function, and the error issue code (similar to HTTP). 
 
 For instance: Reconfig there could be a general number e.g 1801 appended by an index for the function like e.g 06 for process_outgoing,  then an index of all errors within that function, e.g. on the second assert "02" So then you could have 180106024010 
 
