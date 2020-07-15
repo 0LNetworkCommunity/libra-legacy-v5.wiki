@@ -23,4 +23,5 @@ The mapping of prefix is available in this table.
 ## Issue Code
 | Code        | Meaning           | 
 | ------------- |:-------------:| 
+| 2040     | No content. Eg: the validator is not present |
 | 4010      | Unauthorized - only 0x0 address can execute the function |
