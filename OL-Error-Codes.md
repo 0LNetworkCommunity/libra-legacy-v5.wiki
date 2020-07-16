@@ -15,6 +15,7 @@ The mapping of prefix is available in this table.
 | ------------- |:-------------:| 
 | 1401     | NodeWeight |
 | 1801     | ReconfigureOL |
+| 1802     | Redeem |
 |1901      | Subsidy |
 | 1902     | Stats |
 | 2201     | ValidatorUniverse |
@@ -22,7 +23,8 @@ The mapping of prefix is available in this table.
 
 ## Issue Code
 | Code        | Meaning           | 
-| ------------- |:-------------:| 
-| 2040     | No content. Eg: the validator is not present |
-| 4010      | Unauthorized - only 0x0 address can execute the function |
-| 5120      | Arthematic error |
+| ----------- |:-------------:| 
+| 1010        | Proof Difficulty Mismatch |
+| 2040        | No content. Eg: the validator is not present |
+| 4010        | Unauthorized - only 0x0 address can execute the function |
+| 5120        | Arthematic error |
