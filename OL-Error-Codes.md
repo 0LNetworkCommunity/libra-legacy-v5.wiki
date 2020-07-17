@@ -24,8 +24,10 @@ The mapping of prefix is available in this table.
 ## Issue Code
 | Code        | Meaning           | 
 | ----------- |:-------------:| 
+| 1000        | Invalid input or value |
 | 1010        | Confirmation check mismatch: Expected different value or entity |
 | 1020        | Proof previously submitted |
+| 1021        | Bad proof |
 | 2040        | No content. Eg: the validator is not present |
 | 4010        | Unauthorized - only 0x0 address can execute the function |
 | 5120        | Arithmetic error |
