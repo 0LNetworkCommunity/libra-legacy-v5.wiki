@@ -9,12 +9,18 @@ Run with:
 # (optional) If you get errors build your stdlib files first, this *should* happened automatically with cargo test below
 cd language/stdlib
 cargo run -- --no-doc
+
 # run the tests
+
+
 cd language/move-lang/functional-tests
 cargo test <optional: keyword for test or directory name>
+# e.g. > cargo test 0L
 
 Tests can be parallelized. If you suspect side-effects. Run with 
 cargo test <keyword> -- --test-threads 1
+# e.g. > cargo test 0L -- --test-threads 1
+
 
 ```
 ### Writing tests
