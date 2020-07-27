@@ -20,7 +20,7 @@ cargo run --release
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
 ```
-RUST_LOG="debug" cargo run -p libra-swarm -- -n 4 -l -c ./0_dev_config
+RUST_LOG="debug" cargo run -p libra-swarm -- -n 4 -l -c ./saved_logs
 ```
 ## Connect a client
 
@@ -53,10 +53,7 @@ INFO 2020-06-21 02:26:36 testsuite/cli/src/libra_client.rs:268 Verified version 
 Created/retrieved account #0 address c497c9396932b9fa9e5b57bcd86e5150
 
 #mint to account and create on-chain state.
-libra% account mint 0 100 GAS
->> Minting coins
-"mint.mv"
-Mint request submitted
+Note: minting does not work on 0L libra-swarm, this was disabled. Account state can only be created by submitting a miner proof.
 
 #query the balance
 libra% query balance 0
@@ -68,21 +65,33 @@ Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
 libra% account write ./my.mnemonic
 ```
 
-Mine the first block using OL miner in a new terminal window. Keep the Libra client shell open.
+#4. Mine
 
-First, update the `ol_miner.toml` file with the node port from the Swarm output and the address from the account you created.
+You will mine the first block using 0L miner in a new terminal window, while keep the Libra client shell open in another window.
 
-Delete the `blocks` directory from ol_miner.
+## create an account
 
-Mine first block with 
+1. Use `miner keygen` to generate a new account. Note the `mnemonic` and `auth key`.
 
-`cargo run --release -- start --waypoint 0:<waypoint used to start cli >`
+2. Update the `miner.toml` file with the `node port` from the libra-swarm cli printouts, plus the address from the auth `key you` created in step 1 above.
+
+
+# Mine genesis proof
+
+Delete the `blocks` directory from /miner/.
+
+NOTE: you need to observe the `waypoint` provided in the CLI prints when you started libra-swarm
+
+`cargo run genesis --release  -- --waypoint 0:<waypoint used to start cli >`
+
+You will be asked for a mnemonic, this is the mnemonic saved from step 1 above.
 
 Once the first block has been mined the process will exit.
 
-`cargo run --release -- genesis`
+This will print out a command which will be used for the `onboarding transaction`.
 
-This will print out a command to run in the shell to submit the genesis.
+# Onboarding
+You must submit the data from the first block on-chain. The account likely has not been initialized, so an existing account must send an `onboarding transaction`.
 
 Copy paste this into the shell and push enter.
 
