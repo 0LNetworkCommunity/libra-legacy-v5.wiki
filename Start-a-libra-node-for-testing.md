@@ -25,24 +25,24 @@ Using node config NodeConfig { admission_control: AdmissionControlConfig { addre
 
 Step 3. (optional) Connect with shell
 You can now connect to this node in another terminal with these parameters:
-Note: if you regenerate the files in 0_dev_config, you should update this string (and this wiki please).
+Note: if you regenerate the files in 0L_dev_config, you should update this string (and this wiki please).
 
 ```
-cargo run -p cli -- -u http://localhost:63845 -m "0_dev_config/mint.key" --waypoint 0:8859e663dfc13a44d2b67b11bfa4bf7679c61691de5fb0c483c4874b4edae35b
+cargo run -p cli -- -u http://localhost:63845 -m "0L_dev_config/mint.key" --waypoint 0:8859e663dfc13a44d2b67b11bfa4bf7679c61691de5fb0c483c4874b4edae35b
 ```
 
 ## Generate new genesis.blob and config files
 
-The configs stored in 0_dev_config were generated like this:
+The configs stored in 0L_dev_config were generated like this:
 
 Step 1:
 Generate config files with the test helper, libra-swarm. Us `cargo run` with -c  <path_to_save_configs> so that it outputs the config files from swarm for saving.
 
 ```
 #in project root
-cargo run -p libra-swarm -- -l -c ./0_dev_config/temp
+cargo run -p libra-swarm -- -l -c ./0L_dev_config/temp
 ```
-This will create files in 0_dev_configs/temp. Now move the ones we care about one level up and delete /temp/
+This will create files in 0L_dev_configs/temp. Now move the ones we care about one level up and delete /temp/
 
 ```
 .
