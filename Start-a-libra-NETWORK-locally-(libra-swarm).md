@@ -1,8 +1,7 @@
-# 1. build the project
+# 1. (optional) build the project
 
-`git checkout miner-tx`
+If you skip this step it will appear like your local hangs on the next step, because it will build binaries silently. If you do it this way you will get feedback.
 
-## DON'T SKIP THIS STEP, compile could take 1+ hrs if you do.
 ```
 cargo build --all --bins --exclude cluster-test
 ```
