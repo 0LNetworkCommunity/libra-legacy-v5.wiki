@@ -64,7 +64,7 @@ Created/retrieved account #1 address 3c915db6e17fb6dff408241269ef575b
 libra% account write ./my.mnemonic
 ```
 
-#4. Mine
+# 4. Mine
 
 You will mine the first block using 0L miner in a new terminal window, while keep the Libra client shell open in another window.
 
