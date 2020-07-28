@@ -1,3 +1,11 @@
+# 0. (critical) build stdlib 
+
+If you don't do this, you will be testing an unexpected binary, whatever was in the repo at the time you pulled.
+
+```
+cd language/stdlib
+cargo run
+```
 # 1. (optional) build the project
 
 If you skip this step it will appear like your local hangs on the next step, because it will build binaries silently. If you do it this way you will get feedback.
