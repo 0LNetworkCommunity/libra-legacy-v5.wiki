@@ -114,3 +114,7 @@ You can run
 `cargo run --release -- submit --waypoint 0:<waypoint used to start cli > --height x` to submit an already mined block.
 
 Debugging the reason for the tx submission failures/ error handling is the current work. 
+
+# Debugging
+
+Use these instructions to debug https://github.com/OLSF/libra/wiki/Debugging-account-state
