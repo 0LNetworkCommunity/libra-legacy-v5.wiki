@@ -16,10 +16,10 @@ For the debug-net simulation, the github token (when saved to `github_token.txt`
 
 # Configure servers
 
-Your working directory will be /libra/my_configs. There are sample files in there.
+You will be using `debug-net` branch, and working directory will be /libra/my_configs. There are sample files in there.
 
-1. Checkout `debug-net` branch
-- replace the template file `github_token.txt` with your token from step 0.
+1. Initialize the Github repo as the "genesis coordinator" with `make layout`
+- IMPORTANT: replace the template file `github_token.txt` with your token from step 0.
 
 2. Build all dependencies on each machine with `make install`.
 This will take some time.
@@ -31,7 +31,7 @@ TODO: there are issues with installing rust and exporting the rust binaries to p
 4. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
 - If there are other errors delete the repo and start over.
-- IMPORTAT, Genesis should not be run locally until EVERY node has registered and concluded this step.
+- IMPORTANT, Genesis should not be run locally until EVERY node has registered and concluded this step.
 
 # Genesis
 
