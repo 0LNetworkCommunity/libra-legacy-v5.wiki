@@ -8,9 +8,11 @@ Starting with three cloud servers, follow these instructions for genesis and pro
 - If you see a `cc linker error` this is usually an out of ram or storage error.
 
 # Github configs
-0.a. Create an empty repo `my_debug_repo` in your github account. 
+## All validators need to have
 0.b. Get a github token https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
+Github is used to coordinate the shared state of genesis. Configuring this is the role of the "genesis coordinator" persona.
+For the debug-net simulation, the github token (when saved to `github_token.txt`), will allow you to create a temporary github repo under your PERSONAL github account. e.g. lpgeiger/debug-genesis-ceremony.
 
 # Configure servers
 Your working directory will be /libra/my_configs. There are sample files in there.
