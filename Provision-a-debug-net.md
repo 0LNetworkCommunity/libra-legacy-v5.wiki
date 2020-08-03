@@ -8,13 +8,14 @@ Starting with three cloud servers, follow these instructions for genesis and pro
 - If you see a `cc linker error` this is usually an out of ram or storage error.
 
 # Github configs
-## All validators need to have
-0.b. Get a github token https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
+0. Get a GitHub token https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
+- You only need one for simulating all nodes in debug-net. In a production genesis, each node will have their own Github token.
 
 Github is used to coordinate the shared state of genesis. Configuring this is the role of the "genesis coordinator" persona.
 For the debug-net simulation, the github token (when saved to `github_token.txt`), will allow you to create a temporary github repo under your PERSONAL github account. e.g. lpgeiger/debug-genesis-ceremony.
 
 # Configure servers
+
 Your working directory will be /libra/my_configs. There are sample files in there.
 
 1. Checkout `debug-net` branch
@@ -25,17 +26,22 @@ This will take some time.
 TODO: there are issues with installing rust and exporting the rust binaries to path.
 
 # register to genesis
-3. Pick a persona from test fixtures in my_configs for each node. e.g. "zaki".
-4. register the node to participate in a mock genesis with `make register NAME=<persona>`
-- this uses a 
 
-4.a. Do so for all validators in your network.
+3. Pick a persona from test fixtures in my_configs for each node. e.g. "zaki".
+4. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
+- this uses the github repo created above. It will fail if that repo has not been created with `make github`.
+- If there are other errors delete the repo and start over.
+- IMPORTAT, Genesis should not be run locally until EVERY node has registered and concluded this step.
+
+# Genesis
+
 5. After all validators have started. Build genesis locally on each machine with `make genesis NAME=<persona>`
 6. Start the network with `make start` on each machine.
-7. After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
-7.a. use the libra-node.service sample in /my_configs, and copy to /lib/systemd/system/libra-node.service
-7.b. reload all daemons on each server, since this services was added. `systemctl daemon-reload`
-7.c. start all nodes with `systemctl start libra-node`, and check for status with systemctl status libra-node`
+- After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
+
+# Make libra-node run in background
+
+7. Start the libra-node as daemon with `make daemon`. Confirm the status with `systemctl status libra-node`
 
 ## connecting the client
 See instructions:
