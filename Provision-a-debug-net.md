@@ -19,7 +19,8 @@ For the debug-net simulation, the github token (when saved to `github_token.txt`
 You will be using `debug-net` branch, and working directory will be /libra/my_configs. There are sample files in there.
 
 1. Initialize the Github repo as the "genesis coordinator" with `make layout`
-- IMPORTANT: replace the template file `github_token.txt` with your token from step 0.
+- Replace the template file `github_token.txt` with your token from step 0.
+- Edit the my_configs/Makefile with REPO_OWNER as your username, REPO_NAME, the desired name for the repo.
 
 2. Build all dependencies on each machine with `make install`.
 This will take some time.
