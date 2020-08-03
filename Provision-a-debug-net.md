@@ -28,7 +28,7 @@ TODO: there are issues with installing rust and exporting the rust binaries to p
 
 # register to genesis
 
-3. Pick a persona from test fixtures in my_configs for each node. e.g. "zaki".
+3. Pick a persona from test fixtures in my_configs for each node (e.g. NAME="zaki"). You can see the 4 options in my_config/Makefil 
 4. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
 - If there are other errors delete the repo and start over.
