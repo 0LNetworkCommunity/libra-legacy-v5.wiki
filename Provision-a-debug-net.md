@@ -18,10 +18,12 @@ Starting with three cloud servers, follow these instructions for genesis and pro
 - Build all dependencies on each machine with `make install`.
 
 This will take some time.
+
 TODO: there are issues with installing rust and exporting the rust binaries to path.
 
-# Set up genesis remote backend (github)
-(Skip this step in a production genesis, only one person will do this)
+# (Testing only) Set up genesis remote backend (github)
+
+Skip this step in genesis, only one person will do this.
 
 Github is used to coordinate the shared state of genesis. Configuring this is the role of the "genesis coordinator" persona.
 For the debug-net simulation, the github token (when saved to `github_token.txt`), will allow you to create a temporary github repo under your PERSONAL github account. e.g. lpgeiger/debug-genesis-ceremony.
@@ -30,10 +32,20 @@ For the debug-net simulation, the github token (when saved to `github_token.txt`
 - Replace the template file `github_token.txt` with your token from step 0.
 - Edit the my_configs/Makefile with REPO_OWNER as your username, REPO_NAME, the desired name for the repo.
 
-# register to genesis
-For a real genesis. Update the Make file with your NAMESPACE. For a test-network, choose a persona.
+# Generate Keys and Mine first proof
+(Testing: skip this step, this file block_0.json will be set later)
 
-4.a.(debug-net) Pick a persona from test fixtures in my_configs for each node (e.g. NAME="alice"). You can see the 4 options in my_config/Makefile.
+The 0L miner creates your initial keys, and produces a first proof of your vdf tower. You need both the proof output (block_0.json) and the mnemonic to be able to participate in genesis.
+
+A mnemonic will be printed on the screen.
+DO NOT SAVE THE MNEMONIC TO A FILE. Write it down. Use a password manager. This will be the last time you will see the mnemonic. 
+
+The 0L auth key (public key) and account will be printed as well. The auth_key will be included in your miner.toml config file.
+
+# register to genesis
+Update the Make file with your NAMESPACE. For a test-network, choose a persona.
+
+4.a.(For testing) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 4.b. (production) Update your address in NAMESPACE in the Makefile. DO NOT SET YOUR MNEMONIC IN THE MAKEFILE.
 4.a. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
