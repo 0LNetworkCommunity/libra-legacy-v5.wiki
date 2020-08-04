@@ -48,12 +48,14 @@ The 0L auth key (public key) and account will be printed as well. The auth_key w
 
 # Mine first proof
 
-You will need to enter your mnemonic from the last step here.
+This is the proof-of-work which is submitted for inclusion in genesis. You will need to enter your mnemonic from the last step here.
 
 `make miner`
 
-# register to genesis
-Update the Make file with your ACC, account hash. (For a debug-network this will be done automatically).
+This step can take 10-30 minutes to complete. The output is a block_0.json. This file should be copied to your my_config/ folder. Confirm it is there.
+
+# Register to genesis
+Update the Make file with your ACC, account hash. (Testing only: For a debug-net this will be done automatically).
 
 4.a.(Testing only) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 4.b. (production) Update your address in NAMESPACE in the Makefile. DO NOT SET YOUR MNEMONIC IN THE MAKEFILE.
