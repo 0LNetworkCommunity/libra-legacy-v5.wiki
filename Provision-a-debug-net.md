@@ -54,9 +54,27 @@ This is the proof-of-work which is submitted for inclusion in genesis. You will 
 
 This step can take 10-30 minutes to complete. The output is a block_0.json. This file should be copied to your my_config/ folder. Confirm it is there.
 
-# Register to genesis
-Update the Make file with your ACC, account hash. (Testing only: For a debug-net this will be done automatically).
 
+# Register to genesis
+4. Update `my_configs/Makefile` with your account hash in ACC from the previous step
+
+- optionally addthe IP address of your validator (ok to update IP later, at genesis).
+
+```
+ifndef TEST
+####################################
+## GENESIS: UPDATE YOUR DATA HERE ##
+# The permanent IP address of your validator.
+IP = 192.241.147.210
+# The 0L account, which will be your namespace for all data
+# Also is last 16 digits of auth_key hex.
+ACC = 402e9aaf54ca8c39bab641b0c9829070
+NAMESPACE = $(ACC)
+# Don't put the MNEM here for production, add that by command line only.
+else
+NAMESPACE = $(TEST)
+endif
+```
 4.a.(Testing only) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 4.b. (production) Update your address in NAMESPACE in the Makefile. DO NOT SET YOUR MNEMONIC IN THE MAKEFILE.
 4.a. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
