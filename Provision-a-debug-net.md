@@ -43,19 +43,19 @@ DO NOT SAVE THE MNEMONIC TO A FILE. Write it down. Use a password manager. This 
 The 0L auth key (public key) and account will be printed as well. The auth_key will be included in your miner.toml config file.
 
 # register to genesis
-Update the Make file with your NAMESPACE. For a test-network, choose a persona.
+Update the Make file with your ACC, account hash. (For a debug-network this will be done automatically).
 
-4.a.(For testing) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
+4.a.(Testing only) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 4.b. (production) Update your address in NAMESPACE in the Makefile. DO NOT SET YOUR MNEMONIC IN THE MAKEFILE.
 4.a. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
 - If there are other errors delete the repo and start over.
 - IMPORTANT, Genesis should not be run locally until EVERY node has registered and concluded this step.
 
-# Layout File
-(Skip this in a production genesis, only one person must do this).
+# (Testing only) Layout File
+Skip this production genesis, only one person must do this.
 
-In a real genesis, only one person is needed to submit the layout file to Github remote backend, after all validators have registered.
+In genesis, only one person is needed to submit the layout file to Github remote backend, after all validators have registered.
 5. Do this with `make set_layout`.
 
 
