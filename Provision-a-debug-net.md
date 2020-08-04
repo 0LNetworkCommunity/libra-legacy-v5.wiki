@@ -7,9 +7,12 @@ Starting with three cloud servers, follow these instructions for genesis and pro
 - You should target 16gb ram and 50GB storage. Target CPU depending on how long you want to wait for builds, that's the heavy lifting.
 - If you see a `cc linker error` this is usually an out of ram or storage error.
 
-# Github configs
+# Github Token
+For genesis, each node needs their own Github token, so they can submit their genesis block and metadata to the common github backend.
+
 1. Get a GitHub token https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
-- You only need one for simulating all nodes in debug-net. In a production genesis, each node will have their own Github token.
+
+(Testing Only) you only need one github key for simulating all nodes in a debug-net. 
 
 # Configure servers
 
@@ -21,7 +24,7 @@ This will take some time.
 
 TODO: there are issues with installing rust and exporting the rust binaries to path.
 
-# (Testing only) Set up genesis remote backend (github)
+# (Testing only) Set up genesis remote backend (Github)
 
 Skip this step in genesis, only one person will do this.
 
