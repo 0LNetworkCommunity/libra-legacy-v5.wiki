@@ -35,15 +35,22 @@ For the debug-net simulation, the github token (when saved to `github_token.txt`
 - Replace the template file `github_token.txt` with your token from step 0.
 - Edit the my_configs/Makefile with REPO_OWNER as your username, REPO_NAME, the desired name for the repo.
 
-# Generate Keys and Mine first proof
+# Generate Keys
 (Testing: skip this step, this file block_0.json will be set later)
 
+`make keys`
 The 0L miner creates your initial keys, and produces a first proof of your vdf tower. You need both the proof output (block_0.json) and the mnemonic to be able to participate in genesis.
 
 A mnemonic will be printed on the screen.
 DO NOT SAVE THE MNEMONIC TO A FILE. Write it down. Use a password manager. This will be the last time you will see the mnemonic. 
 
 The 0L auth key (public key) and account will be printed as well. The auth_key will be included in your miner.toml config file.
+
+# Mine first proof
+
+You will need to enter your mnemonic from the last step here.
+
+`make miner`
 
 # register to genesis
 Update the Make file with your ACC, account hash. (For a debug-network this will be done automatically).
