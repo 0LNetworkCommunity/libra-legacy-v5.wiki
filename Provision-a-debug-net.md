@@ -40,7 +40,7 @@ The 0L miner creates your initial keys, and produces a first proof of your vdf t
 
 (Testing: skip this step, this file block_0.json will be set later)
 
-`make keygen` creates your keys. A mnemonic will be printed on the screen.
+4. Create keys with `make keygen`. A mnemonic will be printed on the screen.
 
 DO NOT SAVE THE MNEMONIC TO A FILE. Write it down. Use a password manager. This will be the last time you will see the mnemonic. 
 
@@ -50,7 +50,7 @@ The 0L auth key (public key) and account will be printed as well. The auth_key w
 
 This is the proof-of-work which is submitted for inclusion in genesis. You will need to enter your mnemonic from the last step here.
 
-`make miner`
+The first proof can be created with `make miner`. It will subsequently ask you for your mnemonic (from previous step).
 
 This step can take 10-30 minutes to complete. The output is a block_0.json. This file should be copied to your my_config/ folder. Confirm it is there.
 
