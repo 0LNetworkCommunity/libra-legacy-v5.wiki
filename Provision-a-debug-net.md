@@ -60,7 +60,7 @@ This step can take 10-30 minutes to complete. The output is a block_0.json. This
 # Register to genesis
 6. Update `my_configs/Makefile` with your account hash in ACC from the previous step
 
-- optionally addthe IP address of your validator (ok to update IP later, at genesis).
+- optionally add the IP address of your validator (ok to update IP later, at genesis).
 
 Do it here:
 ```
@@ -78,9 +78,12 @@ else
 NAMESPACE = $(TEST)
 endif
 ```
-4.a.(Testing only) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
-4.b. (production) Update your address in NAMESPACE in the Makefile. DO NOT SET YOUR MNEMONIC IN THE MAKEFILE.
-4.a. register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
+
+7. Run `make register MNEM="[your mnemonic string]"`. The Mnemonic needs to be passed in the command line. Place quotes around it.
+
+(Testing only, skip the above) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
+
+register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
 - If there are other errors delete the repo and start over.
 - IMPORTANT, Genesis should not be run locally until EVERY node has registered and concluded this step.
@@ -90,14 +93,14 @@ Skip this production genesis, only one person must do this.
 
 In genesis, only one person is needed to submit the layout file to Github remote backend, after all validators have registered.
 
-7. Do this with `make set_layout`.
+8. Do this with `make set_layout`.
 
 
 # Genesis
-8. After all validators have registered. Build genesis locally on each machine with `make genesis`
+9. After all validators have registered. Build genesis locally on each machine with `make genesis`
 - for testing run with `make genesis TEST=alice`, etc.
 
-9. Start the network with `make start`
+10. Start the network with `make start`
 - After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
 
 (For testing: do this on each machine for each persona).
@@ -105,7 +108,7 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 # Make libra-node run in background
 
-8. Start the libra-node as daemon with `make daemon`. Confirm the status with `systemctl status libra-node`
+11. Start the libra-node as daemon with `make daemon`. Confirm the status with `systemctl status libra-node`
 
 ## connecting the client
 See instructions:
