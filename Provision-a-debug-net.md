@@ -48,18 +48,19 @@ The 0L auth key (public key) and account will be printed as well. The auth_key w
 
 # Mine first proof
 
-This is the proof-of-work which is submitted for inclusion in genesis. You will need to enter your mnemonic from the last step here.
+5. The first proof can be created with `make miner`. It will subsequently ask you for your mnemonic (from previous step).
 
-The first proof can be created with `make miner`. It will subsequently ask you for your mnemonic (from previous step).
+This is the proof-of-work which is submitted for inclusion in genesis. 
 
 This step can take 10-30 minutes to complete. The output is a block_0.json. This file should be copied to your my_config/ folder. Confirm it is there.
 
 
 # Register to genesis
-4. Update `my_configs/Makefile` with your account hash in ACC from the previous step
+6. Update `my_configs/Makefile` with your account hash in ACC from the previous step
 
 - optionally addthe IP address of your validator (ok to update IP later, at genesis).
 
+Do it here:
 ```
 ifndef TEST
 ####################################
@@ -86,13 +87,19 @@ endif
 Skip this production genesis, only one person must do this.
 
 In genesis, only one person is needed to submit the layout file to Github remote backend, after all validators have registered.
-5. Do this with `make set_layout`.
+
+7. Do this with `make set_layout`.
 
 
 # Genesis
-6. After all validators have registered. Build genesis locally on each machine with `make genesis NAME=<persona>`
-7. Start the network with `make start` on each machine.
+8. After all validators have registered. Build genesis locally on each machine with `make genesis`
+- for testing run with `make genesis TEST=alice`, etc.
+
+9. Start the network with `make start`
 - After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
+
+(For testing: do this on each machine for each persona).
+
 
 # Make libra-node run in background
 
