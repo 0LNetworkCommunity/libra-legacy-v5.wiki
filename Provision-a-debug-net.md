@@ -50,6 +50,8 @@ The 0L auth key (public key) and account will be printed as well. The auth_key w
 
 5. The first proof can be created with `make miner`. It will subsequently ask you for your mnemonic (from previous step).
 
+Check the data in `../miner/miner.toml`. This includes a `statement` field which is an optional and free statement, anyone can add to their genesis proof. This will be included in the VDF preimage, which will be submitted to genesis block. It is hex-encoded but not encrypted and readable for all eternity.
+
 This is the proof-of-work which is submitted for inclusion in genesis. 
 
 This step can take 10-30 minutes to complete. The output is a block_0.json. This file should be copied to your my_config/ folder. Confirm it is there.
