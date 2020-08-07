@@ -20,11 +20,9 @@ If the build fails, you likely haven't configured your service with the proper d
 
 Build the miner executable with `cargo build -p miner --release`
 
-(optional) If you include `--target-dir ./` the binaries will be built in `/miner` (Otherwise the project default is `/libra/target/release`).
+The binary can be found in the project root target directory: `/libra/target/release`).
 
-````
-cargo build --release --target-dir ./
-````
+
 
 ## Create the service configurations for Systemd
 cd /lib/systemd/system/
