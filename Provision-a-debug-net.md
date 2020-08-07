@@ -9,13 +9,16 @@ These instructions are for provisioning a debug-network.
 
 You will be using `make` to automate steps for genesis, and node startup. and `git` to fetch the project. So your OS should minimally have those installed. These instructions target ubuntu.
 
+### Testing only: 
+Provision your machines with hostnames with the pattern `ol-alice`, `ol-bob`, `ol-carol`,  `ol-dave`.
 
 # Github Token
 For genesis, each node needs their own Github token, so they can submit their genesis block and metadata to the common github backend.
 
 1. Get a GitHub token https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
-(Testing Only) you only need one github key for simulating all nodes in a debug-net. 
+### Testing Only
+You only need one github key for simulating all nodes in a debug-net. 
 
 # Configure servers
 
@@ -84,9 +87,13 @@ endif
 
 7. Run `make register" The CLI will ask for the mnemonic, copy and paste from a password manager.
 
-(Testing only, skip the above) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
+### Testing Only
 
-register each/all nodes to participate in a mock genesis with `make register NAME=<persona>`
+Use test constants with `ENV=test`, and set it to test mode with `TEST=y`.
+
+`make register ENV=test TEST=y`. This assumes each machine's hostname is with the patter `ol-alice`, `ol-bob`, and will use the name `alice` and `bob` as personas for purpose of setting fixtures. To configure a machine with that persona. You can see the 4 options in my_config/Makefile.
+
+register each/all nodes to participate in a mock genesis with `make register ENV=test TEST=y`
 - this uses the github repo created above. It will fail if that repo has not been created with `make github`.
 - If there are other errors delete the repo and start over.
 - IMPORTANT, Genesis should not be run locally until EVERY node has registered and concluded this step.
@@ -101,7 +108,7 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 # Genesis
 9. After all validators have registered. Build genesis locally on each machine with `make genesis`
-- for testing run with `make genesis TEST=alice`, etc.
+- for testing run with `make genesis ENV=test TEST=y`, etc.
 
 10. Start the network with `make start`
 - After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
