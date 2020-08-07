@@ -65,8 +65,6 @@ This step can take 10-30 minutes to complete. The output is a block_0.json. This
 # Register to genesis
 6. Update `my_configs/Makefile` with your account hash in ACC plus the IP address from the previous step
 
-YOU MUST INPUT THE IP ADDRESS OF THE MACHINE
-
 Do it here:
 ```
 ifndef TEST
