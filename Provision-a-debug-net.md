@@ -113,10 +113,10 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 11. Configure the libra-node and miner daemons with `make daemon-config`.
 
-Start the daemon services with `make daemon-start`
-Confirm the status with `systemctl status libra-node`
+Start the daemon services with `make daemon`
 
-AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR SHELL HISTORY ON THE SERVER
+This will pause for a couple of seconds and then show the status of daemon, and then tail the logs of libra-node.
+You can exit the logs with `ctrl+c`, it will not affect the running node.
 
 
 ## connecting the client
