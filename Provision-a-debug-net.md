@@ -87,7 +87,7 @@ endif
 
 7. Run `make register" The CLI will ask for the mnemonic, copy and paste from a password manager.
 
-NOTEL: DO NOT APPEND A COMMAND LINE ARG like MNEM=<string>. THIS HAS NO EFFECT AND WILL BE SAVED IN YOUR BASH HISTORY. If you did so, do `make wipe`, to clear history.
+NOTE: DO NOT APPEND A COMMAND LINE ARG like MNEM=<string>. THIS HAS NO EFFECT. ITS UNSAFE SINCE IT WILL BE SAVED IN YOUR BASH HISTORY. If you did so, do `make wipe`, to clear history.
 
 ### Testing Only
 
