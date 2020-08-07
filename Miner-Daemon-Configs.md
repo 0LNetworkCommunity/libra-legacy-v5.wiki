@@ -35,7 +35,7 @@ Description=0L Miner Service
 [Service]
 # This is where the 0L miner was stored if cargo build was successful. Double check, otherwise systemd will fail without error if it can't find executable.
 # Note 'start' after the path
-ExecStart=/root/libra/miner/release/miner start
+ExecStart=/root/libra/target/release/miner start
  
 Restart=always
 RestartSec=10s
