@@ -3,6 +3,7 @@
 
 You will be using `make` to automate steps for genesis, and node startup.
 
+AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR 
 Starting with three cloud servers, follow these instructions for genesis and provisioning a libra-node on each. 
 - You should target 16gb ram and 50GB storage. Target CPU depending on how long you want to wait for builds, that's the heavy lifting.
 - If you see a `cc linker error` this is usually an out of ram or storage error.
@@ -58,9 +59,8 @@ This step can take 10-30 minutes to complete. The output is a block_0.json. This
 
 
 # Register to genesis
-6. Update `my_configs/Makefile` with your account hash in ACC from the previous step
+6. Update `my_configs/Makefile` with your account hash in ACC AND the IP address from the previous step
 
-- optionally add the IP address of your validator (ok to update IP later, at genesis).
 
 Do it here:
 ```
@@ -79,7 +79,8 @@ NAMESPACE = $(TEST)
 endif
 ```
 
-7. Run `make register MNEM="[your mnemonic string]"`. The Mnemonic needs to be passed in the command line. Place quotes around it.
+7. Run ` make register MNEM="[your mnemonic string]"`. The Mnemonic needs to be passed in the command line. Place quotes around it.
+IMPORTANT there is a SPACE in front of the command `make` above. This prevents the command and mnemonic from being written to your shell history.
 
 (Testing only, skip the above) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 
