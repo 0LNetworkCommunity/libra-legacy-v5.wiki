@@ -1,13 +1,14 @@
 
 # Debug-net genesis instructions
 
-You will be using `make` to automate steps for genesis, and node startup.
+These instructions are for provisioning a debug-network. 
 
-AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR SHELL HISTORY ON THE SERVER
-
-Starting with three cloud servers, follow these instructions for genesis and provisioning a libra-node on each. 
 - You should target 16gb ram and 50GB storage. Target CPU depending on how long you want to wait for builds, that's the heavy lifting.
 - If you see a `cc linker error` this is usually an out of ram or storage error.
+
+
+You will be using `make` to automate steps for genesis, and node startup. and `git` to fetch the project. So your OS should minimally have those installed. These instructions target ubuntu.
+
 
 # Github Token
 For genesis, each node needs their own Github token, so they can submit their genesis block and metadata to the common github backend.
@@ -38,15 +39,17 @@ For the debug-net simulation, the github token (when saved to `github_token.txt`
 - Edit the my_configs/Makefile with REPO_OWNER as your username, REPO_NAME, the desired name for the repo.
 
 # Generate Keys
-The 0L miner creates your initial keys, and produces a first proof of your vdf tower. You need both the proof output (block_0.json) and the mnemonic to be able to participate in genesis.
+(For Testing: skip this step, this file block_0.json will be set later)
 
-(Testing: skip this step, this file block_0.json will be set later)
+The 0L miner creates your initial keys, and produces a first proof of your vdf tower. You need both the proof output (block_0.json) and the mnemonic to be able to participate in genesis.
 
 4. Create keys with `make keygen`. A mnemonic will be printed on the screen.
 
 DO NOT SAVE THE MNEMONIC TO A FILE. Write it down. Use a password manager. This will be the last time you will see the mnemonic. 
 
 The 0L auth key (public key) and account will be printed as well. The auth_key will be included in your miner.toml config file.
+
+If you type the mnemonic in the shell for any reason, clear your shell history thoroughly. (See commands in `make wipe`)
 
 # Mine first proof
 
@@ -60,8 +63,9 @@ This step can take 10-30 minutes to complete. The output is a block_0.json. This
 
 
 # Register to genesis
-6. Update `my_configs/Makefile` with your account hash in ACC AND the IP address from the previous step
+6. Update `my_configs/Makefile` with your account hash in ACC plus the IP address from the previous step
 
+YOU MUST INPUT THE IP ADDRESS OF THE MACHINE
 
 Do it here:
 ```
@@ -69,10 +73,10 @@ ifndef TEST
 ####################################
 ## GENESIS: UPDATE YOUR DATA HERE ##
 # The permanent IP address of your validator.
-IP = 192.241.147.210
+IP = 192.241.147.210 # EXAMPLE
 # The 0L account, which will be your namespace for all data
 # Also is last 16 digits of auth_key hex.
-ACC = 402e9aaf54ca8c39bab641b0c9829070
+ACC = 402e9aaf54ca8c39bab641b0c9829070 # EXAMPLE
 NAMESPACE = $(ACC)
 # Don't put the MNEM here for production, add that by command line only.
 else
@@ -80,8 +84,7 @@ NAMESPACE = $(TEST)
 endif
 ```
 
-7. Run ` make register MNEM="[your mnemonic string]"`. The Mnemonic needs to be passed in the command line. Place quotes around it.
-IMPORTANT there is a SPACE in front of the command `make` above. This prevents the command and mnemonic from being written to your shell history.
+7. Run `make register" The CLI will ask for the mnemonic, copy and paste from a password manager.
 
 (Testing only, skip the above) Pick a persona from test fixtures in my_configs for each node. Use TEST="alice", to configure a machine with that persona. You can see the 4 options in my_config/Makefile.
 
