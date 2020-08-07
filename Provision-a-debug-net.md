@@ -3,7 +3,8 @@
 
 You will be using `make` to automate steps for genesis, and node startup.
 
-AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR 
+AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR SHELL HISTORY ON THE SERVER
+
 Starting with three cloud servers, follow these instructions for genesis and provisioning a libra-node on each. 
 - You should target 16gb ram and 50GB storage. Target CPU depending on how long you want to wait for builds, that's the heavy lifting.
 - If you see a `cc linker error` this is usually an out of ram or storage error.
@@ -113,6 +114,9 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 Start the daemon services with `make daemon-start`
 Confirm the status with `systemctl status libra-node`
+
+AT THE END OF THIS PROCESS YOU SHOULD CLEAR YOUR SHELL HISTORY ON THE SERVER
+
 
 ## connecting the client
 See instructions:
