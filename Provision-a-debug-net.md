@@ -108,7 +108,10 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 # Make libra-node run in background
 
-11. Start the libra-node as daemon with `make daemon`. Confirm the status with `systemctl status libra-node`
+11. Configure the libra-node and miner daemons with `make daemon-config`.
+
+Start the daemon services with `make daemon-start`
+Confirm the status with `systemctl status libra-node`
 
 ## connecting the client
 See instructions:
