@@ -18,7 +18,9 @@ If the build fails, you likely haven't configured your service with the proper d
 - `cc linker error`, (`sudo apt-get install -y build-essentials`)
 - `lgmp not found`, (`sudo apt-get install -y libgmp-dev`)
 
-build the miner executable. If you include `--target-dir ./` the binaries will be built in `/miner` (Otherwise the project default is `/libra/target/release`).
+Build the miner executable with `cargo build -p miner --release`
+
+(optional) If you include `--target-dir ./` the binaries will be built in `/miner` (Otherwise the project default is `/libra/target/release`).
 
 ````
 cargo build --release --target-dir ./
