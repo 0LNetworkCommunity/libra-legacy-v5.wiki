@@ -131,3 +131,22 @@ You can exit the logs with `ctrl+c`, it will not affect the running node.
 ## connecting the client
 See instructions:
 https://github.com/OLSF/libra/wiki/Connect-to-debug-net
+
+## Possible errors
+
+Problem:
+
+thread 'main' panicked at 'called Result::unwrap() on an Err value: RemoteStorageUnavailable("Internal error: Http error: HTTP/1.1 401 Unauthorized")', config/management/src/lib.rs:136:35
+note: run with RUST_BACKTRACE=1 environment variable to display a backtrace
+Makefile:148: recipe for target 'add-proofs' failed
+make: *** [add-proofs] Error 101
+
+Solution: check github token in myconfig/
+
+Problem:
+
+error: Invalid value for '--fullnode-address <fullnode-address>': error parsing ip4/ip6 address: invalid IP address syntax
+Makefile:158: recipe for target 'register' failed
+make: *** [register] Error 1
+
+Solution: Makesure there is no extra spaces in IP address in myconfig/Makefile
