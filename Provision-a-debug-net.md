@@ -109,20 +109,23 @@ In genesis, only one person is needed to submit the layout file to Github remote
 
 
 # Genesis
-9. After all validators have registered. Build genesis locally on each machine with `make genesis`
+After EVERY validator has registered, each validator can build genesis locally.
+
+9. Pull the tag version for genesis (v3.0.1), and rebuild with `make compile`.
+
+10. Run all genesis steps `make genesis`
 - for testing run with `make genesis ENV=test TEST=y`, etc.
 
-10. Start the network with `make start`
-- After you confirm the network starts. Stop all the machines, and set up systemd, to keep the nodes running and restarting in background.
+11. Start the network with `make start`.
+- After you confirm the network starts. Stop libra-node (ctrl+c), and proceed to start a daemon, to keep the libra-node running and restarting in background.
 
 (For testing: do this on each machine for each persona).
 
-
 # Make libra-node run in background
 
-11. Configure the libra-node and miner daemons with `make daemon-config`.
+12. Install and start the systemd daemon configs with `make daemon`.
+- NOTE: These instructions are for systemd targeted at debian/ubuntu.
 
-Start the daemon services with `make daemon`
 
 This will pause for a couple of seconds and then show the status of daemon, and then tail the logs of libra-node.
 You can exit the logs with `ctrl+c`, it will not affect the running node.
