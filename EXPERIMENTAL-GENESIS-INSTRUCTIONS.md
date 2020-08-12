@@ -1,5 +1,3 @@
-# EXPERIMENTAL GENESIS INSTRUCTIONS
-
 ## New Home
 Your home will be ~/node_data. Which should be OUTSIDE the libra codebase.
 
