@@ -1,6 +1,8 @@
 ## New Home
 Your home will be ~/node_data. Which should be OUTSIDE the libra codebase.
 
+Note that for the make process to run correctly, your libra folder must be in your home directory.
+
 - This will have all config files, plus will be the home of libradb
 
 ## export NODE_ENV=prod
