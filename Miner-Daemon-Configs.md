@@ -1,3 +1,4 @@
+DEPRECATED: This cannot be done since miner requires a user-input Mnemonic on startup.
 # Running 0L miner as a service, and restart on fail.
 Note: This guide was written for Ubuntu.
 
