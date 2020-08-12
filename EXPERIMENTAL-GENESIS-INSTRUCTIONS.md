@@ -28,8 +28,7 @@ node_data/
 - blocks/ (new, mkdir)
 - blocks/block_0.json (from libra/miner/blocks)
 - miner.toml (from libra/miner/miner.toml)
-- Makefile (NEW, from libra/validator_utils/Makefile) 
--- Make sure to replace the IP address and auth key with your IP address and auth key in the section near the top
+- Makefile (NEW, from libra/validator_utils/Makefile). **Make sure to replace the IP address and auth key with your IP address and auth key in the section near the top**
 - github_token.txt (from libra/my_configs/blocks)
 - key_store.json (from libra/my_configs/key_store.json)
 
