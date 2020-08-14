@@ -1,6 +1,6 @@
 # Node Statistics
 
-## TLDR
+## TL;DR
 
 From within node: `curl http://localhost:9102/metrics`
 Filter with grep: `curl http://localhost:9102/metrics | grep epoch`
@@ -35,7 +35,7 @@ executor_duration_bucket{op="block_execute_time_s",le="+Inf"} 3385
 
 ```
 
-# Port 9102/metrics
+## Port 9102/metrics
 Produces only one line about how many peers are connected to that node:
 `libra_network_peers{role_type="validator",state="connected"} 7`
 
@@ -43,7 +43,7 @@ Produces only one line about how many peers are connected to that node:
 Produces what appears to be a  subset of the 9101 metrics, but structured as JSON.
 
 
-### Configuration
+# Configuration
 In node.configs.toml the metrics ports are specified, as in this line:
 ```
 [debug_interface]
