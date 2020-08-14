@@ -13,7 +13,7 @@ There are three URLs on your node which can be used to gather metrics.
 
 - Port 9101 - intended to be public facing. Access with http://<your-ip>:9101/metrics
 - Port 9102 - intended to be private to operator. Access with http://<your-ip>:9102/metrics
-- Port 6191 - intended to be private(?) related to admission control. Access with http://<your-ip>:6191/metrics
+- Port 6191 - intended to be private(?) related to admission control. Access with http://<your-ip>:6191/metrics or /events
 
 ### 9101/metrics
 
@@ -41,6 +41,12 @@ Produces only one line about how many peers are connected to that node:
 
 ## Port 6191/metrics
 Produces what appears to be a  subset of the 9101 metrics, but structured as JSON.
+
+## Port 6191/events
+Produces about thousands lines of event logs related to admission control. e.g.
+```
+[{"name":"trace_event","timestamp":1597419122207,"json":{"duration":"523µs","node":"block::d8a98492","path":"executor","stage":"executor::process_vm_outputs::done"}},{"name":"trace_event","timestamp":1597419122207,"json":{"duration":"18ms","node":"block::d8a98492","path":"consensus::block_storage::block_store","stage":"block_store::execute_block::done"}},{"name":"trace_event","timestamp":1597419122207,"json":{"duration":null,"node":"block::d8a98492","path":"consensus::persistent_liveness_storage","stage":"consensusdb::save_tree"}},{"name":"trace_event","timestamp":1597419122212,"json":{"duration":"4ms","node":"block::d8a98492","path":"consensus::persistent_liveness_storage","stage":"consensusdb::save_tree::done"}},{"name":"trace_event","timestamp":1597419122215,"json":{"duration":"26ms","node":"block::d8a98492","path":"consensus::round_manager","stage":"round_manager::execute_and_vote::done"}},
+```
 
 
 # Configuration
