@@ -19,7 +19,7 @@ There are three URLs on your node which can be used to gather metrics.
 
 Produces a flat file, about 1000 lines very detailed metrics, including epoch and quorum information:
 
-````
+```
 executor_duration_bucket{op="block_execute_time_s",le="0.005"} 0
 executor_duration_bucket{op="block_execute_time_s",le="0.01"} 0
 executor_duration_bucket{op="block_execute_time_s",le="0.025"} 3379
