@@ -58,3 +58,7 @@ metrics_server_port = 9101
 public_metrics_server_port = 9102
 address = "0.0.0.0"
 ```
+
+# Query
+
+There is a module NodeDebugClient in common/debug-interface/src/lib.rs, which allows for programmatically consuming node data. This is a thin wrapper making http requests to the above API.
