@@ -1,13 +1,15 @@
--1. If you have an existing version of the Libra service running, make sure to stop it:
+0.1. If you have an existing version of the Libra service running, make sure to stop it:
 
 sudo service libra-node stop
 
-0.  Prepare home directory. 
+0.2.  Prepare home directory. 
 - Backup your data in `~/node_data`.
 - You will need an empty ~/node_data, with a subdirectory ~/node_data/blocks/, also empty.
 - And in /node_data/ place:
 -- the previous miner.toml 
 -- the previous github_token.txt
+
+0.3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.4 
 
 1. Reinstall the dependencies. run from ~/libra/util/ run `make deps`. You will need two new dependencies for some of the data manipulation: `[jq](https://stedolan.github.io/jq/)` and `[rq](https://github.com/dflemstr/rq)`
 - Note the make file is installing `rq` from the github binaries: you can also build from crates.io.
