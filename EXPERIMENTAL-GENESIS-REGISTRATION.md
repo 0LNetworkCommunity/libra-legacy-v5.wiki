@@ -9,7 +9,7 @@
 -- the previous miner.toml 
 -- the previous github_token.txt
 
-3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.4 
+3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.4. You will most likely want to back up your version of validator_utils/libra-node.service before checking out the tag, and then replace that file in the newly checked-out repository.
 
 4. Reinstall the dependencies. run from ~/libra/util/ run `make deps`. You will need two new dependencies for some of the data manipulation: `[jq](https://stedolan.github.io/jq/)` and `[rq](https://github.com/dflemstr/rq)`
 - Note the make file is installing `rq` from the github binaries: you can also build from crates.io.
