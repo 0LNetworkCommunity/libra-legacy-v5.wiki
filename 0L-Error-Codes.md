@@ -13,9 +13,10 @@ The mapping of prefix is available in this table.
 
 | Code        | Filename           | 
 | ------------- |:-------------:| 
+| 0701     | Globals |
+| 1301     | MinerState |
 | 1401     | NodeWeight |
 | 1801     | Reconfigure |
-| 1301     | MinerState |
 |1901      | Subsidy |
 | 1902     | Stats |
 | 2201     | ValidatorUniverse |
