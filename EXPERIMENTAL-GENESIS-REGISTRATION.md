@@ -16,13 +16,11 @@
 
 5. compile the release. from ~/libra/util run `make compile`.
 
-6. (optional) Create new keys. You can use a previous mnemonic (no need to generate a new keygen). Optionally can also generate all new keys from ~/libra/utils/ `make keygen`. This will also create a new miner.toml file in the correct format, but you must update the fields as below.
-
-7. Edit the old miner.toml file make sure your miner.toml has the following fields:
+6. Edit the old miner.toml file make sure your miner.toml has the following fields:
 - profile.ip: the ip address of your node.
 - profile.account: your account hex.
 - chain_info.chain_id: "experimental" *important must say experimental*
 
-8. Mine a new block_0.json. from ~/libra/utils, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
+7. Mine a new block_0.json. from ~/libra/utils, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
 
-9. Register. from ~/libra/utils, run `make register`
+8. Register. from ~/libra/utils, run `make register`
