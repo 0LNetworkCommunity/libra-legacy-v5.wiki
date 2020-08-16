@@ -1,3 +1,7 @@
+-1. If you have an existing version of the Libra service running, make sure to stop it:
+
+sudo service libra-node stop
+
 0.  Prepare home directory. 
 - Backup your data in `~/node_data`.
 - You will need an empty ~/node_data, with a subdirectory ~/node_data/blocks/, also empty.
