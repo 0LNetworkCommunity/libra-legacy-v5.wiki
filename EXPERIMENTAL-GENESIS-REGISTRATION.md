@@ -21,6 +21,6 @@
 - profile.account: your account hex.
 - chain_info.chain_id: "experimental" *important must say experimental*
 
-7. Mine a new block_0.json. from ~/libra/utils, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
+7. Mine a new block_0.json. from ~/libra/util, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
 
-8. Register. from ~/libra/utils, run `make register`
+8. Register. from ~/libra/util, run `make register`
