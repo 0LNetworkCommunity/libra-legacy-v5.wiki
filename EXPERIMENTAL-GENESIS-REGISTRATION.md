@@ -17,7 +17,7 @@
 5. compile the release. from ~/libra/util run `make compile`.
 
 6. Edit the old miner.toml file make sure your miner.toml has the following fields:
-- profile.ip: the ip address of your node.
+- profile.ip: the ip address of your node. e.g. `ip = "192.168.0.1"`
 - profile.account: your account hex.
 - chain_info.chain_id: "experimental" *important must say experimental*
 
