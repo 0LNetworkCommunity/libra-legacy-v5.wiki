@@ -17,7 +17,7 @@ tar -cvf bakup_node_data.tar ~/node_data
 rm -f node_data/blocks/*.json
 rm -f node_data/*.json
 ```
-- And in /node_data/ place:
+- Optional: And in /node_data/ place:
   * the previous miner.toml 
   * the previous github_token.txt
 
