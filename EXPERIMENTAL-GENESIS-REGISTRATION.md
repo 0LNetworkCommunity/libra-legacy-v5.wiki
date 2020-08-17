@@ -50,7 +50,7 @@ make compile
 ```
 make miner-genesis 
 ```
-8. Register. from ~/libra/node_data, run `make -f ~/libra/util register`
+8. Register. from ~/libra/node_data, run 
 ```
-make -f ~/libra/util/Makefile register
+make register
 ```
