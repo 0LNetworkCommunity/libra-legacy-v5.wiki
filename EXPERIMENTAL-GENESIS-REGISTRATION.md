@@ -4,28 +4,27 @@
 sudo service libra-node stop
 ```
 
-2.  Prepare home directory. 
-```
-cd ~
-```
+2.  Prepare home directory in your root 
+
 - Backup your data in `~/node_data`.
 ```
+cd ~
 tar -cvf bakup_node_data.tar ~/node_data
 ```
-- You will need an empty ~/node_data, with a subdirectory ~/node_data/blocks/, also empty.
+- You will need to remove old state from ~/node_data, and the subdirectory ~/node_data/blocks/, also empty.
 ```
 rm -f node_data/blocks/*.json
 rm -f node_data/*.json
 ```
-- Optional: And in /node_data/ place:
+- Make sure you KEEP these files in /node_data/
   * the previous miner.toml 
   * the previous github_token.txt
 
-3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.5. You will most likely want to back up your version of validator_utils/libra-node.service before checking out the tag, and then replace that file in the newly checked-out repository.
+3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.6. You will most likely want to back up your version of validator_utils/libra-node.service before checking out the tag, and then replace that file in the newly checked-out repository.
 ```
 cd ~/libra
 git fetch --all
-git checkout v3.0.5
+git checkout v3.0.6
 ```
 
 
@@ -50,6 +49,7 @@ make compile
 ```
 make miner-genesis 
 ```
+
 8. Register, run 
 ```
 make register
