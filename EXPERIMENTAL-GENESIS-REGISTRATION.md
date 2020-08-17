@@ -18,8 +18,8 @@
 
 6. Edit the old miner.toml file make sure your miner.toml has the following fields:
 - profile.ip: the ip address of your node. e.g. `ip = "192.168.0.1"`
-- profile.account: your account hex.
-- chain_info.chain_id: "experimental" *important must say experimental*
+- profile.account: your account hex. e.g. `account = "12345"`
+- chain_info.chain_id: "experimental" e.g. `chain_id =  "experimental"` *important must say experimental*
 
 7. Mine a new block_0.json. from ~/libra/util, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
 
