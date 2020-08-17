@@ -21,11 +21,11 @@ rm -f node_data/*.json
   * the previous miner.toml 
   * the previous github_token.txt
 
-3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.4. You will most likely want to back up your version of validator_utils/libra-node.service before checking out the tag, and then replace that file in the newly checked-out repository.
+3. Checkout the tag https://github.com/OLSF/libra/releases/tag/v3.0.5. You will most likely want to back up your version of validator_utils/libra-node.service before checking out the tag, and then replace that file in the newly checked-out repository.
 ```
 cd ~/libra
 git fetch --all
-git checkout v3.0.4
+git checkout v3.0.5
 ```
 
 
