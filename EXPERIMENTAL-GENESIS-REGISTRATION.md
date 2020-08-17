@@ -23,4 +23,4 @@
 
 7. Mine a new block_0.json. from ~/libra/util, you can now run `make miner-genesis`  and this will mine your block_0.json, and 
 
-8. Register. from ~/libra/util, run `make register`
+8. Register. from ~/libra/node_data, run `make -f ~/libra/util register`
