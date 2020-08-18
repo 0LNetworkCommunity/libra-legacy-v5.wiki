@@ -1,4 +1,4 @@
-NOTE: This assumes you have done registration successfully, using v3.0.6 and your binaries are compiled.
+NOTE: This assumes you have done registration successfully, using **v3.0.8** and your binaries are compiled.
 
 ## Confirm node_data files
 
@@ -53,7 +53,7 @@ unhook the terminal with key strokes:
 
 This will take you back to the terminal from before your entered `screen`.
 
-To return to screen and the background miner taskl, you can reattach to the screen with 
+To return to screen and the background miner tasks, you can reattach to the screen with 
 ```
 screen -r
 ```
