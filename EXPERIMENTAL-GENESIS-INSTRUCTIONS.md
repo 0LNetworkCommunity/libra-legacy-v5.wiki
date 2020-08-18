@@ -16,7 +16,7 @@ After Registration was done you should have the following files in ~/node_data
 
 ## export NODE_ENV=prod
 This is to doubly confirm your node will be running NODE_ENV= prod.
-from anywhere `export NODE_ENV=prod` or export it to your bash profile.
+From any path `export NODE_ENV=prod` or add this to your bash profile:
 `echo export NODE_ENV=prod >> ~/.bashrc` * or wherever your bash profile exists.
 
 ## Compile
