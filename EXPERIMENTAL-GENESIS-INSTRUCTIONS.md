@@ -18,7 +18,7 @@ From any path `export NODE_ENV=prod` or add this to your bash profile:
 
 ## Build genesis
 
-from ~/node_data/ you can `NODE_ENV=prod make genesis`
+from ~/libra/util/ you can `NODE_ENV=prod make genesis`
 
 ## Start Node
 
