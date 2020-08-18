@@ -8,9 +8,7 @@ After Registration was done you should have the following files in ~/node_data
 
 * miner.toml
 * github_token.txt
-* node.config.toml
 * key_store.json
-* seed_peers.toml
 * blocks/block_0.json
 
 
