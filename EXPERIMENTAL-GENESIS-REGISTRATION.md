@@ -24,7 +24,7 @@ rm -f node_data/*.json
 ```
 cd ~/libra
 git fetch --all
-git checkout v3.0.6
+git checkout v3.0.9
 ```
 
 
