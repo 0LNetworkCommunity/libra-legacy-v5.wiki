@@ -11,7 +11,6 @@ After Registration was done you should have the following files in ~/node_data
 * key_store.json
 * blocks/block_0.json
 
-
 ## export NODE_ENV=prod
 This is to doubly confirm your node will be running NODE_ENV= prod.
 From any path `export NODE_ENV=prod` or add this to your bash profile:
@@ -21,11 +20,43 @@ From any path `export NODE_ENV=prod` or add this to your bash profile:
 
 from ~/node_data/ you can `NODE_ENV=prod make genesis`
 
-## START NODE
+## Start Node
 
-from ~/node_data/ you can `make daemon`
+This will copy a `systemd` file `libra-node.service` to your root configuration.
+
+from ~/libra/util/ you can `make daemon`
 
 ## resume mining
-Make screen work for backgrounding and resuming sessions: `screen -S ol`
-from ~/node_data/ you can `NODE_ENV=prod miner start`
-unhook the terminal with ctrl+a
+Make `screen` work for backgrounding and resuming sessions:
+```
+screen -S ol
+```
+
+Start the miner
+```
+cd ~/libra/util/
+NODE_ENV=prod make miner
+```
+IMPORTANT: for miner to run in the background you must "unhook" your terminal from the screen instance. Other wise when you exit the terminal, the miner will stop.
+unhook the terminal with key strokes:
+`ctrl+a, ctrl+d`.
+
+This will take you back to the terminal from before your entered `screen`.
+
+To return to screen and the background miner taskl, you can reattach to the screen with 
+```
+screen -r
+```
+
+### Common issues with screen:
+
+If you ran screen multiple times with the same socket name `ol` you might find there are multiple `screen` instances running, and you may not know which has the `miner` instance you are expecting. You may prefer to stop all instances, and then create a new one, and start mining again.
+```
+# see the screen processes running
+screen ls
+# kill all the processes
+killall screen
+
+# you can resume instructions above.
+
+```
