@@ -1,4 +1,4 @@
-NOTE: This assumes you have done registration successfully, using v3.0.6
+NOTE: This assumes you have done registration successfully, using v3.0.6 and your binaries are compiled.
 
 ## Confirm node_data files
 
