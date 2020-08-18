@@ -24,6 +24,8 @@ from ~/node_data/ you can `NODE_ENV=prod make genesis`
 
 This will copy a `systemd` file `libra-node.service` to your root configuration.
 
+Note: There are two versions of libra-node.service in libra/util. The standard template assumes you are running as root, which is not a secure option. Depending on your server set-up (username and home path) you should edit libra-node.service.not-root, with the correct paths.
+
 from ~/libra/util/ you can `make daemon`
 
 ## resume mining
