@@ -19,10 +19,6 @@ This is to doubly confirm your node will be running NODE_ENV= prod.
 From any path `export NODE_ENV=prod` or add this to your bash profile:
 `echo export NODE_ENV=prod >> ~/.bashrc` * or wherever your bash profile exists.
 
-## Compile
-
-from ~/node_data/ you can `NODE_ENV=prod make compile`
-
 ## Build genesis
 
 from ~/node_data/ you can `NODE_ENV=prod make genesis`
