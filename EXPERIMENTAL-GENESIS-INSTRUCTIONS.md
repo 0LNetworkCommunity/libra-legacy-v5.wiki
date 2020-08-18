@@ -18,7 +18,11 @@ From any path `export NODE_ENV=prod` or add this to your bash profile:
 
 ## Build genesis
 
-from ~/libra/util/ you can `NODE_ENV=prod make genesis`
+```
+~/libra/util/
+NODE_ENV=prod make genesis
+
+```
 
 ## Start Node
 
@@ -26,7 +30,11 @@ This will copy a `systemd` file `libra-node.service` to your root configuration.
 
 Note: There are two versions of libra-node.service in libra/util. The standard template assumes you are running as root, which is not a secure option. Depending on your server set-up (username and home path) you should edit libra-node.service.not-root, with the correct paths.
 
-from ~/libra/util/ you can `make daemon`
+```
+~/libra/util/
+make daemon
+
+```
 
 ## resume mining
 Make `screen` work for backgrounding and resuming sessions:
