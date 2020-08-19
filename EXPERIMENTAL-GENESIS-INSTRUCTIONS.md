@@ -19,6 +19,7 @@ From any path `export NODE_ENV=prod` or add this to your bash profile:
 ## Build genesis
 
 ```
+git checkout v3.0.9
 ~/libra/util/
 NODE_ENV=prod make genesis
 
