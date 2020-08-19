@@ -1,4 +1,4 @@
-NOTE: This assumes you have done registration successfully, using **v3.0.9** and your binaries are compiled.
+NOTE: This assumes you have done registration successfully, using **v3.0.10** and your binaries are compiled.
 
 ## Confirm node_data files
 
@@ -19,7 +19,7 @@ From any path `export NODE_ENV=prod` or add this to your bash profile:
 ## Build genesis
 
 ```
-git checkout v3.0.9
+git checkout v3.0.10
 ~/libra/util/
 NODE_ENV=prod make genesis
 
