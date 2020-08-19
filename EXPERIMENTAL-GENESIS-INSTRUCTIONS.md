@@ -26,9 +26,9 @@ NODE_ENV=prod make genesis
 
 ## Start Node
 
-This will copy a `systemd` file `libra-node.service` to your root configuration.
+This will copy a `systemd` file `libra-node.service` from ~/node_data/ to the linux system files. You must customize the libra-node.service to your needs. 
 
-Note: There are two versions of libra-node.service in libra/util. The standard template assumes you are running as root, which is not a secure option. Depending on your server set-up (username and home path) you should edit libra-node.service.not-root, with the correct paths.
+Note: There are two templates of libra-node.service in /libra/util. The standard template assumes you are running as root (which is not a secure option). Depending on your server set-up (username and home path) you should edit libra-node.service.not-root, editing for the correct username and paths.
 
 ```
 ~/libra/util/
