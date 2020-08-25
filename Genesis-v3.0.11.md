@@ -44,7 +44,7 @@ You should check that all files have the right waypoint 0:3c2916b46b1cdd9b67097d
 
 ```
 cat ~/node_data/genesis_waypoint.txt
-cat ~/node_data/key_store.toml | grep waypoint
+cat ~/node_data/key_store.json | grep waypoint
 cat ~/node_data/miner.toml | grep waypoint
 ```
 
