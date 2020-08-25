@@ -13,7 +13,7 @@ git checkout v3.0.11
 
 2. Compile and run genesis in one step
 
-(Do not `register` step)
+Note: There's no need to do the `register` step, but there's no harm if you do.
 
 ```
 cd ~/libra/util
