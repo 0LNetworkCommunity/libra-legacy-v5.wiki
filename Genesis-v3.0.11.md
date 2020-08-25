@@ -1,6 +1,6 @@
 0. Stop libra-node daemon.
 ```
-service libra-node stop
+sudo service libra-node stop
 ```
 
 1. Remove previous databases
