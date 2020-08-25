@@ -6,6 +6,6 @@
 
 For example:
 ```
-cargo run --bin cli -- -u http://142.93.191.147:8080 --waypoint 0:6401d103978d00701565cf360f1cf6b26f203e8e59f3084cb758d3df69949147
+cargo run --bin cli -- -u http://142.93.191.147:8080 --waypoint 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c
 ```
 
