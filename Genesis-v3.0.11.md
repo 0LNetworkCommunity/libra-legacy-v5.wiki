@@ -8,7 +8,7 @@ sudo service libra-node stop
 The previous database will fail if you try to run libra-node with it.
 ```
 sudo rm -rf ~/node_data/libradb
-sudo rm -f ~/node_date/key_store.json
+sudo rm -f ~/node_data/key_store.json
 ```
 
 2. Pull v3.0.11
