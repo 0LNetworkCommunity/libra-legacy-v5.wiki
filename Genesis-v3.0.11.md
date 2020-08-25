@@ -20,19 +20,19 @@ cd ~/libra/util
 make compile genesis
 ```
 
-4. Check waypoint
+3. Check waypoint
 You should check node_data/genesis_waypoint.txt, and node_data/miner.toml that it has the waypoint: 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c
 
 ```
 cat ~/node_data/genesis_waypoint.txt
 ```
 
-5. Remove database
+4. Remove database
 ```
 rm -rf ~/node_data/libradb
 ```
 
-6. Start libra-node daemon
+5. Start libra-node daemon
 
 ```
 cd ~/libra/util/
