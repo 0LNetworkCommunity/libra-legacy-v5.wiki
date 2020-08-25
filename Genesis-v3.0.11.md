@@ -30,7 +30,7 @@ cat ~/node_data/miner.toml
 
 4. Remove previous database
 
-The previous database will cause side-effects if you try to run node.
+The previous database will fail if you try to run libra-node with it.
 ```
 rm -rf ~/node_data/libradb
 ```
