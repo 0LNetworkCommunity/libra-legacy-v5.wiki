@@ -35,11 +35,16 @@ cd ~/libra/util
 make init keys genesis
 ```
 5. Check waypoint
-You should check node_data/genesis_waypoint.txt, and node_data/miner.toml that it has the waypoint: 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c
+You should check that the waypoint 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c , appears in all the files.
+
+- node_data/genesis_waypoint.txt
+- node_data/key_store.json
+- node_data/miner.toml that it has the waypoint: 
 
 ```
 cat ~/node_data/genesis_waypoint.txt
-cat ~/node_data/miner.toml
+cat ~/node_data/key_store.toml | grep waypoint
+cat ~/node_data/miner.toml | grep waypoint
 ```
 
 6. Start libra-node daemon
