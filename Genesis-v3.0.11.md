@@ -25,6 +25,7 @@ You should check node_data/genesis_waypoint.txt, and node_data/miner.toml that i
 
 ```
 cat ~/node_data/genesis_waypoint.txt
+cat ~/node_data/miner.toml
 ```
 
 4. Remove database
