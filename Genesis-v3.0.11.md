@@ -21,14 +21,15 @@ git checkout v3.0.11
 
 3. Compile 
 
-Note: There's no need to do the `register` step, but there's no harm if you do.
-
 ```
 cd ~/libra/util
 make compile
 ```
 
 4. recreate key storage and run genesis in one step
+
+Note: There's no need to do the `register` step, but there's no harm if you do.
+
 ```
 cd ~/libra/util
 make init keys genesis
