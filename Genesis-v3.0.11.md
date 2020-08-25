@@ -28,7 +28,9 @@ cat ~/node_data/genesis_waypoint.txt
 cat ~/node_data/miner.toml
 ```
 
-4. Remove database
+4. Remove previous database
+
+The previous database will cause side-effects if you try to run node.
 ```
 rm -rf ~/node_data/libradb
 ```
