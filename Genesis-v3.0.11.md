@@ -12,6 +12,7 @@ git checkout v3.0.11
 ```
 
 2. Compile and run genesis in one step
+
 (Do not `register` step)
 
 ```
