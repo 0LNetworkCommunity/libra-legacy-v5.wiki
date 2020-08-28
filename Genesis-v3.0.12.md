@@ -19,6 +19,8 @@ git fetch
 git checkout v3.0.12 --force
 ```
 
+Confirm the commit is: b69c1aca42de0b9c18db5f9b4c49a38ce2259ea1
+
 3. Compile 
 
 ```
