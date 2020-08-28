@@ -16,7 +16,7 @@ sudo rm -f ~/node_data/key_store.json
 ```
 cd libra
 git fetch
-git checkout v3.0.12
+git checkout v3.0.12 --force
 ```
 
 3. Compile 
