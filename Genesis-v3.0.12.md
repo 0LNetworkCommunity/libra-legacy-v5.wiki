@@ -36,7 +36,7 @@ make init keys genesis
 ```
 5. Check waypoint
 
-You should check that all files have the right waypoint 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c
+You should check that all files have the right waypoint XXXXX Fill in here when we have one XXXXX
 
 - node_data/genesis_waypoint.txt
 - node_data/key_store.json
