@@ -11,12 +11,12 @@ sudo rm -rf ~/node_data/libradb
 sudo rm -f ~/node_data/key_store.json
 ```
 
-2. Pull v3.0.12
+2. Pull v3.0.13
 
 ```
 cd libra
 git fetch
-git checkout v3.0.12 --force
+git checkout v3.0.13 --force
 ```
 
 Confirm the commit is: b69c1aca42de0b9c18db5f9b4c49a38ce2259ea1 ('reduce prune window')
