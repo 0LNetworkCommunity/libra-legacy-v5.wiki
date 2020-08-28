@@ -28,6 +28,20 @@ cd ~/libra/util
 make compile
 ```
 
+Note you may way to use `screen` to build all the binaries in the background, so even if you close your terminal you don't lose progress.
+
+
+```
+#create screen to run in background
+screen -S ol
+cd ~/libra/util
+make compile
+# <ctrl+a, ctrl+d> to detach, and leave running in background.
+# screen -r to reattach
+```
+
+
+
 4. recreate key storage and run genesis in one step
 
 Note: There's no need to do the `register` step, but there's no harm if you do.
