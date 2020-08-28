@@ -19,7 +19,7 @@ git fetch
 git checkout v3.0.13 --force
 ```
 
-Confirm the commit is: b69c1aca42de0b9c18db5f9b4c49a38ce2259ea1 ('reduce prune window')
+Confirm the commit is: 7e8ead95e0c66a35ac6ad20ac857bf171382aa15 ('Merge lg-experiments')
 
 3. Compile 
 
