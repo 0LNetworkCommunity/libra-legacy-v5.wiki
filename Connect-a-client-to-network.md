@@ -4,10 +4,17 @@
 1. You need a validator ip address which you will use to connect. (Use port 8080)
 2. Waypoint: you will start with the genesis waypoint if you've recently launched a debug-net.
 
-For example:
+For example, from within the node:
 ```
-cargo run --bin cli -- -u http://142.93.191.147:8080 --waypoint 0:3c2916b46b1cdd9b67097d1c6b5c89c3362935606a0e5f0db9de4f6d3775461c
+cargo run --bin cli -- -u http://localhost:8080 --waypoint 0:748d5ac58ba11e5b620630d7debe9bd32e9a58bbe63cf129dc80f2c810aa6733
 ```
+
+# Sample commands
+
+### check miner state
+`ol miner_state <account>`
+### check miner state
+`ol miner_state <account>`
 
 
 
