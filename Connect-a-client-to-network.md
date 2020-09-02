@@ -11,8 +11,12 @@ cargo run --bin cli -- -u http://localhost:8080 --waypoint 0:748d5ac58ba11e5b620
 
 # Sample commands
 
-### check miner state
-`ol miner_state <account>`
+### check account state
+`query account_state <account>` or `q as <account>`
+
+### check account balance
+`query balance <account>` or `q b <account>`
+
 ### check miner state
 `ol miner_state <account>`
 
