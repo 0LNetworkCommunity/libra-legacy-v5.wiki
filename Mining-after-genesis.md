@@ -27,6 +27,11 @@ export NODE_ENV=prod
 miner start
 ```
 
+## Check mining state
+
+After a block gets submitted (or after a crash in case of block_1), you can from another terminal or screen instance connect to the network and query for state. Use these directions to connect a libra client and execute: `ol miner_state <account>`.
+https://github.com/OLSF/libra/wiki/Connect-a-client-to-network
+
 ## Using `screen`
 IMPORTANT: if you would like to exit the `screen` but keep the miner working, (miner to run in the background) you must "unhook" your terminal from the screen instance.
 unhook the terminal with key strokes:
