@@ -9,7 +9,7 @@ For example, from within the node:
 cargo run --bin cli -- -u http://localhost:8080 --waypoint 0:748d5ac58ba11e5b620630d7debe9bd32e9a58bbe63cf129dc80f2c810aa6733
 ```
 
-# Sample commands
+## example commands
 
 ### check account state
 `query account_state <account>` or `q as <account>`
