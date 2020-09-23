@@ -1,4 +1,4 @@
-# functional tests
+# Functional tests
 Evaluates Move modules. This exists primarily for testing Move Stdlib files. Tests are written in Move. There are declarations to set up simple mocks, and perform basic system level checks.
 
 Notable exceptions: any test that requires a system level information that is not included in the basic checks, needs to be tested with e2e. This is because the executor in the functional test framework does not run consensus protocols (e.g. voting, validator management, etc). The framework also only keeps shallow copies of related information (i.e. simulated number of validators is 10 by default, even though none of them actually exist to vote on blocks). This test framework is described in [this article from Libra blog](https://libra.org/en-US/blog/how-to-use-the-end-to-end-tests-framework-in-move/) (despite the poor naming convention, the article describes functional tests). E.g. If you need information about the validator-set from blockmetadata. This will not be available in functional-tests, because there is only a "faked" VM with state inserted, and that state does not include validator-sets (as of Jun 20 2020).
@@ -6,28 +6,22 @@ Notable exceptions: any test that requires a system level information that is no
 Run with:
 
 ``` 
-# (optional) If you get errors build your stdlib files first, this *should* happened automatically with cargo test below
-cd language/stdlib
-cargo run -- --no-doc
+# Run the tests
+> cd language/move-lang/functional-tests
+> cargo test <optional: keyword for test or directory name>
+# example
+> cargo test 0L
 
-# run the tests
-
-
-cd language/move-lang/functional-tests
-cargo test <optional: keyword for test or directory name>
-# e.g. > cargo test 0L
-
-Tests can be parallelized. If you suspect side-effects. Run with 
-cargo test <keyword> -- --test-threads 1
-# e.g. > cargo test 0L -- --test-threads 1
+# Tests can be parallelized. If you suspect side-effects. Run with 
+> cargo test <keyword> -- --test-threads 1
+# example
+> cargo test 0L -- --test-threads 1
 
 
 ```
 ### Writing tests
 TEST SETUP: If you add a "validator", functional tests will add only that validator to genesis. By default 0L tests load 3 random validators on genesis. This is slow. So adding a dummy validator will only run the initialize_miners once instead of three times, and speeds up testing..
 `//! account: dummy-prevents-genesis-reload, 100000 ,0, validator`
-
-
 
 # e2e tests
 Can test transactions and simulate a network with 10 validators. These tests exist primarily to check system properties by submitting transactions. Tests are written in Rust
