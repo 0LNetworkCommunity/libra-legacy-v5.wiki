@@ -34,5 +34,6 @@ The mapping of prefix is available in this table.
 | 2040        | No content. Eg: the validator is not present |
 | 4010        | Unauthorized - only 0x0 address can execute the function |
 | 4011        | Unauthorized - only allowed in testnet |
+| 4012        | Unauthorized - only sender must match address of struct queried |
 | 5120        | Arithmetic error |
 
