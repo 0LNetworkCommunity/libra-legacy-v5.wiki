@@ -6,7 +6,7 @@ The indexing starts with 01.
 
 ## File Prefix
 The file prefix is generally based on first character and counter. Alphabet to number conversion: a=01, b=02, ... z=26. The next two digits form the counter, which starts at 0 and is incremented if two files have same first character.
-For example: ReconfigureOL = r(18) + counter(00)
+For example: Reconfigure = r(18) + counter(00)
 The prefix would be 1801.
 
 The mapping of prefix is available in this table. 
