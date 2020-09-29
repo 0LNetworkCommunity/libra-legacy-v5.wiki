@@ -15,6 +15,7 @@ The mapping of prefix is available in this table.
 | ------------- |:-------------:| 
 | 0101     | Autopay |
 | 0701     | Globals |
+| 1201     | LibraAccount |
 | 1301     | MinerState |
 | 1401     | NodeWeight |
 | 1801     | Reconfigure |
