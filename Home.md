@@ -3,7 +3,7 @@
 
 ## Start here
 
-Testing 0L:
+Testing:
 https://github.com/OLSF/libra/wiki/Testing-0L
 
 Start a local dev network (swarm):
