@@ -38,3 +38,13 @@ The mapping of prefix is available in this table.
 | 4012        | Unauthorized - only sender must match address of struct queried |
 | 5120        | Arithmetic error |
 
+## For Test Asserts
+
+- Prefix with hexspeak `7e57` ("TEST")
+- Delimit with `000`
+- Append the prefix for the module being tested (e.g. NodeWeight `1401`). 
+- Append an index of the assert that should produce an error, e.g `01`.
+
+```
+Transaction::assert(Vector::length<address>(&vec) == 6, 7e57000140101);
+```
