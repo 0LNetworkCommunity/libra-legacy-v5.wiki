@@ -40,7 +40,7 @@ The mapping of prefix is available in this table.
 
 ## For Test Asserts
 
-- Prefix with hexspeak `7e57` ("TEST")
+- Prefix with hexspeak `7357` ("TEST")
 - Delimit with `000`
 - Append the prefix for the module being tested (e.g. NodeWeight `1401`). 
 - Append an index of the assert that should produce an error, e.g `01`.
