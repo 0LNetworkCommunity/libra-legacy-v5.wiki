@@ -48,11 +48,12 @@ The mapping of prefix is available in this table.
 
 ## For Test Asserts
 
-- Prefix with hexspeak `7357` ("TEST")
-- Delimit with `000`
+- Prefix with leetspeak `7357` ("TEST")
 - Append the prefix for the module being tested (e.g. NodeWeight `1401`). 
+- Append the index of the `script` being tested, e.g.`01`.
 - Append an index of the assert that should produce an error, e.g `01`.
+- Append Error code e.g. 4010.
 
 ```
-Transaction::assert(Vector::length<address>(&vec) == 6, 7e57000140101);
+Transaction::assert(Vector::length<address>(&vec) == 6, 7357140101014010);
 ```
