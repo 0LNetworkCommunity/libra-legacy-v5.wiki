@@ -1,8 +1,15 @@
-The error codes have four components:
-The file prefix (generally the first character and a counter), index of function (found in file), index of assets in that function, and the error issue code (similar to HTTP). 
+Move does not have a string type. Errors are displayed as integers. This is the encoding of error codes 0L has standardized. Does not apply to Libra association code.
 
-For instance: Reconfig there could be a general number e.g 1801 appended by an index for the function like e.g 06 for process_outgoing,  then an index of all errors within that function, e.g. on the second assert "02" So then you could have 180106024010 
-The indexing starts with 01.
+The error codes have four components:
+
+- The file prefix (generally the first character and a counter). e.g `1801` in `Reconfig`module
+- index of function (found in file). e.g. `06` for `process_outgoing`
+- index of `Assert` in that function e.g. `02` for the second `Transaction::Assert`
+- and the error issue code (similar to HTTP). `4010` for `unauthorized`.
+
+For instance: `Reconfig` there could be a file prefix number e.g `1801` appended by an index for the function like e.g `06` for `process_outgoing`,  then an index of all errors within that function, e.g. on the second assert `02`.
+
+The result is an error code `1801` & `06` & `02` & `4010` === `180106024010`
 
 ## File Prefix
 The file prefix is generally based on first character and counter. Alphabet to number conversion: a=01, b=02, ... z=26. The next two digits form the counter, which starts at 0 and is incremented if two files have same first character.
