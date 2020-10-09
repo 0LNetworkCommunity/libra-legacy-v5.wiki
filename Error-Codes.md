@@ -30,7 +30,9 @@ The mapping of prefix is available in this table.
 | 1801     | Reconfigure |
 |1901      | Subsidy |
 | 1902     | Stats |
+| 1903     | Stagingnet |
 | 2001     | TransactionFee |
+| 2002     | Testnet |
 | 2201     | ValidatorUniverse |
 
 
