@@ -27,7 +27,7 @@ cargo run --release
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
 ```
-RUST_LOG="debug" cargo run -p libra-swarm -- -n 4 -l -c ./saved_logs
+cargo run -p libra-swarm -- -n 4 -l -c ~/libra/saved_logs
 ```
 ## Connect a client
 
