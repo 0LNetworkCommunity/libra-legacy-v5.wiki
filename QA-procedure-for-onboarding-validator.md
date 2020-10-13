@@ -1,5 +1,7 @@
 ## Prepare a debug net from fixtures.
 
+Fixtures are here: [Makefile](https://github.com/OLSF/libra/blob/OLv3/util/Makefile)
+
 Start a debug net with fixtures from alice, bob, carol, dave, with fixtures in `../util/Makefile`
 ```
 alice = 142.93.191.147
@@ -16,7 +18,7 @@ When complete:
 
 The network will start.
 
-## onboard workflow for Eve
+## onboard tx for Eve
 
 Eve will be the new validator.
 There is a fixture called ../fixtures/val_init.json which uses the same test data as in the Makefile for Eve.
@@ -24,3 +26,19 @@ There is a fixture called ../fixtures/val_init.json which uses the same test dat
 From the `alice` machine, submit a miner onboarding transaction with
 
 `miner onboard --file ../fixtures/val_init.json`
+
+Check that Eve has a balance of 0, by connecting a client. 
+
+## Start Eve's node
+NOTE: It's not clear if Eve can cannot a node, unless the configuration is submitted correctly. It's also not clear what the node.configs.toml needs to be for EVE.
+
+Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
+```
+eve = 104.131.32.62
+```
+
+```
+cd libra/util
+make init keys genesis daemon
+```
+
