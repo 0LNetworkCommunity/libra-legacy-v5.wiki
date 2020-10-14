@@ -24,22 +24,24 @@ When complete:
 The network will start, with four nodes.
 
 
-Query with client to confirm Eve (`e9fbaf07795acc2e675961eb7649acdf`) does not have an account. And that there are 4 validators in set.
+With client, query balance to confirm `eve` (`e9fbaf07795acc2e675961eb7649acdf`) does not have an account. And that there are 4 validators in set.
 
 ```
 #From another connected validator, e.g. bob
 cd libra/util/
 make client
 
-libra% ol ms e9fbaf07795acc2e675961eb7649acdf
+libra% q b e9fbaf07795acc2e675961eb7649acdf
 ```
 
 You should see: epoch info:
 ```
 INFO 2020-10-14 20:11:25 testsuite/cli/src/libra_client.rs:296 Verified epoch changed to EpochState [epoch: 1, validator: ValidatorSet: [07dcd9c8: 1, 4a6dcca7: 1, 5831d5f6: 1, f094dfc3: 1, ]]
 ```
-and no account for `eve`
+and no account for `eve`:
+```
 [ERROR] Failed to get balances: No account exists at e9fbaf07795acc2e675961eb7649acdf
+````
 
 ## Start Eve's node
 Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
