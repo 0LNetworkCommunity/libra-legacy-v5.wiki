@@ -62,6 +62,13 @@ WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer 4a6dcca7 is no
 WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer 5831d5f6 is not connected
 WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer f094dfc3 is not connected
 ```
+
+The other nodes will see this log, showing a failure to connect:
+
+```
+WARN 2020-10-14 03:58:33 network/src/peer_manager/mod.rs:903 Connection from /ip4/134.122.115.12/tcp/55822 failed to upgrade noise: client connecting to us with an unknown public key: [X25519 public key: a6c74b1789e1a6974e62a6c5bbed691714b0c515f9080a8b73b102d39769a040]
+```
+
 ## Onboard tx for Eve
 
 Eve will be the new validator.
