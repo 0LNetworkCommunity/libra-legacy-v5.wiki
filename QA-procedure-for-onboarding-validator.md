@@ -10,6 +10,11 @@ carol = 104.131.56.224
 dave = 104.131.32.62
 ```
 
+Note the set_layout file in the github genesis backend should EXCLUDE `eve`:
+operators = ["alice", "bob", "carol", "dave"]
+owners = ["alice", "bob", "carol", "dave"]
+association = ["null"]
+
 The ../utils/Makefile, automates this process.
 1. Checkout `git reset --hard origin/onboarding`
 2. `cd libra/util/ && make compile register` (on each node)
