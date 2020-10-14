@@ -90,4 +90,8 @@ Note that:
 2. the epoch reconfiguration  needs to happen at its regular time.
 3. eve must must be in the new validator set.
 
+If successful, on the epoch change, you will see sync requests in `eve` logs:
 
+```
+DEBUG 2020-10-14 20:32:24 state-synchronizer/src/coordinator.rs:883 [state sync] request next chunk. peer_id: PeerNetworkId(e9fbaf07795acc2e675961eb7649acdf, 07dcd9c8d1dbaaa16118
+```
