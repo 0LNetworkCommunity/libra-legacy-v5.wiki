@@ -11,17 +11,54 @@ dave = 104.131.32.62
 ```
 
 The ../utils/Makefile, automates this process.
-1. Checkout `git pull && git checkout onboarding`
-1. `cd libra/util/ && make compile register` (on each node)
+1. Checkout `git reset --hard origin/onboarding`
+2. `cd libra/util/ && make compile register` (on each node)
 When complete:
-2. `cd libra/util/ && make genesis daemon` (on each node).
+3. `cd libra/util/ && make genesis daemon` (on each node).
 
-The network will start.
+The network will start, with four nodes.
 
-## onboard tx for Eve
+
+Query with client to confirm Eve (`e9fbaf07795acc2e675961eb7649acdf`) does not have an account. And that there are 4 validators in set.
+
+```
+#From another connected validator, e.g. bob
+cd libra/util/
+make client
+
+libra% ol ms e9fbaf07795acc2e675961eb7649acdf
+```
+
+You should see: epoch info:
+```
+INFO 2020-10-14 20:11:25 testsuite/cli/src/libra_client.rs:296 Verified epoch changed to EpochState [epoch: 1, validator: ValidatorSet: [07dcd9c8: 1, 4a6dcca7: 1, 5831d5f6: 1, f094dfc3: 1, ]]
+```
+and no account for `eve`
+[ERROR] Failed to get balances: No account exists at e9fbaf07795acc2e675961eb7649acdf
+
+## Start Eve's node
+Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
+```
+eve = 134.122.115.12
+```
+
+```
+cd libra/util/
+make init keys genesis daemon
+```
+
+The expected output from eve's node is that it cannot connect to anyone:
+
+```
+WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer 07dcd9c8 is not connected
+WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer 4a6dcca7 is not connected
+WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer 5831d5f6 is not connected
+WARN 2020-10-14 20:19:50 network/src/peer_manager/mod.rs:471 Peer f094dfc3 is not connected
+```
+## Onboard tx for Eve
 
 Eve will be the new validator.
-There is a fixture called ../fixtures/val_init.json which uses the same test data as in the Makefile for Eve.
+There is a fixture called ../fixtures/val_init.json which uses the same test keys/mnem as in the Makefile for Eve.
 
 From the `alice` machine, submit a miner onboarding transaction with
 
@@ -38,16 +75,12 @@ make client
 libra% ol ms e9fbaf07795acc2e675961eb7649acdf
 ```
 
-## Start Eve's node
-NOTE: It's not clear if Eve can cannot a node, unless the configuration is submitted correctly. It's also not clear what the node.configs.toml needs to be for EVE.
+## Observe Eve's logs.
+Expected behavior: on the next epoch change `eve` will be added to the validator set, and the other validators will recognize the pubkeys from `eve` machine.
 
-Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
-```
-eve = 134.122.115.12
-```
+Note that:
+1. the tx above needs to be accepted.
+2. the epoch reconfiguration  needs to happen at its regular time.
+3. eve must must be in the new validator set.
 
-```
-cd libra/util/
-make init keys genesis daemon
-```
 
