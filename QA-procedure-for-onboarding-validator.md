@@ -29,7 +29,9 @@ From the `alice` machine, submit a miner onboarding transaction with
 
 Check that Eve has a balance of 0, by connecting a client. 
 ```
-libra/util/$ make client
+cd libra/util/
+make client
+
 libra% ol ms e9fbaf07795acc2e675961eb7649acdf
 ```
 
@@ -38,7 +40,7 @@ NOTE: It's not clear if Eve can cannot a node, unless the configuration is submi
 
 Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
 ```
-eve = 104.131.32.62
+eve = 134.122.115.12
 ```
 
 ```
