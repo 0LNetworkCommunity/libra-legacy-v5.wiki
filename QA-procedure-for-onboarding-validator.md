@@ -28,6 +28,10 @@ From the `alice` machine, submit a miner onboarding transaction with
 `miner onboard --file ../fixtures/val_init.json`
 
 Check that Eve has a balance of 0, by connecting a client. 
+```
+libra/util/$ make client
+libra% ol ms e9fbaf07795acc2e675961eb7649acdf
+```
 
 ## Start Eve's node
 NOTE: It's not clear if Eve can cannot a node, unless the configuration is submitted correctly. It's also not clear what the node.configs.toml needs to be for EVE.
@@ -38,7 +42,6 @@ eve = 104.131.32.62
 ```
 
 ```
-cd libra/util
-make init keys genesis daemon
+libra/util/$ make init keys genesis daemon
 ```
 
