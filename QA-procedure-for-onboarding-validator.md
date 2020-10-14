@@ -44,6 +44,7 @@ eve = 134.122.115.12
 ```
 
 ```
-libra/util/$ make init keys genesis daemon
+cd libra/util/
+make init keys genesis daemon
 ```
 
