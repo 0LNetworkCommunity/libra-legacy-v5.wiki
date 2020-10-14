@@ -25,7 +25,10 @@ There is a fixture called ../fixtures/val_init.json which uses the same test dat
 
 From the `alice` machine, submit a miner onboarding transaction with
 
-`miner onboard --file ../fixtures/val_init.json`
+```
+cd ~/node_data
+miner onboard --file ~/libra/fixtures/val_init.json
+```
 
 Check that Eve has a balance of 0, by connecting a client. 
 ```
