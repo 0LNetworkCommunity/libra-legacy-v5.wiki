@@ -29,6 +29,10 @@ cargo run --release
 ```
 cargo run -p libra-swarm -- -n 4 -l -c ~/libra/saved_logs
 ```
+
+for OLv4: 
+`cargo run -p libra-swarm -- --libra-node ~/libra/target/debug/libra-node`
+
 ## Connect a client
 
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
