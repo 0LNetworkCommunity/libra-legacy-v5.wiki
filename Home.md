@@ -29,6 +29,8 @@ E2E tests
 Start swarm
 
 `cargo run -p libra-swarm -- -n 4 -l -c ~/libra/saved_logs`
+for OLv4: 
+`cargo run -p libra-swarm -- --libra-node ~/libra/target/debug/libra-node`
 
 Connect a client
 
