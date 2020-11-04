@@ -24,7 +24,7 @@ Functional tests
 
 E2E tests 
 
-`cargo test -p language-e2e-tests -- 0L --nocapture`
+`cargo xtest -p language-e2e-tests 0L --nocapture`
 
 Start swarm
 
