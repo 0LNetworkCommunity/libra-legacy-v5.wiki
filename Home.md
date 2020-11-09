@@ -26,9 +26,8 @@ E2E tests
 
 `cd language/e2e-tests && cargo test 0l`
 
-Start swarm
-
-`cargo run -p libra-swarm -- --libra-node ~/libra/target/debug/libra-node`
+Start swarm, storing configs to temp
+`cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/.0L/temp`
 
 Connect a client
 
