@@ -22,16 +22,13 @@ cargo run --release
 
 # 2. start swarm with `libra-swarm`
 
--  from root path enable rust debugging and 
-- -n <number of nodes to simulate>
+From project root:
+
+cargo run -p libra-swarm -- [libra-node binary path] -c [storage] -n [number of nodes to simulate]
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
-```
-cargo run -p libra-swarm -- -n 4 -l -c ~/libra/saved_logs
-```
 
-for OLv4: 
-`cargo run -p libra-swarm -- --libra-node ~/libra/target/debug/libra-node`
+`cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c swarm_temp/`
 
 ## Connect a client
 
