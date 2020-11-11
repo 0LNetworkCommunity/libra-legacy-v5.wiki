@@ -1,3 +1,9 @@
+Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
+````
+miner keygen // creates new keys
+miner genesis // creates your proof of work
+make register // registers your data to a shared github repo
+```
 
 ## 0. Generate Github Token
 
@@ -61,5 +67,8 @@ cat ~/.0L/miner/miner.toml
 ```
 make register
 ```
+
+Check your data at github.com/0LSF/experimental-genesis
+
 - Troubleshooting: 
 -- You need to have a github.txt with a github token in your `~/.0L/node` path
