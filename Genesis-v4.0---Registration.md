@@ -29,7 +29,7 @@ Or to DIY:
 * You may encounter errors related to memory running out.
 * Dependencies such as jq and rq are platform specific. The makefile targets Ubuntu.
 
-## 2. Generate new account and keys, Miner
+## 2. Generate new account and keys
 
 You will have new accounts and keys. * Do not reuse previous mnemonic *
 This step will generate keys, and a miner.toml config file in `~/.0L/miner/`
