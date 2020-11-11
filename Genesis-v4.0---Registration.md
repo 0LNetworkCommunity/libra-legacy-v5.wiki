@@ -39,22 +39,22 @@ miner keygen
 ```
 IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
-## 3. Complete your miner profile
 
-Add IP address of the miner
-chain_id: must be "7:experimental"
-
-```
-~/.0L/miner/miner.toml
-```
-
-## 4. Mine your genesis block
+## 3. Mine your genesis block
+TODO: Prompt for IP address if none exists in miner.
 
 This will mine your block_0.json, the proof of work. 
 ```
 cd <project root>
 miner genesis
 ```
+
+#### Troubleshooting
+Check your miner profile
+```
+cat ~/.0L/miner/miner.toml
+```
+
 
 ## 5. Register for genesis
  
