@@ -1,8 +1,11 @@
 Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
 ```
-miner keygen #creates new keys
-miner genesis #creates your proof of work
-make register #registers your data to a shared github repo
+#creates new keys
+miner keygen
+#creates your proof of work
+miner genesis
+#registers your data to a shared github repo
+make register 
 ```
 
 ## 0. Generate Github Token
