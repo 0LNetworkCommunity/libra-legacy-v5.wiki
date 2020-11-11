@@ -1,8 +1,8 @@
 Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
 ```
-miner keygen // creates new keys
-miner genesis // creates your proof of work
-make register // registers your data to a shared github repo
+miner keygen #creates new keys
+miner genesis #creates your proof of work
+make register #registers your data to a shared github repo
 ```
 
 ## 0. Generate Github Token
@@ -10,6 +10,11 @@ make register // registers your data to a shared github repo
 NOTE: Check if you already have one from previous testnet genesis in `~/node_data/github.txt`
 
 https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token
+
+```
+mkdir ~/.0L/node
+cat <github token> > ~/.0L/node
+```
 
 ## 1.  Build project
 
