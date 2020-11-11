@@ -1,14 +1,17 @@
 
 0. Generate Github Token
 
-NOTE: Check if you already have one from previous tests in ~/node_data/github.txt, 
+NOTE: Check if you already have one from previous testnet genesis in `~/node_data/github.txt`
 
-1.  Build the release
+https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token
+
+1.  Build project
 
 If you have an existing version of the Libra service running, make sure to stop it:
 ```
 sudo service libra-node stop
 ```
+
 Install all dependencies and compile in one step, with the Makefile helper.
 
 ```
