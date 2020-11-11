@@ -1,5 +1,5 @@
 Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
-````
+```
 miner keygen // creates new keys
 miner genesis // creates your proof of work
 make register // registers your data to a shared github repo
@@ -62,7 +62,7 @@ cat ~/.0L/miner/miner.toml
 ```
 
 
-## 5. Register for genesis
+## 4. Register for genesis
  
 ```
 make register
