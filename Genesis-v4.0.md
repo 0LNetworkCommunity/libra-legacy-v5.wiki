@@ -37,10 +37,9 @@ This step will generate keys, and a miner.toml config file in `~/.0L/miner/`
 ```
 miner keygen
 ```
+IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
-## 3. IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
-
-## 4. Complete your miner profile
+## 3. Complete your miner profile
 
 Add IP address of the miner
 chain_id: must be "7:experimental"
@@ -49,7 +48,7 @@ chain_id: must be "7:experimental"
 ~/.0L/miner/miner.toml
 ```
 
-## 5. Mine your genesis block
+## 4. Mine your genesis block
 
 This will mine your block_0.json, the proof of work. 
 ```
@@ -57,7 +56,7 @@ cd <project root>
 miner genesis
 ```
 
-## 6. Register for genesis
+## 5. Register for genesis
  
 ```
 make register
