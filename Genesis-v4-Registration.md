@@ -58,8 +58,8 @@ IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 Check all your data in miner.toml is correct with `make check`. Otherwise edit it in `$HOME/.0L/miner.toml`
 ```
 $ make check
-account: 3F480CB2D996CEC005C736B506927373
-github_token: sdfg
+account: 3F48012938129deadbeef
+github_token: your0000000secret
 ip: 5.5.5.5
 node path: /root/.0L
 github_org: OLSF
