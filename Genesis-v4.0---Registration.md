@@ -1,6 +1,11 @@
+Have these things ready:
+- A github token
+- A fun statement
+- The IP address of your node.
+
 Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
 ```
-#creates new keys
+#creates new keys, and initializes a miner.toml file
 miner keygen
 #creates your proof of work
 miner genesis
@@ -55,7 +60,7 @@ IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
 
 ## 3. Mine your genesis block
-TODO: Prompt for IP address if none exists in miner.
+Check all your data in miner.toml is correct with `make check`. Otherwise edit it in `$HOME/.0L/miner.toml`
 
 This will mine your block_0.json, the proof of work. 
 ```
@@ -71,6 +76,7 @@ cat ~/.0L/miner/miner.toml
 
 
 ## 4. Register for genesis
+
  
 ```
 make register
