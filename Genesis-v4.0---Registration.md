@@ -19,10 +19,7 @@ NOTE: Check if you already have one from previous testnet genesis in `~/node_dat
 
 https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token
 
-```
-mkdir ~/.0L/node
-cat <github token> > ~/.0L/node
-```
+In the step `miner keygen` below you will be asked for this.
 
 ## 1.  Build project
 
@@ -59,8 +56,21 @@ miner keygen
 IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
 
-## 3. Mine your genesis block
+## 3. Pause and check your work ##
 Check all your data in miner.toml is correct with `make check`. Otherwise edit it in `$HOME/.0L/miner.toml`
+```
+$ make check
+account: 3F480CB2D996CEC005C736B506927373
+github_token: sdfg
+ip: 5.5.5.5
+node path: /root/.0L
+github_org: OLSF
+github_repo: dev-genesis
+env: prod
+test mode:
+```
+
+## 4. Mine your genesis block
 
 This will mine your block_0.json, the proof of work. 
 ```
@@ -74,8 +84,7 @@ Check your miner profile
 cat ~/.0L/miner/miner.toml
 ```
 
-
-## 4. Register for genesis
+## 5. Register for genesis
 
  
 ```
@@ -84,5 +93,5 @@ make register
 
 Check your data at github.com/0LSF/experimental-genesis
 
-- Troubleshooting: 
--- You need to have a github.txt with a github token in your `~/.0L/node` path
+- Troubleshooting:
+-- If you get an HTTP 404 error. You need to have a `~/.0L/github_token.txt` with a valid github token.
