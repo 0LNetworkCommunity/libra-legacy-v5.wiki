@@ -31,12 +31,10 @@ Install all dependencies and compile in one step, with the Makefile helper.
 ```
 cd <project root>
 git checkout v4.0rc1
-make install
+make deps // installs ubuntu dependencies and rust
+make bins // builds the necessary binaries for registration
 ```
-Or to DIY:
-```
-<instructions>
-```
+
 
 #### Troubleshooting
 * You may encounter errors related to Rust, version should be 1.4.6
