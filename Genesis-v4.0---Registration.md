@@ -5,12 +5,10 @@ Have these things ready:
 
 Assuming you have a github token, and the binaries installed, you should be able to complete registration with three steps:
 ```
-#creates new keys, and initializes a miner.toml file
-miner keygen
-#creates your proof of work
-miner genesis
-#registers your data to a shared github repo
-make register 
+miner keygen // creates new keys, and initializes a miner.toml file
+miner genesis // creates your proof of work
+make register // registers your data to a shared github repo
+
 ```
 
 ## 0. Generate Github Token
