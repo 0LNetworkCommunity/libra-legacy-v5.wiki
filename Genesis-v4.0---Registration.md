@@ -30,7 +30,7 @@ Install all dependencies and compile in one step, with the Makefile helper.
 
 ```
 cd <project root>
-git checkout v4.0
+git checkout v4.0rc1
 make install
 ```
 Or to DIY:
