@@ -3,10 +3,10 @@
 
 1. You need a validator ip address which you will use to connect. Can be `localhost` if running from node (Use port 8080)
 2. Waypoint: you can start with the genesis waypoint if you are within 100 epochs of genesis, otherwise provide a more recent waypoint.
+3. Chain Id: `7` for experimental or `4` for swarm
 
-For example, from within a node using the experimental-net genesis waypoint:
 ```
-cargo run -p cli -- -u http://localhost:8080 --chain-id 7 --waypoint <waypoint>
+cargo run -p cli -- -u http://localhost:8080 --chain-id <id> --waypoint <waypoint>
 ```
 
 ## Example commands
