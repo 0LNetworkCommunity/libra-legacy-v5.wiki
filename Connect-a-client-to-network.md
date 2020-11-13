@@ -6,7 +6,7 @@
 
 For example, from within a node using the experimental-net genesis waypoint:
 ```
-cargo run --bin cli -- -u http://localhost:8080 --waypoint 0:748d5ac58ba11e5b620630d7debe9bd32e9a58bbe63cf129dc80f2c810aa6733
+cargo run -p cli -- -u http://localhost:8080 --chain-id 7 --waypoint <waypoint>
 ```
 
 ## Example commands
