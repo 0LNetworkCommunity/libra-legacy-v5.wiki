@@ -44,13 +44,18 @@ make bins // builds the necessary binaries for registration
 ## 2. Generate new account and keys
 
 You will have new accounts and keys. * Do not reuse previous mnemonic *
-This step will generate keys, and a miner.toml config file in `~/.0L/miner/`
+This step will:
+
+- generate keys
+- save your Github Token to ~/.0L/github_token.txt
+- generate miner configs `~/.0L/miner.toml`
+- mine the block_0.json
 
 ```
-miner keygen
+make ceremony
 ```
 
-You will be prompted to enter the IP address of your node.
+You will be prompted to enter the Github token above, IP address of your node, and a (fun) personal statement.
 
 IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
@@ -69,23 +74,9 @@ env: prod
 test mode:
 ```
 
-## 4. Mine your genesis block
 
-This will mine your block_0.json, the proof of work. 
-```
-cd <project root>
-miner genesis
-```
+## 4. Register for genesis
 
-#### Troubleshooting
-Check your miner profile
-```
-cat ~/.0L/miner/miner.toml
-```
-
-## 5. Register for genesis
-
- 
 ```
 make register
 ```
