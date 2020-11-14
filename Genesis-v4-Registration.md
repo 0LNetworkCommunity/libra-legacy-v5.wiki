@@ -32,6 +32,7 @@ Clone the project onto your machine. Cd into the project directory. Checkout the
 git clone https://github.com/OLSF/libra.git
 cd <project root>
 git checkout v4.0rc3
+sudo apt install make // install make (if needed)
 make deps // installs ubuntu dependencies and rust
 make bins // builds the necessary binaries for registration
 ```
