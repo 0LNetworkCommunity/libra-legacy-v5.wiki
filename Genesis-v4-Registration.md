@@ -71,7 +71,7 @@ github_token: your0000000secret
 ip: 5.5.5.5
 node path: /root/.0L
 github_org: OLSF
-github_repo: dev-genesis
+github_repo: experimental-genesis
 env: prod
 test mode:
 ```
