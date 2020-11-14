@@ -31,7 +31,7 @@ Clone the project onto your machine. Cd into the project directory. Checkout the
 ```
 git clone https://github.com/OLSF/libra.git
 cd <project root>
-git checkout v4.0rc3
+git checkout v4.0rc5
 sudo apt install make // install make (if needed)
 make deps // installs ubuntu dependencies and rust. 
           // it's best to exit your terminal and log in again to automatically have Cargo's bin dir added to your path
