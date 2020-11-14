@@ -26,9 +26,10 @@ If you have an existing version of the Libra service running, make sure to stop 
 sudo service libra-node stop
 ```
 
-Install all dependencies and compile in one step, with the Makefile helper.
+Clone the project onto your machine. Cd into the project directory. Checkout the correct tag. Install all dependencies and compile in one step, with the Makefile helper.
 
 ```
+git clone https://github.com/OLSF/libra.git
 cd <project root>
 git checkout v4.0rc3
 make deps // installs ubuntu dependencies and rust
