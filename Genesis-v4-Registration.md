@@ -33,7 +33,8 @@ git clone https://github.com/OLSF/libra.git
 cd <project root>
 git checkout v4.0rc3
 sudo apt install make // install make (if needed)
-make deps // installs ubuntu dependencies and rust
+make deps // installs ubuntu dependencies and rust. 
+          // it's best to exit your terminal and log in again to automatically have Cargo's bin dir added to your path
 make bins // builds the necessary binaries for registration
 ```
 
