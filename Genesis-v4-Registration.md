@@ -49,6 +49,9 @@ This step will generate keys, and a miner.toml config file in `~/.0L/miner/`
 ```
 miner keygen
 ```
+
+You will be prompted to enter the IP address of your node.
+
 IMMEDIATELY SAVE YOUR MNEMONIC TO A PASSWORD MANAGER
 
 
