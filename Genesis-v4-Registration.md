@@ -30,7 +30,7 @@ Install all dependencies and compile in one step, with the Makefile helper.
 
 ```
 cd <project root>
-git checkout v4.0rc1
+git checkout v4.0rc2
 make deps // installs ubuntu dependencies and rust
 make bins // builds the necessary binaries for registration
 ```
