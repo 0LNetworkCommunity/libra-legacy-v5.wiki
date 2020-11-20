@@ -22,7 +22,7 @@ The miner will resume mining. The first block to be created is block_1.json (whi
 
 From your `screen` instance you can run:
 ```
-# go to the directory that encloses your /blocks/ path
+# from any directory
 export NODE_ENV=prod
 miner start
 ```
