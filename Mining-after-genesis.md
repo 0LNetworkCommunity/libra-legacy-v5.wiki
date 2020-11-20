@@ -26,10 +26,11 @@ From your `screen` instance you can run:
 export NODE_ENV=prod
 miner start
 ```
+WARNING: If you don't set node env as above, you will generate a "test" proof, which takes 1 second. If that happened, delete ~/.0L/blocks/block_1.json (and any others made) and resume.
 
 ## Check mining state
 
-After a block gets submitted (or after a crash in case of block_1), you can from another terminal or screen instance connect to the network and query for state. Use these directions to connect a libra client and execute: `ol miner_state <account>`.
+After a block gets submitted (or after a crash in case of block_1), you can from another terminal or screen instance connect to the network and query for state. Use these directions to connect a libra client and execute: `node miner_state <account>`.
 https://github.com/OLSF/libra/wiki/Connect-a-client-to-network
 
 ## Using `screen`
@@ -43,10 +44,6 @@ To return to screen and the background miner tasks, you can reattach to the scre
 ```
 screen -r miner
 ```
-
-## Bug in 3.0.13
-
-The first block mined and submitted (block_1.json) will cause the miner to crash. Most likely the block was submitted successfully, but the miner crashed while waiting for the response. After the crash you can resume mining with the instructions above, and subsequent blocks will continue to be produced and submitted successfully.
 
 
 ### Common issues with screen:
