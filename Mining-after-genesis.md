@@ -2,8 +2,6 @@
 
 These instructions are to run the 0L `miner` app. This creates VDF proof of work, and submits to the chain sequentially.
 
-Warning: There is a bug in v3.0.13, that requires you to start the miner a second time after the block_1 is created, more below.
-
 ## Start a `screen` instance
 
 Make `screen` work for backgrounding and resuming sessions:
@@ -15,16 +13,16 @@ note: you may want to use separated `screen` instances for different purposes li
 ## Confirm the files
 
 you should have 
-- node_data/blocks/block_0.json
-- node_data/miner.toml
+- ~/.0L/blocks/block_0.json
+- ~/.0L/key_store.json
+- ~/.0L/miner.toml
 
 ## Resume the miner
 The miner will resume mining. The first block to be created is block_1.json (which takes as the preimage input the sha256 hash of block_0.json)
 
-You can run:
+From your `screen` instance you can run:
 ```
 # go to the directory that encloses your /blocks/ path
-cd ~/node_data/
 export NODE_ENV=prod
 miner start
 ```
