@@ -3,7 +3,7 @@ The e2e test simulates the oracle process, by updating the stdlib to include a n
 
 ### Generate fixtures.
 - on every major Stdlib upgrade (including renaming of structs), new fixtures for e2e tests need to be generated.
-The main fixtures is a fixture_upgraded_stdlib.mv.
+The main fixtures is a `fixture_upgraded_stdlib.mv`.
 The important feature of this file is that it is essentially identical to the stdlib (in development) with one exception, it contains a function foo() which is only located in it.
 
 1. Uncomment the code at the end of Upgrade.move, which includes foo()
@@ -13,7 +13,7 @@ The important feature of this file is that it is essentially identical to the st
 3. Create a concatenated stdlib.mv file.
 `cargo run --release -- --create-upgrade-payload`
 -- this should output a file
-4. Copy concatenated file from stdlib/staged/stdlib.mv, to fixtures/upgrade_payload/foo_stdlib.mv
+4. Copy concatenated file from `stdlib/staged/stdlib.mv`, to `fixtures/upgrade_payload/foo_stdlib.mv`
 
 5. Important, you must now *comment away* the foo() code again in Upgrade.move.
 6. Rebuild stdlib again.  Otherwise the e2e test will be starting from an stdlib which includes foo(), when it should not.
