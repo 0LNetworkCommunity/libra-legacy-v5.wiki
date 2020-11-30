@@ -9,10 +9,15 @@ The important feature of this file is that it is essentially identical to the st
 1. Uncomment the code at the end of Upgrade.move, which includes foo()
 
 2. Run the stdlib compiler to include stdlib with the dummy function in Upgrade.
+
 `cargo run --release`
+
 3. Create a concatenated stdlib.mv file.
+
 `cargo run --release -- --create-upgrade-payload`
+
 -- this should output a file
+
 4. Copy concatenated file from `stdlib/staged/stdlib.mv`, to `fixtures/upgrade_payload/foo_stdlib.mv`
 
 5. Important, you must now *comment away* the foo() code again in Upgrade.move.
