@@ -2,7 +2,7 @@
 The e2e test simulates the oracle process, by updating the stdlib to include a new function, foo().
 
 ### Generate fixtures.
-- on every major Stdlib upgrade (including renaming of structs), new fixtures for e2e tests need to be generated.
+On every major Stdlib refactor (including renaming of *resource structs*), new fixtures for e2e tests need to be generated.
 The main fixtures is a `fixture_upgraded_stdlib.mv`.
 The important feature of this file is that it is essentially identical to the stdlib (in development) with one exception, it contains a function foo() which is only located in it.
 
