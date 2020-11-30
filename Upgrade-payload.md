@@ -1,19 +1,20 @@
-For e2e Testing
+## For e2e Testing
 The e2e test simulates the oracle process, by updating the stdlib to include a new function, foo().
 
-Generate fixtures.
+### Generate fixtures.
 - on every major Stdlib upgrade (including renaming of structs), new fixtures for e2e tests need to be generated.
 The main fixtures is a fixture_upgraded_stdlib.mv.
 The important feature of this file is that it is essentially identical to the stdlib (in development) with one exception, it contains a function foo() which is only located in it.
 
+1. Uncomment the code at the end of Upgrade.move, which includes foo()
 
+2. Run the stdlib compiler to include stdlib with the dummy function in Upgrade.
+`cargo run --release`
+3. Create a concatenated stdlib.mv file.
+`cargo run --release -- --create-upgrade-payload`
+-- this should output a file
+4. Copy concatenated file from stdlib/staged/stdlib.mv, to fixtures/upgrade_payload/foo_stdlib.mv
 
-- Uncomment the code at the end of Upgrade, which includes foo()
-- Run the stdlib compiler to include stdlib with the dummy function in Upgrade.
-
-- 
-cargo run --release -- --create-upgrade-payload
-
-- copy file from stdlib/staged/stdlib.mv, to stdlib/tests/fixture_upgraded_stdlib.mv
-
-Important, you must now comment the code again in Upgrade, and rebuild stdlib again.  Otherwise the e2e test will be starting from an stdlib which includes foo(), when it should not.
+5. Important, you must now *comment away* the foo() code again in Upgrade.move.
+6. Rebuild stdlib again.  Otherwise the e2e test will be starting from an stdlib which includes foo(), when it should not.
+`cargo run --release`
