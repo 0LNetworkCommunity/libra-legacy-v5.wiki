@@ -16,7 +16,7 @@ The important feature of this file is that it is essentially identical to the st
 
 `cargo run --release -- --create-upgrade-payload`
 
--- this should output a file
+- this should write a stdlib file to stdlib/staged/
 
 4. Copy concatenated file from `stdlib/staged/stdlib.mv`, to `fixtures/upgrade_payload/foo_stdlib.mv`
 
