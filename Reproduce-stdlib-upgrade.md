@@ -24,14 +24,17 @@ This will create enough state for a mock pre-upgrade mainnet.
 
 3. Stop the node on all nodes alice, bob, carol.
 
-### Upgrade 1: Stage the `libra-node` upgrade
+### Upgrade 1: Stage the `libra-node` upgrade (Rust)
 
 Now the validators will update the Rust code first, and run a new node.
 
 1. Checkout user-role branch
-3. Make start
 
-### Upgrade 2: Stage the `stdlib` upgrade
+3. restart the nodes, with old state
+
+`make start`
+
+### Upgrade 2: Stage the `stdlib` upgrade (Move)
 
 1. Switch to screen with cli: screen -rd cli
 
@@ -43,7 +46,14 @@ Now the validators will update the Rust code first, and run a new node.
 libra% `account recover <mnemonic file>`, or `a r <mnemonic file>`
 
 - alice
+  `a r /root/libra/fixtures/mnemonic/alice.mnem`
+
+- bob
+  `a r /root/libra/fixtures/mnemonic/bob.mnem`
+
+- carol
   `a r /root/libra/fixtures/mnemonic/carol.mnem`
+
 
 4. Send upgrade Transaction in CLI
 
@@ -60,6 +70,14 @@ libra% `oracle upgrade <sender account> <path to stdlib compile>`, or `o u <send
 - carol
 
 `o u E660402D586AD220ED9BEFF47D662D54 /root/libra/fixtures/upgrade_payload/foo_stdlib.mv`
+
+### Watch for upgrade
+
+On Epoch 2 you should see
+
+```
+
+```
 
 ### Troubleshooting
 
