@@ -61,7 +61,7 @@ libra% `oracle upgrade <sender account> <path to stdlib compile>`, or `o u <send
 
 - alice
 
-`o u e660402d586ad220ed9beff47d662d54 /root/libra/fixtures/upgrade_payload/foo_stdlib.mv`
+`o u 4c613c2f4b1e67ca8d98a542ee3f59f5 /root/libra/fixtures/upgrade_payload/foo_stdlib.mv`
 
 - bob
 
