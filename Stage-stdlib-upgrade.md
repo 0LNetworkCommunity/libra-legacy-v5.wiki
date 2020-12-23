@@ -17,12 +17,29 @@
 
 `git checkout 4.2rc2 --force`
 
-2. Start network with `make smoke` on each
+2. Start network with on each node
+
+`screen -rd node`
+
+`miner start`
+
 - Let it run for 60 seconds (until next devnet epoch)
+
+3. Run the miner on each node for a few blocks (or resubmit from any left from previous runs)
+
+`screen -rd miner`
+
+`miner start`
+
+- Stop after 2 blocks or more. (ctrl+c)
 
 This will create enough state for a mock pre-upgrade mainnet.
 
-3. Stop all nodes alice, bob, carol. (ctrl+c from `make smoke` screen).
+4. Stop all nodes alice, bob, carol. (ctrl+c from `make smoke` screen).
+
+- `screen -rd node`
+
+- ctrl + c
 
 ### Upgrade 1: Stage the `libra-node` upgrade (Rust)
 
@@ -71,14 +88,24 @@ libra% `oracle upgrade <sender account> <path to stdlib compile>`, or `o u <send
 
 `o u E660402D586AD220ED9BEFF47D662D54 /root/libra/fixtures/upgrade_payload/foo_stdlib.mv`
 
-### Watch for upgrade
-
-On Epoch 2 you should see
-
-```
-
-```
-
-### Troubleshooting
+#### Troubleshooting
 
 If you get SEQUENCE_NUMBER_TOO_OLD, try sending tx again. It’s just that the client doesn’t have the current sequence number if miner is running in background.
+
+If you get `413` error. Check the node.yaml and confirm that the json_rpc: content_length is 400000 (400kb)
+
+
+### Watch for upgrade
+
+`tail -f ~/.0L/node.log | grep -e reached -e upgrade -e publish`
+
+On the next epoch at round 2 you should see:
+
+```
+======================================  round is 2
+====================================== checking upgrade
+====================================== Consensus has been reached in the previous block
+====================================== published 59 modules
+====================================== end publish module at 1608755241615084
+```
+
