@@ -33,7 +33,7 @@ Note: use absolute path with `swarm_temp`
 
 Connect a client
 
-`cargo run -p cli -- -u http://localhost:8080 --chain-id 7 --waypoint <waypoint>`
+`cargo run -p cli -- -u http://localhost:8080 --chain-id 1 --waypoint <waypoint>`
 
 ## Debug-Net
 How to tests the debug-net
