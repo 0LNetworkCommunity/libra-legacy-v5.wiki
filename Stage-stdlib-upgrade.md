@@ -22,7 +22,7 @@
 
 This will create enough state for a mock pre-upgrade mainnet.
 
-3. Stop all nodes alice, bob, carol. // ctrl+c from libra node
+3. Stop all nodes alice, bob, carol. (ctrl+c from `make smoke` screen).
 
 ### Upgrade 1: Stage the `libra-node` upgrade (Rust)
 
