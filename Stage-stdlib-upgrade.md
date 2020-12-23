@@ -12,7 +12,7 @@
 
 `screen -rd node`
 
-### Mock mainnet state
+### Mock mainnet
 1. Checkout the mainnet version: 
 
 `git checkout 4.2rc2 --force`
@@ -22,7 +22,7 @@
 
 This will create enough state for a mock pre-upgrade mainnet.
 
-3. Stop the node on all nodes alice, bob, carol.
+3. Stop all nodes alice, bob, carol. // ctrl+c from libra node
 
 ### Upgrade 1: Stage the `libra-node` upgrade (Rust)
 
