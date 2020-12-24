@@ -42,9 +42,11 @@ How to tests the debug-net
 
 ## Getting Started with Move
 
-Run the demos
+Run our demos:
+
 https://github.com/OLSF/libra/wiki/Getting-Started-with-Move:-Persistence
 
-Guide to Move Language
+A good guide to Move Language:
+
 https://move-book.com/
 
