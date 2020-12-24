@@ -40,7 +40,10 @@ How to tests the debug-net
 
 [Client and Node QA](https://github.com/OLSF/libra/wiki/LibraClient-Test-Tutorials)
 
-## Reading
+## Getting Started with Move
+
+Run the demos
+https://github.com/OLSF/libra/wiki/Getting-Started-with-Move:-Persistence
 
 Guide to Move Language
 https://move-book.com/
