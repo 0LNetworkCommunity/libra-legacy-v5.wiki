@@ -4,8 +4,10 @@
 4. tail -f ~/logs/node.log | grep -e upgrade -e publish : checking upgrade
 
 
-In a new terminal
+In a new terminal:
+
 screen -rd cli
+
 make client 
 
 
