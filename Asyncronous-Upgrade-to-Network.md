@@ -36,3 +36,11 @@ screen -rd cli
 Quit the client to ensure the latest version is loaded.
 
 `make client`
+
+Recover the keys
+a r /root/libra/fixtures/mnemonic/carol.mnem
+
+Command Line 1: 
+tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
+
+Screen Node:
