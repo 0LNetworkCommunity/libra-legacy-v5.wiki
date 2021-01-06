@@ -14,4 +14,4 @@ Enable Autopay on `alice`:
 
 Set autopay instruction, `alice` pays `eve`:
 
-`a ca 4c613c2f4b1e67ca8d98a542ee3f59f5 1 3dc18d1cf61faac6ac70e3a63f062e4b 1000 50`
+`a ca 4c613c2f4b1e67ca8d98a542ee3f59f5 1 3dc18d1cf61faac6ac70e3a63f062e4b 10 10`
