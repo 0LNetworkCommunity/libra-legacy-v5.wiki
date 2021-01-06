@@ -4,7 +4,7 @@
 
 `cargo run --release -- --create-upgrade-payload`
 
-- this should write a stdlib file to stdlib/staged/
+- this should write a stdlib file to stdlib/staged/stdlib.mv
 
 
 ## For e2e Testing
