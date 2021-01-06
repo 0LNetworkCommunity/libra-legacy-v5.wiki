@@ -19,7 +19,9 @@ a r /root/libra/fixtures/mnemonic/carol.mnem
 
 In the node screen:
 
-git fetch && git checkout v4.2.3-rc.1 --force
+`git fetch && git checkout v4.2.3-rc.1 --force`
 
 HEAD is now at d6a0eb9bc cli tool to create autopay instruction
+
+Upgrade the libra node
 
