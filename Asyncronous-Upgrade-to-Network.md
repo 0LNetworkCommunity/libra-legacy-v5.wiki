@@ -25,3 +25,5 @@ HEAD is now at d6a0eb9bc cli tool to create autopay instruction
 
 Upgrade the libra node
 
+`cargo build -p libra-node --release && sudo cp -f ~/libra/target/release/libra-node /usr/local/bin/libra-node`
+
