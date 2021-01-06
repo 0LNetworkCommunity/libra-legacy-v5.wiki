@@ -2,7 +2,7 @@
 
 1. Create a concatenated stdlib.mv file.
 
-`cargo run --release -- --create-upgrade-payload`
+`cargo run --release -p stdlib -- --create-upgrade-payload`
 
 - this should write a stdlib file to stdlib/staged/stdlib.mv
 
