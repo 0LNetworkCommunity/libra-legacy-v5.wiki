@@ -1,3 +1,12 @@
+## For Upgrades
+
+1. Create a concatenated stdlib.mv file.
+
+`cargo run --release -- --create-upgrade-payload`
+
+- this should write a stdlib file to stdlib/staged/
+
+
 ## For e2e Testing
 The e2e test simulates the oracle process, by updating the stdlib to include a new function, foo().
 
