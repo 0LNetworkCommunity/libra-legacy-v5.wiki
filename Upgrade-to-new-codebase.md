@@ -12,8 +12,9 @@ make client
 
 In the client:
 
-1. Derives the key pairs:
+1. Derive the key pairs:
 a r /root/libra/fixtures/mnemonic/carol.mnem
-
+2. q b <#0 address>
+3. 
 
 
