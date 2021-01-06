@@ -28,3 +28,11 @@ Upgrade the libra node
 `cargo build -p libra-node --release && sudo cp -f ~/libra/target/release/libra-node /usr/local/bin/libra-node`
 
 `make daemon`
+
+
+In the cli screen: 
+screen -rd cli
+
+Quit the client to ensure the latest version is loaded.
+
+`make client`
