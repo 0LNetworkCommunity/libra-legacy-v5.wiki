@@ -44,3 +44,4 @@ Command Line 1:
 tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
 
 Screen Node:
+cargo run --release -p stdlib -- --create-upgrade-payload
