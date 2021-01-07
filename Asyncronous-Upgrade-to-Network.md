@@ -19,11 +19,13 @@ Look for this section:
 json_rpc: address: "127.0.0.1:8080"
     batch_size_limit: 20
     page_size_limit: 1000
-    **content_length_limit: 32768**
+    content_length_limit: 32768
 ````
 Change the last line to:
 
 `content_length_limit: 400000`
+
+**Note: that's 400,000, or 400kb**
 
 ### 1. Build new release of libra-node
 1. Pull the release `v4.2.3`
