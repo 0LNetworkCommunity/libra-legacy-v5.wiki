@@ -51,7 +51,7 @@ The next step creates a file in `language/stdlib/staged/stdlib.mv`.
 
 `cargo run --release -p stdlib -- --create-upgrade-payload`
 
-Check if the latest file is created: ls -l language/stdlib/staged/stdlib.mv
+Check if the latest file is created: `ls -l language/stdlib/staged/stdlib.mv`
 
 ### 4. From a CLI issue the `oracle upgrade` command to vote on upgrade.
 Start a client
