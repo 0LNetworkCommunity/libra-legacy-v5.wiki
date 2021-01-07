@@ -96,3 +96,12 @@ in the node logs you will see:
 ====================================== end publish module at <timestamp>
 
 ```
+
+## Trouble Shooting:	
+1. Server returned error: reqwest::Error { kind: Status(413), url: "http://localhost:8080/" }
+
+-- Ensure you updated ~/.0L/node.yaml file	
+
+2. Transaction submission failed with error: JsonRpcError { code: -32001, message: "Server error: VM Validation error: INSUFFICIENT_BALANCE_FOR_TRANSACTION_FEE", data: Some(StatusCode(INSUFFICIENT_BALANCE_FOR_TRANSACTION_FEE)) }
+
+-- This is likely testnet and you don't have balance from mining.
