@@ -63,6 +63,16 @@ tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking up
 
 `oracle upgrade <0th address>  /root/libra/ language/stdlib/staged/stdlib.mv`
 
+`waiting for 88E74DFED34420F2AD8032148280A84B with sequence number 54
+.......................
+transaction executed!
+no events emitted
+Successfully finished execution`
+
+### Command Line 1: 
+====================================== published 59 modules
+====================================== end publish module at 1609978606365859
+
 ## Trouble Shooting:
 1. Server returned error: reqwest::Error { kind: Status(413), url: "http://localhost:8080/" } --> Ensure you updated ~/.0L/node.yaml file
 2. Transaction submission failed with error: JsonRpcError { code: -32001, message: "Server error: VM Validation error: INSUFFICIENT_BALANCE_FOR_TRANSACTION_FEE", data: Some(StatusCode(INSUFFICIENT_BALANCE_FOR_TRANSACTION_FEE)) }
