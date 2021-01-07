@@ -43,9 +43,11 @@ To observe the "upgrade tick" you can tail logs like this:
 
 `tail -f ~/logs/node.log | grep -e upgrade -e publish`
 
-you will see 'checking upgrade' once per epoch
+you will see at block 2 of every epoch:
+`====================================== checking upgrade`
 
 ### 3. (Move) Build the concatenated stdlib.mv binary.
+The next step creates a file in `language/stdlib/staged/stdlib.mv`.
 
 `cargo run --release -p stdlib -- --create-upgrade-payload`
 
@@ -59,9 +61,37 @@ You will be prompted for your mnemonic.
 
 Check your accounts are recovered in client with: `account list`.
 
-### 5. Upgrade happens on the next epoch after 2/3 operators have reached consensus on upgrade.
+#### THE UPGRADE TRANSACTION
+You will use your account address followed by the stdlib binary path.
+`oracle upgrade <address> <absolute file path to stdlib>`
+
+Which will look like
+`oracle upgrade 88E74DFED34420F2AD8032148280A84B /root/libra/language/stdlib/staged/stdlib.mv`
+NOTE THE ABSOLUTE PATH.
+
+If your tx is successful:
+```
+`waiting for 88E74DFED34420F2AD8032148280A84B with sequence number 54
+.......................
+transaction executed!
+no events emitted
+Successfully finished execution`
+```
+
+### Command Line 1: 
+
+### 5. Upgrade tally
+
+The upgrade happens on every "upgrade tick" (block 2 of the epoch) on the epoch following when 2/3 operators have reached consensus on upgrade.
+
+in the node logs you will see
+====================================== checking upgrade
+====================================== consensus reached
+====================================== published 59 modules
+====================================== end publish module at <timestamp>
 
 
+# Deprecated notes
 In a new terminal:
 
 To access cli: screen -rd cli
