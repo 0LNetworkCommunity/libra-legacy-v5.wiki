@@ -47,3 +47,7 @@ tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking up
 `cargo run --release -p stdlib -- --create-upgrade-payload`
 
 Check if the latest file is created: `ls -l language/stdlib/staged/stdlib.mv`
+
+### Screen cli
+
+`oracle upgrade <0th address>  /root/libra/ language/stdlib/staged/stdlib.mv`
