@@ -48,6 +48,20 @@ tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking up
 
 Check if the latest file is created: `ls -l language/stdlib/staged/stdlib.mv`
 
+vim ~/.0L/node.yaml
+json_rpc:
+  address: "127.0.0.1:8080"
+  batch_size_limit: 20
+  page_size_limit: 1000
+  content_length_limit: 32768
+>content_length_limit: 400000
+
+`make daemon`
+
 ### Screen cli
 
 `oracle upgrade <0th address>  /root/libra/ language/stdlib/staged/stdlib.mv`
+
+## Trouble Shooting:
+1. Server returned error: reqwest::Error { kind: Status(413), url: "http://localhost:8080/" } --> Ensure you updated ~/.0L/node.yaml file
+2. 
