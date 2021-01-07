@@ -63,13 +63,15 @@ Check your accounts are recovered in client with: `account list`.
 
 #### THE UPGRADE TRANSACTION
 You will use your account address followed by the stdlib binary path.
-`oracle upgrade <address> <absolute file path to stdlib>`
+`oracle upgrade <0th address in wallet> <absolute file path to stdlib>`
 
 Which will look like:
 
-`oracle upgrade 88E74DFED34420F2AD8032148280A84B /root/libra/language/stdlib/staged/stdlib.mv`
+`oracle upgrade 88E74DFED34420F2AD8032148280A84B /root/libra/language/stdlib/staged/stdlib.mv`  **NOTE THE ABSOLUTE PATH.**
 
-NOTE THE ABSOLUTE PATH.
+or equivalent:
+
+`o u 0 /root/libra/language/stdlib/staged/stdlib.mv`
 
 
 If your tx is successful:
