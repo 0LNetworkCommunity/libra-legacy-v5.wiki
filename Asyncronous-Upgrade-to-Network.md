@@ -10,7 +10,7 @@ The steps for a validator operator are:
 
 
 ### 0. [Exclusive to v.4.2.3] update node.yaml
-The node configurations need to be updated from configs set at genesis:
+The node configurations need to be updated from original configs:
 
 `vim ~/.0L/node.yaml`
 
