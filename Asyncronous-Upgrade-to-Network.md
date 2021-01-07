@@ -29,6 +29,9 @@ Change the last line to:
 
 ### 1. Build new release of libra-node
 1. Pull the release `v4.2.3`
+
+`git fetch && git checkout v4.2.3 -f`
+
 2. build libra-node
 ```
 cargo run -p stdlib --release
