@@ -40,8 +40,6 @@ Quit the client to ensure the latest version is loaded.
 Recover the keys
 a r /root/libra/fixtures/mnemonic/carol.mnem
 
-### Command Line 1: 
-tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
 
 ### Screen Node:
 `cargo run --release -p stdlib -- --create-upgrade-payload`
@@ -57,6 +55,9 @@ json_rpc:
 >content_length_limit: 400000
 
 `make daemon`
+
+### Command Line 1: 
+tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
 
 ### Screen cli
 
