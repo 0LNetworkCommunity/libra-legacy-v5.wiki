@@ -28,11 +28,11 @@ Change the last line to:
 ### 1. Build new release of libra-node
 1. Pull the release `v4.2.3`
 2. build libra-node
+```
 cargo run -p stdlib --release
 cargo build -p libra-node --release
-[copy]
-
-
+cp -f ~/libra/target/release/libra-node /usr/local/bin/libra-node
+```
 
 ### 2. Restart the node daemon.
 
