@@ -31,8 +31,7 @@ Upgrade the libra node
 `make daemon`
 
 
-In the cli screen: 
-screen -rd cli
+### Screen cli
 
 Quit the client to ensure the latest version is loaded.
 
@@ -41,7 +40,7 @@ Quit the client to ensure the latest version is loaded.
 Recover the keys
 a r /root/libra/fixtures/mnemonic/carol.mnem
 
-Command Line 1: 
+### Command Line 1: 
 tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
 
 ### Screen Node:
