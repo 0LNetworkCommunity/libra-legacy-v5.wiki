@@ -9,12 +9,29 @@ The steps for a validator operator are:
 5. Upgrade happens on the next epoch after 2/3 operators have reached consensus on upgrade.
 
 
+### 0 Exclusive to v.4.2.3: update node.yaml
+The node configurations need to be updated from configs set at genesis:
+
+`vim ~/.0L/node.yaml`
+
+Look for this section:
+```
+json_rpc: address: "127.0.0.1:8080"
+    batch_size_limit: 20
+    page_size_limit: 1000
+    **content_length_limit: 32768**
+````
+Change the last line to:
+
+`content_length_limit: 400000`
+
 ### 1. Build new release of libra-node
 1. Pull the release `v4.2.3`
 2. build libra-node
 cargo run -p stdlib --release
 cargo build -p libra-node --release
 [copy]
+
 
 
 ### 2. Restart the node daemon.
@@ -31,6 +48,8 @@ you will see 'checking upgrade' once per epoch
 ### 3. (Move) Build the concatenated stdlib.mv binary.
 
 `cargo run --release -p stdlib -- --create-upgrade-payload`
+
+Check if the latest file is created: ls -l language/stdlib/staged/stdlib.mv
 
 ### 4. From a CLI issue the `oracle upgrade` command to vote on upgrade.
 Start a client
