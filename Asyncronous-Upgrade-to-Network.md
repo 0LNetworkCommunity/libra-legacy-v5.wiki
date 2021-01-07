@@ -28,6 +28,9 @@ Change the last line to:
 **Note: that's 400,000, or 400kb**
 
 ### 1. Build new release of libra-node
+
+Note: There's no need to stop daemon while building.
+
 1. Pull the release `v4.2.3`
 
 `git fetch && git checkout v4.2.3 -f`
