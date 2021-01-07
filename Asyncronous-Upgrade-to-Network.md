@@ -9,7 +9,7 @@ The steps for a validator operator are:
 5. Upgrade happens on the next epoch after 2/3 operators have reached consensus on upgrade.
 
 
-### 0 Exclusive to v.4.2.3: update node.yaml
+### 0. [Exclusive to v.4.2.3] update node.yaml
 The node configurations need to be updated from configs set at genesis:
 
 `vim ~/.0L/node.yaml`
@@ -84,11 +84,15 @@ Successfully finished execution`
 
 The upgrade happens on every "upgrade tick" (block 2 of the epoch) on the epoch following when 2/3 operators have reached consensus on upgrade.
 
-in the node logs you will see
+in the node logs you will see:
+
+```
 ====================================== checking upgrade
 ====================================== consensus reached
 ====================================== published 59 modules
 ====================================== end publish module at <timestamp>
+
+```
 
 
 # Deprecated notes
