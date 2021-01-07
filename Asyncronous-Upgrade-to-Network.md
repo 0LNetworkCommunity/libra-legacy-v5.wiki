@@ -1,5 +1,5 @@
 ## Summary
-Hot upgrades to 0L stdlib require no halting of the network and are achieved through the Upgrade Oracle. This can be done when there are non-breaking changes to the vm, and the stdlib has migrations in place in case of schema changes.
+Hot upgrades to 0L stdlib require no halting of the network and are achieved through the Upgrade Oracle. This can be done when there are non-breaking changes to the vm (rust), and the stdlib (move) has migrations in place in case of schema changes.
 
 The steps for a validator operator are:
 1. (Rust) Build the new release of `libra-node`, while node is running.
@@ -10,20 +10,36 @@ The steps for a validator operator are:
 
 
 ### 1. Build new release of libra-node
-1. Pull the branch v4.2.2
-2. Build the project
-3. make daemon
-4. tail -f ~/logs/node.log | grep -e upgrade -e publish : you will see 'checking upgrade' once per epoch
+1. Pull the release `v4.2.3`
+2. build libra-node
+cargo run -p stdlib --release
+cargo build -p libra-node --release
+[copy]
+
 
 ### 2. Restart the node daemon.
 
 `make daemon` will stop the node, and start again.
 Note: if you are tailing logs, the tail will need to be restarted since the node.log file is wiped.
 
-### 3. (Move) Build the stdlib.
+To observe the "upgrade tick" you can tail logs like this:
 
+`tail -f ~/logs/node.log | grep -e upgrade -e publish`
+
+you will see 'checking upgrade' once per epoch
+
+### 3. (Move) Build the concatenated stdlib.mv binary.
+
+`cargo run --release -p stdlib -- --create-upgrade-payload`
 
 ### 4. From a CLI issue the `oracle upgrade` command to vote on upgrade.
+Start a client
+`make client`
+
+You will be prompted for your mnemonic.
+
+Check your accounts are recovered in client with: `account list`.
+
 ### 5. Upgrade happens on the next epoch after 2/3 operators have reached consensus on upgrade.
 
 
