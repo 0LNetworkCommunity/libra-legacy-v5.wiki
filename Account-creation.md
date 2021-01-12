@@ -15,7 +15,7 @@ Prospective validators have additional configurations required onchain, some of 
 
 #### Bob
 1. Bob runs wizard
-alternatively chooseing `user`, or `val`
+alternatively choosing `user`, or `val`
 `miner wizard val`
 
 2. Answer prompts in wizard
@@ -32,7 +32,10 @@ File located in `[home]/.0L/val_init.json`
 `make client` for cli tool
 
 From cli tool:
-`account create_validator [file path to bob's manifest]`
+
+`account create_validator [file ABSOLUTE path to bob's manifest]`
+
 for example:
-`account create_validator ~/manifests/bob.val_init.json`
+
+`account create_validator /root/manifests/bob.val_init.json`
 
