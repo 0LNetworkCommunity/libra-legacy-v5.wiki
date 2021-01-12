@@ -3,12 +3,12 @@ Libra is an account based system. Similar to Ethereum no onchain state exists un
 
 0L has some safety guarantees for rate-limiting against DOS for end-user creation (and additional rate limits against changes to validator lists). 
 
-### End Users
+### Prospective End Users
 A prospective end user (Bob) creates an account using the `miner` tool. The miner will produce a VDF proof ("block") targeting 10mins on xxxx CPUs. A manifest file will be created, "user_init.json" which will be used for onboarding.
 The tool will create miner config files in [home]/.0L
 
 
-### Validator Config
+### Prospective Validators
 Prospective validators have additional configurations required onchain, some of which are potentially disruptive validator security (validator universe, validator configs, validator set inclusion). They have a separate wizard in the miner tool.
 
 ### Workflow
