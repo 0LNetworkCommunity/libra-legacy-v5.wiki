@@ -14,11 +14,11 @@ Enable Autopay on `alice`:
 `account autopay_enable 0`
 
 
-Set autopay instruction, `alice` pays `eve`:
+Set autopay instruction, `alice` pays `eve` 10% of her balance until epoch 55:
 
 `autopay_instruction | ai <sending_account> <instruction_id> <payee_account> <end_epoch> <percent_integer>`
 
-`account autopay_instruction 0 1 3dc18d1cf61faac6ac70e3a63f062e4b 10 10`
+`account autopay_instruction 0 1 3dc18d1cf61faac6ac70e3a63f062e4b 55 10`
 
 Query balances:
 ```
