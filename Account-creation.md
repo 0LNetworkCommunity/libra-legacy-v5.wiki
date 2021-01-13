@@ -33,9 +33,9 @@ File located in `[home]/.0L/val_init.json`
 
 From cli tool:
 
-`account create_validator [file ABSOLUTE path to bob's manifest]`
+`account create_validator [alice's address, or nth key in wallet] [file ABSOLUTE path to bob's manifest]`
 
 for example:
 
-`account create_validator /root/manifests/bob.val_init.json`
+`account create_validator 0 /root/manifests/bob.val_init.json`
 
