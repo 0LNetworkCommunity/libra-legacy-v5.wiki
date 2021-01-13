@@ -33,7 +33,14 @@ File located in `[home]/.0L/val_init.json`
 
 From cli tool:
 
+**If End User:**
+`account create_user [alice's address, or nth key in wallet] [file ABSOLUTE path to bob's manifest]`
+`account create_user 0 /root/manifests/bob.val_init.json`
+
+
+**If Validator:**
 `account create_validator [alice's address, or nth key in wallet] [file ABSOLUTE path to bob's manifest]`
+
 
 for example:
 
