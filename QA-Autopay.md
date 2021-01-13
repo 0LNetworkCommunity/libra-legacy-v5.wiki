@@ -6,17 +6,19 @@ e.g. alice: "talent sunset lizard pill fame nuclear spy noodle basket okay criti
 
 Create a new user `eve`:
 
-`a cu 0 /root/libra/fixtures/eve_init_stage.json`
+`account create_user 0 /root/libra/fixtures/eve_init_stage.json`
 
 
 Enable Autopay on `alice`:
-
-`a ae 0`
+`autopay_enable | ae <sending_account>`
+`account autopay_enable 0`
 
 
 Set autopay instruction, `alice` pays `eve`:
 
-`a ca 0 1 3dc18d1cf61faac6ac70e3a63f062e4b 10 10`
+`autopay_instruction | ai <sending_account> <instruction_id> <payee_account> <end_epoch> <percent_integer>`
+
+`account autopay_instruction 0 1 3dc18d1cf61faac6ac70e3a63f062e4b 10 10`
 
 Query balances:
 ```
