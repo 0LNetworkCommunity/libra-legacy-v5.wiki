@@ -22,9 +22,11 @@ Set autopay instruction, `alice` pays `eve` 10% of her balance until epoch 55:
 
 Query balances:
 ```
-q b 4c613c2f4b1e67ca8d98a542ee3f59f5
+//alice
+query balance 4c613c2f4b1e67ca8d98a542ee3f59f5
 > Balance is: 67.562705GAS
 
-q b 3dc18d1cf61faac6ac70e3a63f062e4b
+//eve
+query balance 3dc18d1cf61faac6ac70e3a63f062e4b
 > Balance is: 0.000000GAS
 ```
