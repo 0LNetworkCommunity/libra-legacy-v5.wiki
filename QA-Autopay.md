@@ -2,7 +2,7 @@ Recover the account of node 0:
 
 When logging into CLI, use the mnemonics in libra/fixtures/mnemonic/
 
-e.g. "alice": "talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse"
+e.g. alice: "talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse"
 
 Create a new user `eve`:
 
