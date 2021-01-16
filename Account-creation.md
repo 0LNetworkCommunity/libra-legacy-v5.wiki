@@ -4,8 +4,7 @@ Libra is an account based system. Similar to Ethereum no onchain state exists un
 0L has some safety guarantees for rate-limiting against DOS for end-user creation (and additional rate limits against changes to validator lists). 
 
 ### Prospective End Users
-A prospective end user (Bob) creates an account using the `miner` tool. The miner will produce a VDF proof ("block") targeting 10mins on xxxx CPUs. A manifest file will be created, "user_init.json" which will be used for onboarding.
-The tool will create miner config files in [home]/.0L
+A prospective end user (Bob) creates an account using the `miner` tool. A manifest file will be created called "account.json" which will be used for onboarding. The miner will first produce a VDF proof ("block") targeting 10mins on XXX CPUs. 
 
 
 ### Prospective Validators
@@ -14,16 +13,34 @@ Prospective validators have additional configurations required onchain, some of 
 ### Workflow
 
 #### Bob
-1. Bob runs wizard
-alternatively choosing `user`, or `val`
-`miner wizard val`
+1. Bob runs account creation wizard
+
+
+Create a new key/menmonic, produce a vdf proof, and write /.0L/blocks/block_0.json and account.json manifest
+
+```
+#creates account.json in the current path ./
+cargo run -p miner -- create
+
+#save to a different path
+cargo run -p miner -- create --path my/account/path/
+
+```
+
+For validators add `--validator`
+
+```
+#creates account.json in the current path ./
+cargo run -p miner -- create --validator
+```
+
 
 2. Answer prompts in wizard
 `statement`: a personal statement which will be in Bob's vdf proof preimage.
-`ip address`: of nodes which will be in consensus (only for validator).
+`ip address`: of nodes (only for validator).
 
 3. Send config manifest file to Alice, offline. 
-File located in `[home]/.0L/val_init.json`
+Find the account.json in the current path, or in the alternative path entered.
 
 #### Alice
 1. Alice receives Bob's manifest offline.
