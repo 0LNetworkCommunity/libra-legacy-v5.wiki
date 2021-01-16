@@ -19,7 +19,7 @@ Prospective validators have additional configurations required onchain, some of 
 Create a new key/menmonic, produce a vdf proof, and write /.0L/blocks/block_0.json and account.json manifest
 
 ```
-#creates account.json in the current path ./
+#creates account.json in the current directory `./`
 cargo run -p miner -- create
 
 #save to a different path
@@ -30,10 +30,19 @@ cargo run -p miner -- create --path my/account/path/
 For validators add `--validator`
 
 ```
-#creates account.json in the current path ./
+#creates a validator account.json (in current path)
 cargo run -p miner -- create --validator
 ```
 
+Already ran keygen and have a mnemonic, and just need the proof and account.json?
+
+```
+#creates account.json in the current path `./`
+cargo run -p miner -- create --fix
+
+#or to a different directory
+cargo run -p miner -- create --fix --path  my/account/path/
+```
 
 2. Answer prompts in wizard
 `statement`: a personal statement which will be in Bob's vdf proof preimage.
@@ -54,7 +63,7 @@ From cli tool:
 
 `account create_user [alice's address, or nth key in wallet] [file ABSOLUTE path to bob's manifest]`
 
-`account create_user 0 /root/manifests/bob.val_init.json`
+`account create_user 0 /root/manifests/bob.account.json`
 
 
 **If Validator:**
@@ -64,5 +73,5 @@ From cli tool:
 
 for example:
 
-`account create_validator 0 /root/manifests/bob.val_init.json`
+`account create_validator 0 /root/manifests/bob.account.json`
 
