@@ -15,7 +15,6 @@ Prospective validators have additional configurations required onchain, some of 
 #### Bob
 1. Bob runs account creation wizard
 
-
 Create a new key/menmonic, produce a vdf proof, and write /.0L/blocks/block_0.json and account.json manifest
 
 ```
@@ -27,6 +26,11 @@ cargo run -p miner -- create --path my/account/path/
 
 ```
 
+NOTE: for testing purposes, you may not want to wait 10mins for a proof. `NODE_ENV=test` creates proofs of 1 second in length.
+```
+NODE_ENV=test cargo run -p miner -- create --path my/account/path/
+```
+
 For validators add `--validator`
 
 ```
@@ -34,7 +38,7 @@ For validators add `--validator`
 cargo run -p miner -- create --validator
 ```
 
-Already ran keygen and have a mnemonic, and just need the proof and account.json?
+### Already ran keygen and have a mnemonic, and just need the proof and account.json?
 
 ```
 #creates account.json in the current path `./`
@@ -42,6 +46,15 @@ cargo run -p miner -- create --fix
 
 #or to a different directory
 cargo run -p miner -- create --fix --path  my/account/path/
+```
+#### Make sure the proof is valid
+
+```
+#creates account.json in the current path `./`
+cargo run -p miner -- create --check --path ./account.json
+
+# if you made an account.json while in test mode you need to have the same env variable
+NODE_ENV=test cargo run -p miner -- create --check --path ./account.json
 ```
 
 2. Answer prompts in wizard
