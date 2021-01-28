@@ -1,4 +1,4 @@
-Move is very limited in what functionality it provides us. Sometimes, it's convenient to write code in the rust language due to the increased functionality. This is done using _native_ functions in move. A very brief description on native functions can be found [here](https://move-book.com/syntax-basics/function.html#native-functions) in the move book. Note: this wiki page assumes the proper imports for code snippets.
+Move is very limited in what functionality it provides us. Sometimes, it's convenient to write code in the rust language due to the increased functionality. This is done using _native functions_ in move. A very brief description on native functions can be found [here](https://move-book.com/syntax-basics/function.html#native-functions) in the move book. Note: this wiki page assumes the proper imports for code snippets.
 
 ## Implementing native functions in 0L
 
