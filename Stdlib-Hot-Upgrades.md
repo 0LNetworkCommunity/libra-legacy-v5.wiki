@@ -9,8 +9,8 @@ The steps for a validator operator are:
 5. Upgrade happens on the next epoch after 2/3 operators have reached consensus on upgrade.
 
 
-### 0. [Exclusive to v.4.2.3] update node.yaml
-The node configurations need to be updated from original configs:
+### 0. Check HTTP content length limits in node.yaml
+The node configurations may need to be updated from original configs:
 
 `vim ~/.0L/node.yaml`
 
