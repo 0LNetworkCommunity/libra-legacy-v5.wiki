@@ -1,5 +1,11 @@
 ## For Upgrades
 
+0. Run the stdlib build.
+
+You need a newly compiled stdlib, otherwise you risk using stale code.
+
+ `cargo run --release -p stdlib`
+ 
 1. Create a concatenated stdlib.mv file.
 
 `cargo run --release -p stdlib -- --create-upgrade-payload`
