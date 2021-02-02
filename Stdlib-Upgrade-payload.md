@@ -1,4 +1,6 @@
-## For Upgrades
+## Hot Upgrades in production
+
+Generate a stdlib file which can be used in the Upgrade Oracle.
 
 0. Run the stdlib build.
 
@@ -13,7 +15,7 @@ You need a newly compiled stdlib, otherwise you risk using stale code.
 - this should write a stdlib file to `language/stdlib/staged/stdlib.mv`
 
 
-## For e2e Testing
+## e2e Testing
 The e2e test simulates the oracle process, by updating the stdlib to include a new function, foo().
 
 ### Generate fixtures.
