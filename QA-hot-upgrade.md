@@ -1,5 +1,13 @@
 ## Reproduce stdlib upgrade on devnet
 
+On a new version devnet is used for testing four cases for QA:
+- [ ] Genesis test, can start a network
+- [ ] Upgrade test, can hot upgrade from previous version
+- [ ] Sync test, after upgrade a new validator can sync
+- [ ] Miner test, after onboarding a validator can mine
+
+The tests below consider the Upgrade test, can hot upgrade from previous version
+
 ### Log into devnet nodes
 - alice
 `root@142.93.191.147`
