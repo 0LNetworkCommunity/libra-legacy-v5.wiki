@@ -25,7 +25,7 @@ Change the last line to:
 
 `content_length_limit: 400000`
 
-**Note: that's 400,000, or 400kb**
+**Note: that's 400,000 or 400kb**
 
 ### 1. Build new release of libra-node
 
