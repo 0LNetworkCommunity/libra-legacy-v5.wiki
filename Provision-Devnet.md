@@ -1,4 +1,11 @@
 # Quick start
+
+A OLSF devnet runs with the following nodes. If you have permissions connect with `shh root@ip-address`
+```
+alice = 142.93.191.147
+bob = 167.71.84.248
+carol = 104.131.56.224
+```
 On each devnet node:
 1. Pull the target commit.
 2. run `make smoke-reg` on each machine. Wait for each to complete.
