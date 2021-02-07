@@ -2,7 +2,10 @@
 
 branch `break-upgrade`
 
-## Creating a breaking stdlib binary
+## How to break an upgrade
+
+Upgrades break by changing the fields on a `resource struct` which is used in a function. Either adding a new field or removing a previous field will cause a failure. If the upgrade is executed through the usual oracle process the network will halt and be in an unrecoverable state.
+
 The module Epoch.move has a breaking version called Epoch.break, for testing.
 
 A stdlib binary is created using the .break version, and is placed in /fixtures/upgrade_payload/break_stdlib.mv
@@ -18,6 +21,18 @@ To simulate a change of schema (which breaks stdlib upgrades) the Epoch.break ad
     dummy: bool,
   }
 ```
+
+### Create break_stdlib.mv
+
+Create a `break_stdlib.mv` file by:
+
+1. uncomment the last lines in Upgrade.move to enable the foo() command. (as per a working stdlib.mv test fixture).
+2. rename Epoch.move Epoch.safe
+3. rename Epoch.break -> Epoch.move
+4. compile stdlib with `cargo run --release -p stdlib`
+5. concatenate files with `cargo run --release -p stdlib -- --create-upgrade-payload`
+
+
 
 ## With Swarm
 
