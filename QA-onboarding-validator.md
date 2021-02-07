@@ -36,7 +36,7 @@ and no account for `eve`:
 ## Start Eve's node
 Eve did not participate in genesis. She will not "register" with the same flow as the others. But the node state and keys needs to be initialized.
 ```
-eve = 134.122.115.12
+eve = 161.35.13.169
 ```
 
 The validator "wizard" tool in the `miner` app will create the necessary configurations on `eve` machine, and produce an `account.json` manifest which can be used by another node (e.g. `alice`).
