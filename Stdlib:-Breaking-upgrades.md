@@ -34,6 +34,20 @@ Create a `break_stdlib.mv` file by:
 
 NOTE: After building the fixtures REMEMBER TO REVERSE THE CHANGES AND REBUILD STDLIB BEFORE COMMITTING CHANGES
 
+
+## With e2e tests
+
+Run the test_breaking_upgrade test, which simulates four validators, with three voting. 
+
+`/e2e_testsuite> cargo test test_breaking_upgrade`
+
+You should then see:
+
+````
+thread 'tests::ol_upgrade_oracle::test_breaking_upgrade' panicked at 'Executing block prologue should succeed: ERROR { status_code: UNEXPECTED_ERROR_FROM_KNOWN_MOVE_FUNCTION }', language/testing-infra/e2e-tests/src/executor.rs:316:14
+stack backtrace:
+```
+
 ## With Swarm
 
 1. Start a swarm of one validator, [link to instructions].
@@ -47,16 +61,4 @@ In the log file `swarm_temp/logs/0.log` you should see:
 ```
 ERROR { status_code: MISCELLANEOUS_ERROR }
 CORE DUMP
-```
-
-## With e2e tests
-
-Run the test_breaking_upgrade test, which simulates four validators, with three voting. 
-
-`/e2e_testsuite> cargo test test_breaking_upgrade`
-
-You should then see:
-
-````
-'Executing block prologue should succeed: ERROR { status_code: MISCELLANEOUS_ERROR }
 ```
