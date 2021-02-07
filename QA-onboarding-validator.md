@@ -6,7 +6,6 @@ OLSF devnet should be running. To reconfigure follow this:
 
 ## Check genesis registration is correct for this test.
 
-```
 
 Note the set_layout file in the github genesis backend should EXCLUDE `eve`:
 operators = ["alice", "bob", "carol", "dave"]
