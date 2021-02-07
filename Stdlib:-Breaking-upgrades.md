@@ -27,8 +27,20 @@ To simulate a change of schema (which breaks stdlib upgrades) the Epoch.break ad
 
 `oracle upgrade 0 /root/libra/fixtures/upgrade_payload/break_stdlib.mv`
 
+In the log file `swarm_temp/logs/0.log` you should see:
+
+```
+CORE DUMP
+```
+
 ## With e2e tests
 
 Run the test_breaking_upgrade test, which simulates four validators, with three voting. 
 
 `/e2e_testsuite> cargo test test_breaking_upgrade`
+
+You should then see:
+
+````
+'Executing block prologue should succeed: ERROR { status_code: UNEXPECTED_ERROR_FROM_KNOWN_MOVE_FUNCTION }
+```
