@@ -1,13 +1,11 @@
-## Prepare a debug net from fixtures.
+##
 
-Fixtures are here: [Makefile](https://github.com/OLSF/libra/blob/OLv3/util/Makefile)
+OLSF devnet should be running. To reconfigure follow this: 
 
-Start a debug net with fixtures from alice, bob, carol, dave, with fixtures in `../util/Makefile`
-```
-alice = 142.93.191.147
-bob = 167.71.84.248
-carol = 104.131.56.224
-dave = 104.131.32.62
+[https://github.com/OLSF/libra/wiki/Provision-Devnet](https://github.com/OLSF/libra/wiki/Provision-Devnet)
+
+## Check genesis registration is correct for this test.
+
 ```
 
 Note the set_layout file in the github genesis backend should EXCLUDE `eve`:
@@ -15,14 +13,7 @@ operators = ["alice", "bob", "carol", "dave"]
 owners = ["alice", "bob", "carol", "dave"]
 association = ["null"]
 
-The ../utils/Makefile, automates this process.
-1. Checkout `git reset --hard origin/onboarding`
-2. `cd libra/util/ && make compile register` (on each node)
-When complete:
-3. `cd libra/util/ && make genesis daemon` (on each node).
-
-The network will start, with four nodes.
-
+## Check state is blank
 
 With client, query balance to confirm `eve` (`e9fbaf07795acc2e675961eb7649acdf`) does not have an account. And that there are 4 validators in set.
 
@@ -49,9 +40,10 @@ Eve did not participate in genesis. She will not "register" with the same flow a
 eve = 134.122.115.12
 ```
 
+The validator "wizard" tool in the `miner` app will create the necessary configurations on `eve` machine, and produce an `account.json` manifest which can be used by another node (e.g. `alice`).
+
 ```
-cd libra/util/
-make init keys genesis daemon
+cargo run -p miner -- val-wizard
 ```
 
 The expected output from eve's node is that it cannot connect to anyone:
@@ -72,21 +64,24 @@ WARN 2020-10-14 03:58:33 network/src/peer_manager/mod.rs:903 Connection from /ip
 ## Onboard tx for Eve
 
 Eve will be the new validator.
-There is a fixture called ../fixtures/val_init.json which uses the same test keys/mnem as in the Makefile for Eve.
+
+Use the `account.json` produced in the step above to create a new account.
+
+For convenience there is a fixture in the repo called `../fixtures/eve_init_test.json` which contains the same information as produced by `val-wizard` to save the time of copying file over.
 
 From the `alice` machine, submit a miner onboarding transaction with
 
-```
-cd ~/node_data
-miner onboard --file ~/libra/fixtures/val_init.json
-```
 
-Check that Eve has a balance of 0, by connecting a client. 
+Connect a client
 ```
 cd libra/util/
 make client
 
-libra% ol ms e9fbaf07795acc2e675961eb7649acdf
+// Submit the tx from alice for eve's account
+libra% account create_validator 0 /root/libra/fixtures/eve_init_test.json
+
+// Check that Eve has a balance of 0, by connecting a client. 
+libra% q b e9fbaf07795acc2e675961eb7649acdf
 ```
 
 ## Observe Eve's logs.
