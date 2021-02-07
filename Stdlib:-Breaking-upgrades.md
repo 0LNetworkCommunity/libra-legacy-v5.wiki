@@ -45,6 +45,7 @@ Create a `break_stdlib.mv` file by:
 In the log file `swarm_temp/logs/0.log` you should see:
 
 ```
+ERROR { status_code: MISCELLANEOUS_ERROR }
 CORE DUMP
 ```
 
@@ -57,5 +58,5 @@ Run the test_breaking_upgrade test, which simulates four validators, with three 
 You should then see:
 
 ````
-'Executing block prologue should succeed: ERROR { status_code: UNEXPECTED_ERROR_FROM_KNOWN_MOVE_FUNCTION }
+'Executing block prologue should succeed: ERROR { status_code: MISCELLANEOUS_ERROR }
 ```
