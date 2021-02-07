@@ -18,3 +18,17 @@ To simulate a change of schema (which breaks stdlib upgrades) the Epoch.break ad
     dummy: bool,
   }
 ```
+
+## With Swarm
+
+1. Start a swarm of one validator, [link to instructions].
+2. Swarm will prompt for mnemonic. Use `alice` account (see fixtures/mnemonic/alice.mnem file for mnemonic).
+3. Submit upgrade tx using the fixtures/upgrade_payload/break_stdlib.mv binary in the transaction.
+
+`oracle upgrade 0 /root/libra/fixtures/upgrade_payload/break_stdlib.mv`
+
+## With e2e tests
+
+Run the test_breaking_upgrade test, which simulates four validators, with three voting. 
+
+`/e2e_testsuite> cargo test test_breaking_upgrade`
