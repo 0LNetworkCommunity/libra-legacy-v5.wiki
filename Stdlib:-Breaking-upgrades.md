@@ -32,7 +32,7 @@ Create a `break_stdlib.mv` file by:
 4. compile stdlib with `cargo run --release -p stdlib`
 5. concatenate files with `cargo run --release -p stdlib -- --create-upgrade-payload`
 
-NOTE: REMEMBER TO REVERSE THE CHANGES AND REBUILD STDLIB BEFORE COMMITTING CHANGES
+NOTE: After building the fixtures REMEMBER TO REVERSE THE CHANGES AND REBUILD STDLIB BEFORE COMMITTING CHANGES
 
 ## With Swarm
 
