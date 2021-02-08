@@ -12,4 +12,5 @@ When prompted for mnmonic you can use /fixtures/mnemonic/alice.mnem
 
 In another terminal:
 
+From the project root (important):
 `cargo run -p miner -- swarm`
