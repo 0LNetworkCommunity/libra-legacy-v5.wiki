@@ -1,7 +1,10 @@
 
 ## Start a swarm
 
-`cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/code/rust/ol/swarm_temp -n 1 -s --cli-path target/debug/cli`
+```
+cargo build -p libra-node -p cli &&
+NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/code/rust/ol/swarm_temp -n 1 -s --cli-path target/debug/cli`
+```
 
 When prompted for mnmonic you can use /fixtures/mnemonic/alice.mnem
 
