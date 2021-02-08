@@ -27,7 +27,7 @@ E2E tests
 `cd language/e2e-tests && cargo test ol`
 
 Start swarm, storing configs to temp
-`cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp/`
+`cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c swarm_temp -n 1 -s --cli-path target/debug/cli`
 
 Note: use absolute path with `swarm_temp`
 
