@@ -41,8 +41,10 @@ eve = 161.35.13.169
 
 The validator "wizard" tool in the `miner` app will create the necessary configurations on `eve` machine, and produce an `account.json` manifest which can be used by another node (e.g. `alice`).
 
+You'll need to add some devnet flags so that the wizard uses the dev-genesis genesis repo.
+
 ```
-cargo run -p miner -- val-wizard
+cargo r -p miner -- val-wizard --chain-id 1 --github-org OLSF --repo dev-genesis --rebuild-genesis
 ```
 
 The expected output from eve's node is that it cannot connect to anyone:
