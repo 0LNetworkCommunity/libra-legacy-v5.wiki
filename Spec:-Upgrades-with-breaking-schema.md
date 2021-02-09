@@ -33,3 +33,21 @@ Every other module upstream must now import with `use 0x2::Epoch`.
 
 # Migration Pattern
 
+Every migration is on a per-module basis. That is, the logic to read from the previous state version, and initialize the new resource, will be contained in the module (e.g Epoch).
+
+## Writing a migration
+- Every module needs a migration function for each struct which is changed.
+- A struct may exist in 0x0 address, which means the vm needs to sign the change.
+- A struct may exist in a user address, which means "alice" needs to sign, or the MigrationHandler needs to sign for alice.
+
+
+## Migrating Resources in Accounts
+
+LibraAccount has a native function, create_signer(), which effectively impersonates a signature for alice. This (private) function is reserved to LibraAccount, since it is necessary to manage accounts, and also extremely insecure.
+
+TODO: Many stdlibs depend on libra account, and those will cause dependency cycling when using LibraAccount::create_signer().
+
+## Calling a migration
+
+- In LibraBlock::block_prologue there is a call maybe_migrate(), which checks if there is a migration which is due to run.
+
