@@ -44,6 +44,9 @@ The validator "wizard" tool in the `miner` app will create the necessary configu
 You'll need to add some devnet flags so that the wizard uses the dev-genesis genesis repo.
 
 ```
+make smoke-new
+
+# Is equivalent to running this command:
 cargo r -p miner -- val-wizard --chain-id 1 --github-org OLSF --repo dev-genesis --rebuild-genesis
 ```
 
