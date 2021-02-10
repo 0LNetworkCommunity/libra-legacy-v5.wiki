@@ -10,7 +10,7 @@ The tests below consider the Upgrade test, can hot upgrade from previous version
 
 ### Log into devnet nodes
 - alice
-`root@142.93.191.147`
+`root@157.230.15.42`
 
 - bob
 `root@167.71.84.248`
