@@ -2,7 +2,9 @@
 Global versioning follows a modified semver semantics. https://semver.org/
 
 MAJOR.MINOR.PATCH-Prerelease.version
-1.2.3-rc.1
+
+e.g 
+`1.2.3-rc.1`
 
 ## PATCH version
 When all changes to Rust and Move are backwards compatible, and no changes to the Stdlib data structures were made which could affect Stdlib or downstream user created modules.
