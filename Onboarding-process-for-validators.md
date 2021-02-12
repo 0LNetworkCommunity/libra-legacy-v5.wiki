@@ -25,7 +25,7 @@ On the machine with which you intend to run the validator, do the following:
 
 ## Run the `miner` package with the `keygen` subcommand.
 
-Run this as many times as you like until you settle on a mnemonic. This mnemonic is permanent, and losing it, means losing the account and balance.
+Run this as many times as you like until you settle on a mnemonic. This mnemonic is permanent, and losing it means losing the account and balance.
 
 `cargo run --release -p miner -- keygen`
 
