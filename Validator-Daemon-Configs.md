@@ -3,10 +3,11 @@ This guide will create a daemon service which runs `libra-node` and restarts on 
 
 Note that this guide:
 - targets Ubuntu 20.4.
-- assumes you have set up your environment correctly (see util/setup.sh)
-- does not describe or provision the `miner` app which is a separate concern.
+- assumes you have set up your environment correctly (see util/setup.sh).
+- does not provision the `miner` service which is a separate concern from `libra-node`.
 
-`systemd`, is a linux utility for managing long running services on linux. The miner is a long running service.
+# Background
+`systemd`, is a linux utility for managing long-running services on linux. The validation service (`libra-node`) is one such long running service. The `miner` is another, but that is out of scope for this doc.
 
 There are a few file paths you will be working from:
 
@@ -16,11 +17,13 @@ There are a few file paths you will be working from:
 
 ## Quick Start
 
-Use `make` and `<project root>/Makefile` to start the Daemon and install the daemon configs.
+This will use a `make` recipe to start the node daemon and install the daemon configs.
 
-Copy a template for systemd from `<project root>/util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as root or with a user.
+First. Copy a template for systemd from `<project root>/util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as `root` or with a `user`.
 
-Then the makefile can copy and start the service with:
+Then the makefile can do a number of things including coping that file to the usual place, and then (re)starting the service.
+
+From the project root:
 
 `make daemon`
 
