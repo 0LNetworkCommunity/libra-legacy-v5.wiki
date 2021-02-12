@@ -2,7 +2,8 @@
 
 Do the following steps on the machine you intend to run a validator.
 
-- Checkout branch `OLv4` 
+- Checkout branch `OLv4`
+
 `git fetch && git checkout OLv4 -f`
 
 - Run the `miner` package with the `keygen` subcommand.
