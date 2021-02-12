@@ -15,7 +15,7 @@ There are a few file paths you will be working from:
 - `~/<project root>/libra-node`: contains the source code
 - `~/<project root>/target/release`: will contain binaries produced by cargo
 
-## Quick Start
+# Quick Start
 
 This will use a `make` recipe to start the node daemon and install the daemon configs.
 
