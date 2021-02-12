@@ -1,7 +1,7 @@
 # Running 0L validator as a system service
 This guide will create a daemon service which runs `libra-node` and restarts on failure and on reboot. 
 
-Note that rhis guide:
+Note that this guide:
 - targets Ubuntu 20.4.
 - assumes you have set up your environment correctly (see util/setup.sh)
 - does not describe or provision the `miner` app which is a separate concern.
