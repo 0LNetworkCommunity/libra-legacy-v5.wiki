@@ -69,6 +69,9 @@ StandardError=file:/root/logs/node.log
 WantedBy=multi-user.target
 Alias=libra-node.service
 ```
+### NOTE: When you update any `*service` file, you must reload `ststemctl`
+`systemctl daemon-reload`
+
 
 # Shortcuts 
 
@@ -104,9 +107,6 @@ if you have been successful when you run you will see:
    CGroup: /system.slice/libra-node.service
            └─15499 /usr/local/bin/libra-node --config /root/.0L/node.yaml
 ```
-
-### When you update any `*service` file, you must reload
-`systemctl daemon-reload`
 
 
 ### Set up proper logging
