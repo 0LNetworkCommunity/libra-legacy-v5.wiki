@@ -19,7 +19,7 @@ There are a few file paths you will be working from:
 
 This will use a `make` recipe to start the node daemon and install the daemon configs.
 
-First. Copy a template for systemd from `<project root>/util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as `root` or with a `user`.
+First. Copy a template for systemd from `<project root>/util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as `root` or with a `user`. Note that the non-root template file needs to be edited: replace occurrences of `[USER]` with the username under which the service will run.
 
 Then the makefile can do a number of things including coping that file to the usual place, and then (re)starting the service.
 
