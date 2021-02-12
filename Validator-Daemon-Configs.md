@@ -1,23 +1,24 @@
 # Running 0L validator as a system service
-This guide will create a daemon service which runs `libra-node` and restarts on failure and on reboot. This guide does not start the `miner` which is a separate and necessary app.
+This guide will create a daemon service which runs `libra-node` and restarts on failure and on reboot. 
 
-Note: This guide was written targeting Ubuntu.
-
-Assuming you have set up your environment correctly (see util/setup.sh)
+Note that rhis guide:
+- targets Ubuntu 20.4.
+- assumes you have set up your environment correctly (see util/setup.sh)
+- does not describe or provision the `miner` app which is a separate concern.
 
 `systemd`, is a linux utility for managing long running services on linux. The miner is a long running service.
 
-note: there are different file paths. (TODO: this could be simplified)
+There are a few file paths you will be working from:
 
-- /user/root/libra/libra-node: contains the source code
-- /user/root/libra/target/release: will contain the build on successful output
-- ~/.0L/ will contain the node configurations
+- `~/.0L/` will contain the node configurations
+- `~/<project root>/libra-node`: contains the source code
+- `~/<project root>/target/release`: will contain binaries produced by cargo
 
 ## Quick Start
 
-Use the Makefile to start the Daemon and install the daemon configs.
+Use `make` and `<project root>/Makefile` to start the Daemon and install the daemon configs.
 
-Copy a template for systemd from `util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as root or with a user.
+Copy a template for systemd from `<project root>/util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as root or with a user.
 
 Then the makefile can copy and start the service with:
 
@@ -68,6 +69,12 @@ Alias=libra-node.service
 
 # Shortcuts 
 
+### Watch libra-node logs
+
+You can follow the logs by simply tailing the logs file.
+
+`tail -f ~/logs/node.log`
+
 ### Start the new service
 `make daemon` or manually:
 
@@ -98,7 +105,11 @@ if you have been successful when you run you will see:
 ### When you update the file. *service
 `systemctl daemon-reload`
 
-### see systemd logs
+
+### Set up proper logging
+
+Logs are being written to a flat file. This is not ideal
+
 https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
 `journalctl -ex # with explanations and go to end of file`
 
