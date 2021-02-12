@@ -27,7 +27,7 @@ On the machine with which you intend to run the validator, do the following:
 
 Run this as many times as you like until you settle on a mnemonic. This mnemonic is permanent, and losing it, means losing the account and balance.
 
-`cargo run --release -p miner -- --keygen`
+`cargo run --release -p miner -- keygen`
 
 ## Run the `miner` package with the `val-wizard` subcommand.
 
@@ -39,7 +39,7 @@ Inputs necessary:
 - The IP address of the node
 - A personal statement.
 
-`cargo run --release -p miner -- --val-wizard`
+`cargo run --release -p miner -- val-wizard`
 
 Remember to backup your information in the project home ~/.0L/
 
