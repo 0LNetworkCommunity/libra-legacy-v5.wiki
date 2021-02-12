@@ -48,7 +48,7 @@ Send to someone with a GAS balance that can execute the validator creation trans
 
 `cat ~/.0L/account.json`
 
-The transaction is performed through the interactive client with:
+That person will perform the transaction with the interactive client `cli`, with:
 
 `account create_validator <sender address> /path/to/account.json`
 
