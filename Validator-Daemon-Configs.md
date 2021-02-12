@@ -99,13 +99,13 @@ if you have been successful when you run you will see:
 ● miner.service - OL Node Service
    Loaded: loaded (/lib/systemd/system/miner.service; enabled; vendor preset: enabled)
    Active: active (running) since Tue 2020-06-23 16:06:38 UTC; 10min ago
- Main PID: 15499 (ol_miner)
+ Main PID: 15499 (libra-node)
     Tasks: 1 (limit: 4915)
    CGroup: /system.slice/libra-node.service
-           └─15499 /root/libra/target/release/ol_miner start
+           └─15499 /usr/local/bin/libra-node --config /root/.0L/node.yaml
 ```
 
-### When you update the file. *service
+### When you update any `*service` file, you must reload
 `systemctl daemon-reload`
 
 
