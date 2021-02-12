@@ -17,7 +17,7 @@ note: there are different file paths. (TODO: this could be simplified)
 
 Use the Makefile to start the Daemon and install the daemon configs.
 
-Copy a template for systemd from `util/libra-node.system.template` into your 0L home path, usually `~/.0L`, . There are two templates for running as root or with a user.
+Copy a template for systemd from `util/libra-node.system.template` into your 0L home path, usually `~/.0L`. There are two templates for running as root or with a user.
 
 Then the makefile can copy and start the service with:
 
