@@ -3,7 +3,7 @@
 You will need the following:
 
 - A configured machine which will be the validator node. Meaning, it can run the latest version of rust, and has a number of OS dependencies. Optionally configure with the bash script `utils/setup.sh`.
-- The fixed IP address of the node.
+- The fixed IP address of the machine.
 - A personal statement that you'd like included in your first proof and transaction.
 
 # Background
