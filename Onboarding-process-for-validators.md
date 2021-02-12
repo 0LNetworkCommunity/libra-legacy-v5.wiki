@@ -13,7 +13,7 @@ Validator configurations are complex and require multiple steps. For convenience
 
 Generating keys and completing the wizard is the first step. Next you need the validator configurations committed to the chain.
 
-Like many account based blockchains the account does not exist on-chain until the account is created through a transaction. Since newly created keys don't have and account (nor GAS balances), there is no current way to send that transaction yourself. You will need someone with an account with balance to submit the account manifest on your behalf. Note that for network safety all accounts are rate-limited from sending too many create_validator transactions.
+Like many account based blockchains the account does not exist on-chain until the account is created through a transaction. Since newly created keys don't have and account (nor GAS balances), there is no current way to send that transaction yourself. You will need someone with an account with balance to submit the account manifest on your behalf. Note that for network safety all accounts are rate-limited from sending too many `create_validator` transactions.
 
 # Quick start
 
