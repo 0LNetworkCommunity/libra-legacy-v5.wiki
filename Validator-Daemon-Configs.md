@@ -108,8 +108,7 @@ if you have been successful when you run you will see:
 
 ### Set up proper logging
 
-Logs are being written to a flat file. This is not ideal
+Logs are being written to a flat file. This is not ideal. You may want to configure `journalctl`.
 
 https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
-`journalctl -ex # with explanations and go to end of file`
 
