@@ -32,7 +32,7 @@ From the project root:
 ## Build binaries and copy to appropriate path
 Use `make bins` or alternatively:
 
-`cargo build -p miner --release && sudo cp -f ~/libra/target/release/miner /usr/local/bin/miner`
+
 `cargo build -p libra-node --release && sudo cp -f ~/libra/target/release/libra-node /usr/local/bin/libra-node`
 
 ## Validator Wizard
@@ -45,10 +45,6 @@ cd /lib/systemd/system/
 vim miner.service
 
 ```
-[Unit]
-Description=0L Miner Service
-
-[Service]
 [Unit]
 Description=Libra Node Service
 
@@ -99,8 +95,8 @@ You can follow the logs by simply tailing the logs file.
 
 if you have been successful when you run you will see:
 ```
-● miner.service - OL Node Service
-   Loaded: loaded (/lib/systemd/system/miner.service; enabled; vendor preset: enabled)
+● libra-node.service - OL Node Service
+   Loaded: loaded (/lib/systemd/system/libra-node.service; enabled; vendor preset: enabled)
    Active: active (running) since Tue 2020-06-23 16:06:38 UTC; 10min ago
  Main PID: 15499 (libra-node)
     Tasks: 1 (limit: 4915)
