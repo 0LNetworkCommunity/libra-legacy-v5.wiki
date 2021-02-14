@@ -1,19 +1,22 @@
 # Quick start
 
-If you are operating a node:
+### If you are operating a node:
 
-`make client`
+From project root: `make client`
 
-If you are connecting remotely:
+### If you are connecting remotely:
 
-- For `experimental` net: fill in the ip address of a known validator:
+- For `experimental` net:
 
-cargo run -p cli -- -u http://<IP>:8080 --chain-id 1 --waypoint 0:683185844ef67e5c8eeaa158e635de2a4c574ce7bbb7f41f787d38db2d623ae2
+Fill in the ip address of a known validator:
 
-If you are developing:
+`cargo run -p cli -- -u http://<ip>:8080 --chain-id 1 --waypoint 0:683185844ef67e5c8eeaa158e635de2a4c574ce7bbb7f41f787d38db2d623ae2`
 
-Follow in instructions in swarm, since the ports will be random on each run. Command will look like:
-cargo run -p cli -- -u http://localhost:<random> --chain-id 4 --waypoint <swarm waypoint>
+### If you are developing:
+
+Follow in instructions in swarm, since the ports will be random on each run. The command will look like:
+
+`cargo run -p cli -- -u http://localhost:<random> --chain-id 4 --waypoint <swarm waypoint>`
 
 
 # Background
@@ -53,19 +56,19 @@ If you are running a fullnode, more recent waypoints can be provided from a libr
 
 ## Example commands
 
-```
-cargo run -p cli -- -u http://localhost:8080 --chain-id <id> --waypoint <waypoint>
-```
+### Check your account state
+Tip: Use `0` as a shortcut for the 0th address of your wallet, your main account with balance.
 
+libra% `query account_state 0`
 
-### check account state
-`query account_state <account>` or `q as <account>`
+### Check a different account state
+libra% `query account_state <account>` or `q as <account>`
 
-### check account balance
-`query balance <account>` or `q b <account>`
+### Check account balance
+libra% `query balance <account>` or `q b <account>`
 
-### check miner state
-`ol miner_state <account>`
+### Check miner state
+libra% `ol miner_state <account>`
 
 
 
