@@ -21,20 +21,13 @@ Epoch Ending, and Transaction backups alone (or in combination), are not suffici
 
 EpochEnding backups, do not provide enough state for a node to start and join the network.
 
-# Testing with Swarm.
+# Repro With Devnet Nodes
 
-1. Start Swarm
+## Generate a state snapshot
 
-A swarm of one node is sufficient.
+Try to create a state snapshot, accessing the backup-service of a remote.
 
-`cd ~/libra/  && cargo build -p libra-node -p cli && cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 1 -s --cli-path target/debug/cli `
+`cargo run --release -p backup-cli --bin db-backup -- one-shot backup --backup-service-address http://157.230.15.42:6186 state-snapshot --state-version 39170318 local-fs --dir ~/epoch-archive/`
 
-2. Perform a backup, and a restore.
-
-backup-snapshot:
-
-`cargo run --release -p backup-cli --bin db-backup -- one-shot backup state-snapshot --state-version 13 local-fs --dir ~/libra/swarm_temp/0/db`
-
-restore-snapshot:
-
-`cargo run --release -p backup-cli --bin db-restore -- --target-db-dir ~/libra/swarm_temp/0/db transaction --transaction-manifest ~/libra/swarm_temp/0/db/transaction_37538428-.215e/transaction.manifest local-fs --dir ~/libra/swarm_temp/0/db`
+Fails with error:
+2021-02-15T15:09:13.011788Z [main] ERROR storage/backup/backup-cli/src/bin/db-backup.rs:125 main_impl() failed: State snapshot backup failed: request or response body error: error reading a body from connection: unexpected EOF during chunk size line
