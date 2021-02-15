@@ -12,4 +12,4 @@ When prompted for mnemonic you can use `/fixtures/mnemonic/alice.mnem`
 In another terminal:
 
 From the project root (important):
-`cargo run -p miner -- swarm`
+` NODE_ENV="test" cargo run -p miner -- swarm`
