@@ -16,7 +16,7 @@ Build dependencies:
 - pkg-config
 - libssl-dev
 
-Node management dependencies
+Node management dependencies (Makefile):
 - cmake
 - jq 
 - secure-delete 
