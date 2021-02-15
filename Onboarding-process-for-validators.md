@@ -2,7 +2,7 @@
 
 You will need the following:
 
-- A configured machine which will be the validator node. Meaning it can run the latest version of rust, and has a number of OS dependencies. For Ubuntu machines use `util/setup.sh`.
+- A configured machine which will be the validator node. Meaning it can run the latest version of rust, and has a number of [OS Dependencies](https://github.com/OLSF/libra/wiki/OS-Dependencies). For Ubuntu machines use `util/setup.sh`.
 - The fixed IP address of the machine.
 - A personal statement that you'd like included in your first proof and transaction.
 
