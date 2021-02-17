@@ -7,12 +7,11 @@ v4.2.6 is a patch to the STDLIB only, the libra-node does not change.
 - check the sha256sum
 - submit oracle upgrade tx
 
+# Stdlib Hot Upgrade
 
 ## checkout v4.2.6
 
 `git fetch && git checkout v4.2.6 -f`
-
-# Stdlib Hot Upgrade
 
 ## compile stdlib for upgrade
 
