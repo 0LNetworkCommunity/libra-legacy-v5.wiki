@@ -17,7 +17,7 @@ v4.2.6 is a patch to the STDLIB only, the libra-node does not change.
 
 `make stdlib`
 
-#### Alternative to Make command:
+##### Alternative to Make command:
 
 `cargo run --release -p stdlib`
 
@@ -31,13 +31,13 @@ The command above will output the sha256 hash.
 The hash should equal:
 `f08d27bbc56437412e193af15ba1970d6bb8d0c6fe0b4e1ad78d46654e252437`
 
-### Alternative to Make command:
+##### Alternative to Make command:
 `sha256sum language/stdlib/staged/stdlib.mv`
 
 ## Connect a client
 
 `make client`
-#### Alternative to Make command:
+##### Alternative to Make command:
 
 Get a waypoint from ~/.0L/key_store.json then:
 
