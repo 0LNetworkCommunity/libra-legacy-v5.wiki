@@ -29,7 +29,7 @@ Then:
 
 The command above will output the sha256 hash.
 The hash should equal:
-`f08d27bbc56437412e193af15ba1970d6bb8d0c6fe0b4e1ad78d46654e252437`
+`4f8fa83075a588b7cd72ef01881f4b804f6f4e5dd3fde6df4e6032f7a3449d02`
 
 ##### Alternative to Make command:
 `sha256sum language/stdlib/staged/stdlib.mv`
