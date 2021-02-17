@@ -15,7 +15,6 @@ v4.2.6 is a patch to the STDLIB only, the libra-node does not change.
 
 ## compile stdlib for upgrade
 
-Using Makefile:
 `make stdlib`
 
 #### Alternative to Make command:
@@ -35,20 +34,18 @@ The hash should equal:
 ### Alternative to Make command:
 `sha256sum language/stdlib/staged/stdlib.mv`
 
-## Submit tx
-
-connect a client
+## Connect a client
 
 `make client`
-
-submit tx
-
-libra% `oracle upgrade 0 /root/libra/language/stdlib/staged/stdlib.mv`
-
-NOTE: NEED THE FULL ABSOLUTE PATH
-
 #### Alternative to Make command:
 
 Get a waypoint from ~/.0L/key_store.json then:
 
 `cargo run -p cli -- -u http://localhost:8080 --waypoint <WAYPOINT> --chain-id 1`
+
+## Submit tx
+
+libra% `oracle upgrade 0 /root/libra/language/stdlib/staged/stdlib.mv`
+
+NOTE: NEED THE FULL ABSOLUTE PATH
+
