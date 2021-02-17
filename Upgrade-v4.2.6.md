@@ -11,11 +11,15 @@ v4.2.6 is a patch to the STDLIB only, the libra-node does not change.
 
 ## checkout v4.2.6
 
-`git fetch && git checkout v4.2.6 -f`
+```
+git fetch && git checkout v4.2.6 -f
+``` 
 
 ## compile stdlib for upgrade
 
-`make stdlib`
+```
+make stdlib
+```
 
 ##### Alternative to Make command:
 
@@ -36,7 +40,10 @@ The hash should equal:
 
 ## Connect a client
 
-`make client`
+``` 
+make client
+```
+
 ##### Alternative to Make command:
 
 Get a waypoint from ~/.0L/key_store.json then:
