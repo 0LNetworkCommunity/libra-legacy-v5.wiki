@@ -49,3 +49,11 @@ libra% `oracle upgrade 0 /root/libra/language/stdlib/staged/stdlib.mv`
 
 NOTE: NEED THE FULL ABSOLUTE PATH
 
+
+# Troubleshooting
+
+### VM Validation error: SEQUENCE_NUMBER_TOO_OLD"
+
+Solution: Resend the command.
+
+Why: This happens because your miner app has been running and sending txs in another process, and the interactive client is unaware of the sequence number.
