@@ -9,8 +9,8 @@ Install VS Code extension `CodeLLDB (OS X/Linux)`
 Create this folder and file in project root:  
 `.vscode/launch.json` 
 
-Note: You can add another package like `miner` into `"configurations":` array.
-
+E.g. for `miner` package:  
+(Note: You can add another package like `miner` into `"configurations":` array)  
 ```
 {
     // Use IntelliSense to learn about possible attributes.
