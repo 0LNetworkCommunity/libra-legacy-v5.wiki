@@ -41,7 +41,7 @@ Tick this checkbox:
 
 Done!
 
-### Run Debugger:  
+### Start Debugging:  
 Set your breakpoint and press `F5` or `menu -> Run -> Start Debugging`.   
 If all goes well, debug sessions should start and you should see `debug miner` on upper-left hand of VS Code in debug window.  
 
