@@ -21,6 +21,22 @@ In this manifest there are paths that need to be edited for your system:
 
 # Restore
 
+You must restore:
+
+- the Waypoint
+- at least a single transaction
+- a State Snapshot.
+
+## Restore Epoch Waypoint
+
+`make restore-epoch`
+
+## Restore Transaction
+
+`make restore-transaction`
+
+## Restore Snapshot
+
 Using branch `backup-cli` there is a make command, which will use the manifest (and paths within) to restore state:
 
 `make restore-snapshot`
@@ -37,7 +53,9 @@ You must change two fields to the waypoint above: `-oper/genesis-waypoint` and `
   },
 ```
 
-# New snapshots
+# New backups
+
+The examples above use files from epoch-archive
 
 New snapshots can be made with:
 
