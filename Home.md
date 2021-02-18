@@ -51,7 +51,7 @@ A good guide to Move Language:
 
 https://move-book.com/
 
-## Setup Rust Debugger
+## Debug Rust
 https://github.com/OLSF/libra/wiki/Debug-Rust
 
 
