@@ -47,6 +47,6 @@ If all goes well, debug sessions should start and you should see `debug miner` o
 
 Note: You can see/select other debug targets if you added more than one package into `"configurations":` array in step 2.  
 
-Sources:   
+### Sources:   
 https://www.forrestthewoods.com/blog/how-to-debug-rust-with-visual-studio-code/  
 https://code.visualstudio.com/docs/editor/debugging#_launch-configurations
