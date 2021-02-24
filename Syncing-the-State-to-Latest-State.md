@@ -1,6 +1,6 @@
 # Motivation
 
-A new validator being onboarded or a full node has to verify the state and synchronize to the 0L ledger state.  
+A new validator being onboarded or a full node has to verify and synchronize to the 0L ledger state.  
 
 # Problems
 
