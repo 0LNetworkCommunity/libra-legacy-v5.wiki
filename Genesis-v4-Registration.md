@@ -40,7 +40,7 @@ make bins // builds the necessary binaries for registration
 
 
 #### Troubleshooting
-* You may encounter errors related to Rust, version should be 1.4.6
+* You may encounter errors related to Rust, version should be same as: https://github.com/OLSF/libra/blob/OLv4/rust-toolchain.
 * You may encounter errors related to memory running out.
 * Dependencies such as jq and rq are platform specific. The makefile targets Ubuntu.
 
