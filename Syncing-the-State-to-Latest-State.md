@@ -19,6 +19,7 @@ A new validator being onboarded or a full node has to verify and synchronize to 
 # Approaches for Sync (2) [WIP]
 
 1. The state sync fails with the execution engine - possibly learn about the state changes with oracle upgrades to confirm if the write sets differ. 
+
 2. Take a pull from upstream - potentially fixed issue. ConsensusDB and State-sync modules have to be updated
 
 
