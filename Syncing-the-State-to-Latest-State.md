@@ -12,8 +12,6 @@ A new validator being onboarded or a full node has to verify the state and synch
 
 1. Generate a genesis at a later waypoint and sync the ledger [GS, SM]
 
-Update 24 Feb, 2021: Gokhan is able to write genesis blob, need to test if it can be used to sync the ledger.
-
 2. Archives of 0L database at different block heights and use the archieve to retrieve the state.[Epoch achieve Repo](https://github.com/OLSF/epoch-archive) [LG, KN] - the ledger is unable to query the state due to missing epochs.  
 
 3. Using a waypoint without genesis. Possible, [see comments](https://github.com/diem/diem/blob/master/docker/compose/public_full_node/public_full_node.yaml#L11)
