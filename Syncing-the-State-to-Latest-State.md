@@ -25,3 +25,7 @@ A new validator being onboarded or a full node has to verify and synchronize to 
 
 # References
 1. https://github.com/diem/diem/tree/master/specifications/state_sync#waypoint-sync
+
+# Investigations to be done
+1. Did we try testing if the sync works in Diem codebase by adding new validator?
+2. Try to check if the sync works out of testnet without an upgrade and with an upgrade. 
