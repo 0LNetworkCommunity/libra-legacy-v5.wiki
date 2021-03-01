@@ -1,9 +1,10 @@
 # Enable full node network
+
 ### Why
 
 If insufficient validators participate in a fullnode network the onboarding fullnodes will have a slower and potentially error-prone first sync.
 
-Prospective validtors and fullnodes need to connect to an existing "fullnode network". For existing validators, this networking feature needs to be explicitly enabled on validator nodes, and the ports made public.
+Prospective validators and fullnodes need to connect to an existing "fullnode network". For existing validators, this networking feature needs to be explicitly enabled on validator nodes, and the ports made public.
 
 ### Backup your node.yaml file
 
@@ -11,7 +12,8 @@ Prospective validtors and fullnodes need to connect to an existing "fullnode net
 
 ### Add fullnode network configuration to node.yaml
 
-the listen address will be made public. listen_address: "/ip4/0.0.0.0/tcp/6179"
+Note: the listen address will be made public by setting the address to `0.0.0.0`, allowing anyone to connect. 
+
 append these lines:
 
 ```
@@ -28,21 +30,22 @@ full_node_networks:
         - /ip4/167.172.248.37/tcp/6179/ln-noise-ik/f2ce22752b28a14477d377a01cd92411defdb303fa17a08a640128864343ed45/ln-handshake/0
 ```
 
-### Open the 6179 port on your node.
+### Open the 6179 port on your node
+
 - depends on your OS and cloud provider.
 
-### check your port is open.
+### from another machine check that your port is open
 
 `nc -zv [ip address] 6179`
 
 ### Restart daemon
 
-use two make commands sequentially
+use two `make` commands sequentially
 
 `make stop daemon`
 
 ### Troubleshooting
 
-If the node fails to start, there may have been a copy and paste error, and the yaml file is incorrectly formatted.
+If the node fails to start, there may have been a copy and paste error, and the `yaml` file is incorrectly formatted.
 
 
