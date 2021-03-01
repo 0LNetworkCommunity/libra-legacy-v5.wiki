@@ -37,7 +37,8 @@ A new validator being onboarded or a full node has to verify and synchronize to 
 
 -- Result: a node.yaml made for validators cannot connect to fullnodes and sync, even with fullnode network settings.
 
-- [x] Test in Prod if validator node.yaml allows connection to fullnode network.
+- [ ] Test in Prod if fullnode can connect to multiple validators on fullnode network (port 6179).
+
 - [ ] Test the sync from genesis using upstream 1.1.0 (OLv5). **(Blocking on OLv5 merge)**
 
 
