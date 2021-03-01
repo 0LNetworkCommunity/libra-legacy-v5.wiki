@@ -27,5 +27,20 @@ A new validator being onboarded or a full node has to verify and synchronize to 
 1. https://github.com/diem/diem/tree/master/specifications/state_sync#waypoint-sync
 
 # Investigations to be done
-1. Did we try testing if the sync works in Diem codebase by adding new validator?
-2. Try to check if the sync works out of testnet without an upgrade and with an upgrade. 
+
+### Fullnode sync from genesis:
+- [x] Test if the sync works on Devnet after an upgrade has occurred.
+
+-- Result: on Devnet, syncing working fine after an upgrade
+
+- [x] Test in Prod if validator node.yaml allows connection to fullnode network. 
+
+-- Result: a node.yaml made for validators cannot connect to fullnodes and sync, even with fullnode network settings.
+
+- [x] Test in Prod if validator node.yaml allows connection to fullnode network.
+- [ ] Test the sync from genesis using upstream 1.1.0 (OLv5). **(Blocking on OLv5 merge)**
+
+
+### Fullnode sync from advanced waypoint:
+- [x] Test on Prod if backup-cli can bootstrap database. Result: can bootstrap database and sync, but there is issue with cli queries `discontinuity in epochs`
+- [ ] Test on Devnet if backup-cli can bootstrap database with continuous snapshot from epoch 0 to present.
