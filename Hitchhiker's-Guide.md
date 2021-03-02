@@ -20,7 +20,7 @@
 // once transaction goes through, start mining
 > 0l miner start
 
-// You will become a validator on the next epoch boundary (happens every day)
+// You will become a validator on the next epoch boundary (every day at approximately 6pm ET)
 ```
 
 # This is what happens next:
