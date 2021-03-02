@@ -41,8 +41,19 @@ Using branch `backup-cli` there is a make command, which will use the manifest (
 
 `make restore-snapshot`
 
+# Node configs
+## Fullnodes and Validators: change the node.yaml waypoint
 
-## Make changes to key_store.json
+```
+base:
+    # Update this value to the location you want Diem to store its database
+    data_dir: "/root/.0L/"
+    role: "full_node"
+    waypoint: 
+        from_config: "45934438:732ea2e1c3c5ee892da11abcd1211f22c06b5cf75fd6d47a9492c21dbfc32a46"
+```
+
+## Validators: change the key_store.json
 You must change two fields to the waypoint above: `-oper/genesis-waypoint` and `-oper/waypoint`
 
 ```
