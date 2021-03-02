@@ -1,8 +1,14 @@
+# TL;DR
+
+New fullnodes: follow the `quick start` in https://github.com/OLSF/epoch-archive
+
 # Summary
-- take a backup from the epoch-archive https://github.com/OLSF/epoch-archive
-- restore with backup-cli
-- Check paths in the manifest
-- change key_store.json for waypoint.
+The backup and restore cycle consists of:
+
+- saving a backup with backup-cli `db-backup`
+  - alternatively, taking a backup from the epoch-archive https://github.com/OLSF/epoch-archive
+- restore with backup-cli `db-restore`
+- Change node.yaml and key_store.json (validators only) with waypoint.
 
 
 # Example: Syncing from Waypoint 77
