@@ -30,21 +30,38 @@ Optionally change the set layout with:
 
 # Node configuration
 
-1. OS dependencies can be installed with libra/setup.sh. Devnet nodes usually are already configured, run this only if adding new nodes.
+## 1. OS dependencies can be installed with libra/setup.sh. Devnet nodes usually are already configured, run this only if adding new nodes.
 
-2. Set environment variables for `prod`, `stage` or `test`. 
+## 2. Set environment variables 
+
+### TL;DR
+
+`export NODE_ENV=test NS=alice TEST=y V=2.4.6`
+
+### NODE_ENV
+for `prod`, `stage` or `test`. 
 
 `> export NODE_ENV=test` will use "easy" difficulty of vdf and stdlib testnet settings.
+
 `> export NODE_ENV=stage` will use "hard" difficulty of vdf and stdlib stagingnet settings which is similar to prod, except accelerated epochs.
 `> export NODE_ENV=prod` will use "hard" difficulty of vdf and the production stdlib (epochs take 24hrs, and account creation is rate limited).
 3. Set the name of the persona on each machine, with the NS (namespace) env variable.
 
+### NS, namespace
+
 `> export NS=alice`
+
+### TEST, is test
 
 4. Set if this is a test network
 
 `> export TEST=y`
 
+### V, version
+
+5. Set the git branch/tag/version you are testing
+
+`>export V=v2.4.6`
 
 ## Check env variables
 
@@ -55,18 +72,31 @@ Note: if some fields are missing `make fixtures` can copy files to correct locat
 
 # Make commands
 
+### TL;DR
+Start Devnet
+`make devnet-pull devnet`
+
 Preferably run these commands in a `screen`, such as `screen -S node`, and connect with `screen -rd node`
 
+### Default devnet from fixtures
 
-1. Register all the nodes to the genesis ceremony. Requires above ENV variables.
+Assumes three nodes in ceremony (Alice, Bob, Carol), plus one which will be onboarded (Eve)
 
-`make smoke-reg`
-Note: Optionally, if the `make-reg` does not make changes to the registration (i.e always the same personas and env variables), you need only run `make smoke-gen`
+0. pull code
 
-2. Start each miner
-Note: EVERY node needs to have successfully completed the registration before this step.
+`make devnet-pull` will pull code according to `V`
 
-`make smoke-gen start` will both create the node genesis files, and subsequently start a libra-node in that terminal instance. Using `screen` will keep the session alive if the terminal disconnects (`daemon` is possible but not advised since set up and tear-down requires more work).
+1. Start each node from genesis fixtures
+
+`make devnet`
+
+### Reset defaults
+
+If something is wrong with the genesis ceremony repository (github.com/OLSF/dev-genesis) then the ceremony needs to be rerun (instead of using the fixtures).
+
+0. Run ceremony on all nodes:
+`make devnet-reset`
+
 
 # Mining
 
