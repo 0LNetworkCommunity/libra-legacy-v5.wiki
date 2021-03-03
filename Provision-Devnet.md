@@ -7,9 +7,10 @@ bob = 167.71.84.248
 carol = 104.131.56.224
 ```
 On each devnet node:
-1. Pull the target commit.
-2. run `make smoke-reg` on each machine. Wait for each to complete.
-4. run `make smoke-gen start` on each machine, and they will start a network.
+
+```
+make devnet-pull devnet
+```
 
 # Summary
 
