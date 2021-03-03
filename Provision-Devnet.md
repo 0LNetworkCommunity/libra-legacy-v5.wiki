@@ -9,6 +9,7 @@ carol = 104.131.56.224
 On each devnet node:
 
 ```
+screen -rd node
 make devnet-pull devnet
 ```
 
