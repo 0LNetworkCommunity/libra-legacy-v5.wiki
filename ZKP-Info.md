@@ -3,7 +3,7 @@
 https://github.com/OLSF/libra/compare/zkp-note
 
 ### ZKP Branch - integrates rustSTARK into 0L
-https://github.com/OLSF/libra/tree/zkp
+https://github.com/OLSF/libra/compare/zkp
 
 ### rustSTARK - Our Rust library/wrapper/API for C++ ethSTARK library
 https://github.com/simsekgokhan/rustSTARK
