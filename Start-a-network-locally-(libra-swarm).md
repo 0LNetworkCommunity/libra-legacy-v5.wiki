@@ -35,8 +35,15 @@ To start swarm with a client in same terminal, pass the `-s` and `--cli-path` to
 cd ~/libra/ && cargo build -p libra-node -p cli && NODE_ENV="stage" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 1 -s --cli-path target/debug/cli
 ```
 
+# 3. Use the `alice` mnemonic to connect
 
+Which can be found in: 
 
+`fixtures/mnemonic/alice.mnem`
+
+```
+talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse
+```
 ## Connect a client separately
 
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
