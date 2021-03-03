@@ -1,4 +1,7 @@
 
+### Secret Note Implementation using ZKP branch
+https://github.com/OLSF/libra/compare/zkp-note
+
 ### ZKP Branch - integrates rustSTARK into 0L
 https://github.com/OLSF/libra/tree/zkp
 
