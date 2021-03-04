@@ -25,7 +25,7 @@ E.g. for `miner` package:
             "cargo": {
                 "args": ["build", "-p", "miner"],
             },
-            "args": ["swarm"],           // e.g. ["arg1 arg2"]
+            "args": ["swarm"],           // e.g. ["arg1", "arg2"]
             "env": {"NODE_ENV": "test"}, // e.g. {"ENV1": "aa", "ENV2: "bb"}
             "cwd": "${workspaceFolder}"
         },
