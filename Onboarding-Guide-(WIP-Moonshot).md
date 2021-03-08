@@ -3,26 +3,6 @@
 - A unix host machine, with a fixed IP address
 - The IP address of said machine.
 
-# TL;DR
-
-```
-> snapd install 0l-node 0l-cli
-
-// starts a node in background
-> 0l fullnode
-
-// creates configs on the node
-> 0l val-wizard
-
-// give an account.json to someone to send an intialization transaction
-[send transaction]
-
-// once transaction goes through, start mining
-> 0l miner start
-
-// You will become a validator on the next epoch boundary (every day at approximately 6pm ET)
-```
-
 # This is what happens next:
 ## Set up a host
 0. Typically a cloud service (These instructions target Debian distributions, e.g. Ubuntu)
@@ -108,5 +88,22 @@ TODO: Tools to make the template from systemd, and place in correct folder.
 
 - The fixed IP address of your node.
 
+# Wishlist
+```
+> snapd install 0l-node 0l-cli
 
+// starts a node in background
+> 0l fullnode
+
+// creates configs on the node
+> 0l val-wizard
+
+// give an account.json to someone to send an intialization transaction
+[send transaction]
+
+// once transaction goes through, start mining
+> 0l miner start
+
+// You will become a validator on the next epoch boundary (every day at approximately 6pm ET)
+```
 
