@@ -11,7 +11,7 @@
 3. (optional) if you are building from source follow this guide to set-up host: 0L Dependencies
 4. TBD: Download the binaries onto the host (`cli`, `miner`, `node`)
 
-## Catch up to the network state, with a `fullnode`
+## Catch-up to the network state, with a `fullnode`
 
 You do not need an account for this step, you are simply syncing the database.
 
