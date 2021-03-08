@@ -24,19 +24,49 @@
 ```
 
 # This is what happens next:
+## Set up a host
+0. Typically a cloud service (These instructions target Debian distributions, e.g. Ubuntu)
+1. You'll want ssh access to node
+2. You'll want to use `screen` or `tmux` to persist the terminal session
+3. (optional) if you are building from source follow this guide to set-up host: 0L Dependencies
+4. Download the binaries onto the host (`cli`, `miner`, `node`)
 
-## First you'll be a Fullnode
-0. Download the code onto a host.
-1. Restore from a backup waypoint (to sync faster)
-2. Start a Fullnode, to sync to the network.
--- You can start the next steps while your node is catching up.
+## Catch up to the network state, with a `fullnode`
 
-## Next you'll become a Validator node
-3. Run the Validator Wizard
-- This makes keys, produces a delay proof, and creates a bunch of files and configs for the node.
-4. You need someone to send a transaction to your account.
-5. Start a miner
-6. On the next epoch, change from Fullnode mode to Validator Mode.
+You do not need an account for this step, you are simply syncing the database.
+
+0. Restore from a backup waypoint (to sync faster). Follow this guide: https://github.com/OLSF/epoch-archive
+1. Start a fullnode to sync to the network: `cd ~/libra/ && make daemon`
+
+** You can start the next steps while your node is catching up **
+
+## Generate an account
+Before you start: have the fixed IP address of your node.
+
+0. Generate new keys and account: `miner keygen`. Keys are not saved anywhere. Run as many times as you like. 
+1. Run the validator onboarding wizard: `miner val-wizard`
+
+-- (NOTE to devs: This will overwrite the node.yaml file)
+
+2. Send the account.json to someone that has gas and can execute account creation transaction for you.
+3. Wait until the next `epoch` (every day approximately 20:00 GMT).
+
+## Start Mining
+1. 
+
+## Become a Validator node
+Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are elegible to enter validator set.
+
+Once in the validator set, the node can connect to other validators and sign blocks.
+
+0. On the next epoch, change from Fullnode mode to Validator mode, by changing the node.yaml file:
+
+```
+cp node.yaml fullnode.node.bak.yaml
+cp validator.node.yaml node.yal
+make daemon
+```
+
 
 # Fullnode setup
 
