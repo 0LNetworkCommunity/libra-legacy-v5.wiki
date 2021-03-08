@@ -1,4 +1,4 @@
-# Wishlist
+# UX Spec
 ```
 // install binaries
 > curl [url/to/setup.sh] | sh
