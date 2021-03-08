@@ -1,29 +1,39 @@
 # Done:
 
-1. How to run a Full node for jailed validators to recover. (SM)
+v4.2.7
+
+1. Fullnode configs for jailed validators to recover. (SM)
 1. Complete comprehensive testing of auto-pay. (AD)
 1. Onboarding new validators (LG)
    1. Miner cli polish
    1. (ZM) update validator config ip address encryption
+v4.2.8
+
 1. Withdraw limits for transfer of gas (KN)
    1. Upgrade of stdlib LibraAccount
+
+v4.3.0
+
+1. Jail refactor https://github.com/OLSF/libra/pull/350
+
+v4.4.0
 1. ZKP prototype (Gokhan, Shiquan)
 
 # Todo:
 
 1. Onboarding Moonshot https://github.com/OLSF/libra/projects/7
 
-1. Test deployment of a smart contract (module) - Documentation (PL)
+1. Autopay v2 escrowing
+   1. Use account withdraw limits
+   1. Separate funds into escrow
+   1. Deduct from escrow at limit, evert tick
+
+1. Packaging of non-stdlib smart contract (module) - Documentation (PL)
 
 1. On-chain upgrade that alters state
    1. State migration for breaking changes to struct schema.
    1. Upgrade procedure for new modules and functions.
    1. Utilize “migration” pattern with rollback from traditional software development
-
-1. Autopay v2 escrowing
-   1. Use account withdraw limits
-   1. Separate funds into escrow
-   1. Deduct from escrow at limit, evert tick
 
 1. High-quality wallet implementation (Human Protocol)
 
