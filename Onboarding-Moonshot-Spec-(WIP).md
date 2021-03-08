@@ -1,14 +1,15 @@
 # Wishlist
 ```
-> snapd install 0l-node 0l-cli
+// install binaries
+> curl [url/to/setup.sh] | sh
 
-// starts a node in background
-> 0l fullnode
+// takes sync data and starts a node in background
+> 0l fullnode --init-from-archive
 
-// creates configs on the node
-> 0l val-wizard
+// creates configs for the validator, and new keys
+> 0l val-wizard --keygen
 
-// give an account.json to someone to send an intialization transaction
+// give an account.json to someone to send an initialization transaction
 [send transaction]
 
 // once transaction goes through, start mining
