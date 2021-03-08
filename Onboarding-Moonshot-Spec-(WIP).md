@@ -3,8 +3,8 @@
 // install binaries
 > curl [url/to/setup.sh] | sh
 
-// takes sync data and starts a node in background
-> 0l fullnode --init-from-archive
+// takes sync data and starts a node in background from epoch-archive data
+> 0l fullnode start --fast-forward
 
 // creates configs for the validator, and new keys
 > 0l val-wizard --keygen
