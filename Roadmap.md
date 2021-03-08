@@ -1,22 +1,24 @@
 # Done:
 
-v4.2.7
+### v4.2.7
 
 1. Fullnode configs for jailed validators to recover. (SM)
 1. Complete comprehensive testing of auto-pay. (AD)
 1. Onboarding new validators (LG)
    1. Miner cli polish
    1. (ZM) update validator config ip address encryption
-v4.2.8
+
+### v4.2.8
 
 1. Withdraw limits for transfer of gas (KN)
    1. Upgrade of stdlib LibraAccount
 
-v4.3.0
+### v4.3.0
 
 1. Jail refactor https://github.com/OLSF/libra/pull/350
 
-v4.4.0
+### v4.4.0
+
 1. ZKP prototype (Gokhan, Shiquan)
 
 # Todo:
