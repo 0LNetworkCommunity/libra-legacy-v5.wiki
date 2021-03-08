@@ -35,7 +35,7 @@ Before you start: have the fixed IP address of your node.
 1. 
 
 ## Become a Validator node
-Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are elegible to enter validator set.
+Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are eligible to enter validator set.
 
 Once in the validator set, the node can connect to other validators and sign blocks.
 
