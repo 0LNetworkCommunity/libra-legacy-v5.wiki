@@ -1,32 +1,48 @@
+# Done:
 
-1. Test deployment of a smart contract (module) - Documentation (PL)
-1. On-chain upgrade that alters state
-   1. State migration for breaking changes to struct schema.
-   1. Upgrade procedure for new modules and functions.
-   1. Utilize “migration” pattern with rollback from traditional software development
 1. How to run a Full node for jailed validators to recover. (SM)
 1. Complete comprehensive testing of auto-pay. (AD)
 1. Onboarding new validators (LG)
    1. Miner cli polish
    1. (ZM) update validator config ip address encryption
-1. High-quality ‘wallet implementation (Human Protocol)
 1. Withdraw limits for transfer of gas (KN)
    1. Upgrade of stdlib LibraAccount
-1.  Formal verification specs for 0L stdlib changes (KN)
-1. Changes Validator logic to Operator logic (LG)
-   1. Subsidy to adjust based on Operator count (not validator) (LG)
-1. Cross chain prototype (ZM)
 1. ZKP prototype (Gokhan, Shiquan)
-1. Oracle Module Publishing
-   1. Rights to upgrade to be distributed to accounts
-   1. Accounts with decentralized publishing enabled, registered to 0x0
-   1. Oracles execute decentralized publishing
+
+# Todo:
+
+1. Onboarding Moonshot https://github.com/OLSF/libra/projects/7
+
+1. Test deployment of a smart contract (module) - Documentation (PL)
+
+1. On-chain upgrade that alters state
+   1. State migration for breaking changes to struct schema.
+   1. Upgrade procedure for new modules and functions.
+   1. Utilize “migration” pattern with rollback from traditional software development
+
 1. Autopay v2 escrowing
    1. Use account withdraw limits
    1. Separate funds into escrow
    1. Deduct from escrow at limit, evert tick
 
-1. Proof of stake consensus features
+1. High-quality wallet implementation (Human Protocol)
+
+1.  Formal verification specs for 0L stdlib changes (KN)
+
+1. Changes Validator logic to Operator logic (LG)
+   1. Subsidy to adjust based on Operator count (not validator) (LG)
+
+1. Cross chain prototype (ZM)
+   1. Move Contracts (LG)
+   1. Orchestration
+   1. Solidity gravity contracts
+
+1. Oracle Module Publishing
+   1. Rights to upgrade to be distributed to accounts
+   1. Accounts with decentralized publishing enabled, registered to 0x0
+   1. Oracles execute decentralized publishing
+
+1. Proof of weight consensus changes
    1. Should be able to invoke a switch to this based on upgrade
    1. Should remove any scalability constraints associated with VDF
    1. Economics module update 
