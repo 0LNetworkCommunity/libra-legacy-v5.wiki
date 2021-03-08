@@ -1,7 +1,7 @@
 # Things you will need:
 
 - A unix host machine, with a fixed IP address
-- The IP address of said machine.
+- The fixed IP address of the machine
 
 # This is what happens next:
 ## Set up a host
@@ -32,7 +32,10 @@ Before you start: have the fixed IP address of your node.
 3. Wait until the next `epoch` (every day approximately 20:00 GMT).
 
 ## Start Mining
-1. 
+Before you start: You will need you mnemonic, and to use `screen` or `tmux` on your node.
+
+0. Start a new screen `screen -S miner` (or connect to an existing one with `screen -rd node`
+1. Start the miner `miner start` 
 
 ## Become a Validator node
 Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are eligible to enter validator set.
