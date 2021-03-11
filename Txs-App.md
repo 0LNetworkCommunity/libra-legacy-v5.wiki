@@ -1,37 +1,42 @@
 
 ## App Logic
 
-- Get all tx params from toml file or hardcoded `struct Profile::default()` - by default
-- If there is -s 
-
-### Step-1: Local swarm
+```      
+    get_tx_params()
+          |
+    |            |
+Step-1-a      Step-1-b
+          |
+       Step-2
+          |
+       Step-3
 ```
-// Get tx params from local swarm - some params hard coded in source code
+
+### Step-1-a: Local swarm
+```
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
 ```
 - If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
 
-### Step-2: `txs.toml` or `struct Profile::default()`
+### Step-1-b: `txs.toml` or `struct Profile::default()`
 
 ```
-// Get tx params from txs.toml (e.g. ~/.0L/txs.toml) or use `struct Profile::default()`
+e.g.
 cargo r -p txs -- create-account -a ~/account.json   
 ```
-- Otherwise, get all tx params from toml file or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
+- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
 
-### Step-3: Command line
-
-- Get `url` and/or `waypoint` from command line, and override Case-1 and Case-2.  
-  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
-
+### Step-2: Command line
 ```
-// Get/override some tx params from command line
 cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
 
-### Step-4: Dynamic waypoint from `key_store.json`
+- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.
+  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
 
-- If there is `key_store.json`, get/override `waypoint`.
+### Step-3: Dynamic waypoint from `key_store.json`
+
+- If there is `key_store.json`, get and override `waypoint` as a last step
 - e.g. `~/.0L/key_store.json`  
 
 
