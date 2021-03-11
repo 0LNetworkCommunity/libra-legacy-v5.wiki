@@ -72,12 +72,12 @@ cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json
 ```
 - If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
 
-### Step-1-b: `txs.toml` or `struct Profile::default()`
+### Step-1-b: `txs.toml` or `AppConfig::Profile::default()`
 
 ```
 cargo r -p txs -- create-account -a ~/account.json   
 ```
-- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
+- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `AppConfig::Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
 
 ### Step-2: Command line
 ```
