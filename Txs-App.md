@@ -12,6 +12,9 @@ cargo r -p txs -- create-account -a ~/account.json
 - Get all tx params from toml file or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
 
 ### Case-2: Local swarm
+
+- Get `url` and `waypoint` tx params from local swarm and all other params are hardcoded in source code.
+
 ```
 // Get tx params from local swarm - some params hard coded in source code
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
