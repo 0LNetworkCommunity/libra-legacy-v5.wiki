@@ -4,31 +4,41 @@
 - Get all tx params from toml file or hardcoded `struct Profile::default()` - by default
 - If there is -s 
 
-### Case-1: `txs.toml` or `struct Profile::default()`
-```
-// Get tx params from txs.toml (default) - e.g. ~/.0L/txs.toml
-cargo r -p txs -- create-account -a ~/account.json   
-```
-- Get all tx params from toml file or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
-
-### Case-2: Local swarm
-
-- Get `url` and `waypoint` tx params from local swarm and all other params are hardcoded in source code.
-
+### Step-1: Local swarm
 ```
 // Get tx params from local swarm - some params hard coded in source code
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
 ```
+- If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
 
-### Case-3: Command line
+### Step-2: `txs.toml` or `struct Profile::default()`
 
-- Get only `url` and `waypoint` from command line, override tx params after Case-1 and Case-2 processed.  
-  (Note: If we accept this, we do not need `get_tx_params_from_command_line()` anymore)
+```
+// Get tx params from txs.toml (e.g. ~/.0L/txs.toml) or use `struct Profile::default()`
+cargo r -p txs -- create-account -a ~/account.json   
+```
+- Otherwise, get all tx params from toml file or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
+
+### Step-3: Command line
+
+- Get `url` and/or `waypoint` from command line, and override Case-1 and Case-2.  
+  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
 
 ```
 // Get/override some tx params from command line
 cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
+
+### Step-4: Dynamic waypoint from `key_store.json`
+
+- If there is `key_store.json`, get/override `waypoint`.
+- e.g. `~/.0L/key_store.json`  
+
+
+
+
+
+
  
 
 https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L26
