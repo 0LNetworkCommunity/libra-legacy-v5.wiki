@@ -6,7 +6,7 @@ txs ... create-account -a /opt/account.json
 txs ... oracle-upgrade -u /libra/fixtures/upgrade_payload/foo_stdlib.mv
 ```
 
-## Usage [TODO: needs update after App Logic review]
+## Usage [TODO: to be updated after App Logic review]
 
 Example usage for `create-account` sub-cmd:
 ```
@@ -42,6 +42,7 @@ Step-1-a      Step-1-b
           |
        Step-3
 ```
+Ref: https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L106
 
 ``` Rust
 /// All the parameters needed for a client transaction.
