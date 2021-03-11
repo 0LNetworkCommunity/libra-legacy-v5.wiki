@@ -68,8 +68,6 @@ pub struct TxParams {
 Ref: https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L26
 
 
-
-
 ### Step-1-a: Local swarm
 ```
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
@@ -88,8 +86,8 @@ cargo r -p txs -- create-account -a ~/account.json
 cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
 
-- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.
-  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
+- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.  
+** If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?
 
 ### Step-3: Dynamic waypoint from `key_store.json`
 
