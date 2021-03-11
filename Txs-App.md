@@ -25,10 +25,8 @@ cargo r -p txs foo  // todo: this is a workaround, what is the correct way?
 
 // Help <subcommand>
 cargo r -p txs -- help create-account
-## Get Tx Params Logic
-```
-- If there is swarm path 
 
+```
 
 ## App Logic
 
