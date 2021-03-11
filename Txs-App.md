@@ -79,16 +79,16 @@ cargo r -p txs -- create-account -a ~/account.json
 ```
 - Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `AppConfig::Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
 
-### Step-2: Command line
+### Step-2: Dynamic waypoint from `key_store.json`
+
+- If there is `key_store.json`, get and override `waypoint` 
+- e.g. `~/.0L/key_store.json`  
+
+### Step-3: Command line
 ```
 cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
 
-- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.  
-** If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?
+- Get and override `url` and/or `waypoint` from command line - as a last step 
 
-### Step-3: Dynamic waypoint from `key_store.json`
-
-- If there is `key_store.json`, get and override `waypoint` as a last step
-- e.g. `~/.0L/key_store.json`  
 
