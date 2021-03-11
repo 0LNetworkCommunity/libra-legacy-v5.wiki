@@ -20,8 +20,11 @@ cargo r -p txs -- create-account -a ~/account.json
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
 ```
 
+### Case-3: Command line
 
-todo...
+- Get only `url` and `waypoint` from command line, override tx params after Case-1 and Case-2 processed.  
+  (Note: If we accept this, we do not need `get_tx_params_from_command_line()` anymore)
+
 ```
 // Get/override some tx params from command line
 cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
