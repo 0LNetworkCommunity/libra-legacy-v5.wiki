@@ -1,76 +1,4 @@
 
-## App Logic
-
-```      
-    get_tx_params()
-          |
-    |            |
-Step-1-a      Step-1-b
-          |
-       Step-2
-          |
-       Step-3
-```
-
-### Step-1-a: Local swarm
-```
-cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
-```
-- If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
-
-### Step-1-b: `txs.toml` or `struct Profile::default()`
-
-```
-e.g.
-cargo r -p txs -- create-account -a ~/account.json   
-```
-- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
-
-### Step-2: Command line
-```
-cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
-```
-
-- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.
-  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
-
-### Step-3: Dynamic waypoint from `key_store.json`
-
-- If there is `key_store.json`, get and override `waypoint` as a last step
-- e.g. `~/.0L/key_store.json`  
-
-
-
-
-
-
- 
-
-https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L26
-``` Rust
-/// All the parameters needed for a client transaction.
-pub struct TxParams {
-    /// User's 0L authkey used in mining.
-    pub auth_key: AuthenticationKey,
-    /// User's 0L account used in mining
-    pub address: AccountAddress,
-    /// Url
-    pub url: Url,
-    /// waypoint
-    pub waypoint: Waypoint,
-    /// KeyPair
-    pub keypair: KeyPair<Ed25519PrivateKey, Ed25519PublicKey>,
-    /// User's Maximum gas_units willing to run. Different than coin. 
-    pub max_gas_unit_for_tx: u64,
-    /// User's GAS Coin price to submit transaction.
-    pub coin_price_per_unit: u64,
-    /// User's transaction timeout.
-    pub user_tx_timeout: u64, // for compatibility with UTC's timestamp.
-}
-```
-
-
-
 ## Implemented Commands:
 
 ```
@@ -78,7 +6,7 @@ txs ... create-account -a /opt/account.json
 txs ... oracle-upgrade -u /libra/fixtures/upgrade_payload/foo_stdlib.mv
 ```
 
-## Usage
+## Usage [TODO: needs update after App Logic review]
 
 Example usage for `create-account` sub-cmd:
 ```
@@ -100,3 +28,70 @@ cargo r -p txs -- help create-account
 ## Get Tx Params Logic
 ```
 - If there is swarm path 
+
+
+## App Logic
+
+```      
+    get_tx_params()
+          |
+    |            |
+Step-1-a      Step-1-b
+          |
+       Step-2
+          |
+       Step-3
+```
+
+``` Rust
+/// All the parameters needed for a client transaction.
+pub struct TxParams {
+    /// User's 0L authkey used in mining.
+    pub auth_key: AuthenticationKey,
+    /// User's 0L account used in mining
+    pub address: AccountAddress,
+    /// Url
+    pub url: Url,
+    /// waypoint
+    pub waypoint: Waypoint,
+    /// KeyPair
+    pub keypair: KeyPair<Ed25519PrivateKey, Ed25519PublicKey>,
+    /// User's Maximum gas_units willing to run. Different than coin. 
+    pub max_gas_unit_for_tx: u64,
+    /// User's GAS Coin price to submit transaction.
+    pub coin_price_per_unit: u64,
+    /// User's transaction timeout.
+    pub user_tx_timeout: u64, // for compatibility with UTC's timestamp.
+}
+```
+Ref: https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L26
+
+
+
+
+### Step-1-a: Local swarm
+```
+cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
+```
+- If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
+
+### Step-1-b: `txs.toml` or `struct Profile::default()`
+
+```
+cargo r -p txs -- create-account -a ~/account.json   
+```
+- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `struct Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
+
+### Step-2: Command line
+```
+cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
+```
+
+- Get and override `url` and/or `waypoint` from command line - after Step-1-a or Step-1-b.
+  (Note: If we accept this, we do not need `submit_tx.rs :: get_tx_params_from_command_line()` anymore, do we?)
+
+### Step-3: Dynamic waypoint from `key_store.json`
+
+- If there is `key_store.json`, get and override `waypoint` as a last step
+- e.g. `~/.0L/key_store.json`  
+
