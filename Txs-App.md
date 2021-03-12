@@ -6,41 +6,7 @@ txs ... create-account -a /opt/account.json
 txs ... oracle-upgrade -u /libra/fixtures/upgrade_payload/foo_stdlib.mv
 ```
 
-## 2. Usage [TODO: to be updated after App Logic review]
-
-Example usage for `create-account` sub-cmd:
-```
-// Get tx params from txs.toml (default) - e.g. ~/.0L/txs.toml
-cargo r -p txs -- create-account -a ~/account.json                                    
-
-// Get tx params from local swarm - some params hard coded in source code
-cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
-
-// Get/override some tx params from command line
-cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
-
-/// Also useful:
-// Show txs flags
-cargo r -p txs foo  // todo: this is a workaround, what is the correct way?
-
-// Help <subcommand>
-cargo r -p txs -- help create-account
-
-```
-
-## 3. App Logic
-
-```      
-    get_tx_params()
-          |
-    |            |
-Step-1-a      Step-1-b
-          |
-       Step-2
-          |
-       Step-3
-```
-Ref: https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L106
+## 2. App Logic and Usage
 
 ``` Rust
 /// All the parameters needed for a client transaction.
@@ -66,31 +32,43 @@ pub struct TxParams {
 Ref: https://github.com/OLSF/libra/blob/tx-sender/txs/src/submit_tx.rs#L26
 
 
-### Step-1-a: Local swarm
+### Get TxParams from Local swarm
 ```
 cargo r -p txs -- -s ~/libra/swarm_temp create-account -a ~/account.json  
 ```
-- If we have -s flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.
+- If we have `-s` flag, get `url` and `waypoint` tx params from local swarm and all others from hardcoded in source code.  
 
-### Step-1-b: `txs.toml` or `AppConfig::Profile::default()`
+
+### Get TxParams from `txs.toml` or `AppConfig::Profile::default()`
 
 ```
 cargo r -p txs -- create-account -a ~/account.json   
 ```
-- Otherwise, get all tx params from txs.toml (e.g. ~/.0L/txs.toml) or hardcoded `AppConfig::Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
+- Get all tx params from `txs.toml` (e.g. ~/.0L/txs.toml) or hardcoded `AppConfig::Profile::default()`, except `auth_key`, `address`, `keypair` which are derived from mnemonic which is entered by user/std-in.
 
-### Step-2: Dynamic waypoint from `key_store.json`
+### Get dynamic waypoint from `key_store.json`
 
 - If there is `key_store.json`, get and override `waypoint` 
 - e.g. `~/.0L/key_store.json`  
 
-### Step-3: Command line
+### Get some TxParams from Command line
 ```
 // In this example, tx params taken from swarm but `url` and `waypoint` are overriden 
 cargo r -p txs -- -s ~/libra/swarm_temp -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
 
 - Get and override `url` and/or `waypoint` from command line - as a last step 
+
+
+### Helpers  
+
+```
+// Show help for txs flags
+cargo r -p txs foo  // todo: this is a workaround, what is the correct way?
+
+// Show help for a subcommand
+cargo r -p txs -- help create-account
+```
 
 ## 4. Other Notes
 
