@@ -1,12 +1,12 @@
 
-## Implemented Commands:
+## 1. Implemented Commands:
 
 ```
 txs ... create-account -a /opt/account.json
 txs ... oracle-upgrade -u /libra/fixtures/upgrade_payload/foo_stdlib.mv
 ```
 
-## Usage [TODO: to be updated after App Logic review]
+## 2. Usage [TODO: to be updated after App Logic review]
 
 Example usage for `create-account` sub-cmd:
 ```
@@ -28,7 +28,7 @@ cargo r -p txs -- help create-account
 
 ```
 
-## App Logic
+## 3. App Logic
 
 ```      
     get_tx_params()
@@ -91,4 +91,19 @@ cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff
 
 - Get and override `url` and/or `waypoint` from command line - as a last step 
 
+## 4. Other Notes
+
+#### Example `txs.toml`
+
+```
+[workspace]
+node_home = "/home/user/.0L/"
+
+[profile]
+url = "http://localhost:38211"        
+waypoint = "0:0d3c7ee0ff2e3f3f256cedb63125215e85f76ae5246022dd2ffd37a17bd6498e"
+max_gas_unit_for_tx = 1_000_000
+coin_price_per_unit = 1
+user_tx_timeout = 6_000
+```
 
