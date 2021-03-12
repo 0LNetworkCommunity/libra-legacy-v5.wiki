@@ -86,7 +86,8 @@ cargo r -p txs -- create-account -a ~/account.json
 
 ### Step-3: Command line
 ```
-cargo r -p txs -- -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
+// In this example, tx params taken from swarm but `url` and `waypoint` are overriden 
+cargo r -p txs -- -s ~/libra/swarm_temp -u "http://localhost:39513/" -w "0:5e65aa4ccfba16ed167f87f7dff8846b7eda315af90f88ac15d889758a744dda" create-account -a ~/account.json 
 ```
 
 - Get and override `url` and/or `waypoint` from command line - as a last step 
