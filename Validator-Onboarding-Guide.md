@@ -6,7 +6,7 @@
 # This is what happens next:
 ## Set up a host
 0. Typically a cloud service (these instructions target Debian distributions, e.g. Ubuntu)
-1. You'll want ssh access to host
+1. You'll want `ssh` access to the host
 2. You'll want to use `screen` or `tmux` to persist the terminal session
 3. (optional) if you are building from source follow this guide to set-up host: 0L Dependencies
 4. TBD: Download the binaries onto the host (`cli`, `miner`, `node`)
