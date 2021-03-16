@@ -52,3 +52,7 @@ That person will perform the transaction with the interactive client `cli`, with
 
 `account create_validator <sender address> /path/to/account.json`
 
+## Now you can start the node
+
+Follow this guide to begin syncing the blockchain (as a `fullnode` initially)
+https://github.com/OLSF/libra/wiki/Onboarding-Guide
