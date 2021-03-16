@@ -5,20 +5,20 @@ If you are on Ubuntu 20.4 all your dependencies can be installed with `util/setu
 
 # Dependencies
 
-Rust:
+### Rust:
 
 Rust codebase targets 1.46.0, which is now in the `stable` releases.
 
 `curl https://sh.rustup.rs -sSf | sh -s -- --default-toolchain stable -y`
 
-Build dependencies:
+### Build dependencies:
 - clang
 - llvm
 - libgmp-dev
 - pkg-config
 - libssl-dev
 
-Node management dependencies (Makefile):
+### Node management dependencies (Makefile):
 - cmake
 - jq 
 - secure-delete 
