@@ -21,6 +21,9 @@ You do not need an account for this step, you are simply syncing the database.
 **You can start the next steps while your node is catching up**
 
 ## Generate an account
+
+(In-depth guide here: https://github.com/OLSF/libra/wiki/Account-creation-for-validators)
+
 Before you start: have the fixed IP address of your node.
 
 0. Generate new keys and account: `miner keygen`. Keys are not saved anywhere. Run as many times as you like. 
