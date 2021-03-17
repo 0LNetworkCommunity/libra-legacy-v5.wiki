@@ -52,7 +52,7 @@ Before you start: have the fixed IP address of your node, and a fun personal sta
 ## Start Mining
 Before you start: You will need your mnemonic, and to use `screen`.
 
-1. Start a new screen session: `screen -S miner` (or connect to an existing one with `screen -rd node`)
+1. Run the miner within its own `screen` session: `screen -S miner` (or connect to an existing one with `screen -rd miner`)
 2. Start the miner `miner start`, enter your mnemonic.
 
 ## Become a Validator node
