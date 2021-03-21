@@ -12,7 +12,11 @@ https://github.com/OLSF/libra/wiki/Start-a-network-locally-(libra-swarm)
 Connect Client:
 https://github.com/OLSF/libra/wiki/Connect-a-client-to-network
 
-## Shortcuts
+## Dev Shortcuts
+
+Install Ubuntu OS dependencies
+
+`. ./util/setup.sh`
 
 Build everything
 
@@ -36,7 +40,7 @@ Connect a client
 
 `cargo run -p cli -- -u http://localhost:8080 --chain-id 1 --waypoint <waypoint>`
 
-## Debug-Net
+## Dev-Net
 How to tests the debug-net
 
 [Client and Node QA](https://github.com/OLSF/libra/wiki/LibraClient-Test-Tutorials)
