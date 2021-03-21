@@ -1,5 +1,3 @@
-Dev Environment
-
 These instructions target Ubuntu 20.4, and VS Code
 
 # Hardware
