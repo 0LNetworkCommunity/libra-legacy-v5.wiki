@@ -14,7 +14,7 @@ The project is a mono-repo, and all code is in Rust, targeting stable version 1.
 
 `cargo build --all --bins --exclude cluster-test`
 
-# Move development
+# Note on Move compiler
 Note that when Move stdlib code changes, it is necessary to rerun the stdlib compiler. The compiler also created generated code bindings in Rust for transaction scripts.
 
 `cargo r -p stdlib --release`
