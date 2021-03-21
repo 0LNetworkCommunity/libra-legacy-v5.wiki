@@ -2,6 +2,8 @@
 # 0L Resources
 
 ## Start here
+Setup Dev Evironment:
+https://github.com/OLSF/libra/wiki/Setup-Dev-Environment
 
 Testing:
 https://github.com/OLSF/libra/wiki/Testing-0L
@@ -12,7 +14,7 @@ https://github.com/OLSF/libra/wiki/Start-a-network-locally-(libra-swarm)
 Connect Client:
 https://github.com/OLSF/libra/wiki/Connect-a-client-to-network
 
-## Dev Shortcuts
+## Shortcuts
 
 Install Ubuntu OS dependencies
 
