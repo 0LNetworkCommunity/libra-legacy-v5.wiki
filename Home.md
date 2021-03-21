@@ -2,7 +2,7 @@
 # 0L Resources
 
 ## Start here
-Setup Dev Evironment:
+Setup Dev Environment:
 https://github.com/OLSF/libra/wiki/Setup-Dev-Environment
 
 Testing:
