@@ -1,4 +1,4 @@
-# Done:
+# Done & awaiting merge:
 
 ### v4.2.7
 
@@ -19,9 +19,10 @@
 
 ### v4.4.0
 
-1. ZKP prototype (Gokhan, Shiquan)
+1. ZKP module (Gokhan, Shiquan)
 
-# Todo:
+# Roadmap:
+### v4 +
 
 1. Onboarding Moonshot https://github.com/OLSF/libra/projects/7
 
@@ -30,7 +31,15 @@
    1. Separate funds into escrow
    1. Deduct from escrow at limit, evert tick
 
-1. Packaging of non-stdlib smart contract (module) - Documentation (PL)
+### FEATURE FREEZE
+
+1. Update to upstream
+   1. Package 0L changes as a module
+   1. Regex libra->diem
+
+### V.5.0.0 + 
+
+1. Packaging of non-stdlib smart contract (module) - Documentation (AD)
 
 1. On-chain upgrade that alters state
    1. State migration for breaking changes to struct schema.
@@ -39,17 +48,17 @@
 
 1. High-quality wallet implementation (Human Protocol)
 
-1.  Formal verification specs for 0L stdlib changes (KN)
-
-1. Changes Validator logic to Operator logic (LG)
-   1. Subsidy to adjust based on Operator count (not validator) (LG)
-
 1. Cross chain prototype (ZM)
    1. Move Contracts (LG)
    1. Orchestration
    1. Solidity gravity contracts
 
-1. Oracle Module Publishing
+1.  Formal verification specs for 0L stdlib changes (KN)
+
+1. Changes Validator logic to Operator logic (LG)
+   1. Subsidy to adjust based on Operator count (not validator) (LG)
+
+1. Decentralized Module Publishing
    1. Rights to upgrade to be distributed to accounts
    1. Accounts with decentralized publishing enabled, registered to 0x0
    1. Oracles execute decentralized publishing
