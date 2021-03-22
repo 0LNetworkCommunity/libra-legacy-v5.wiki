@@ -49,6 +49,16 @@ Before you start: have the fixed IP address of your node, and a fun personal sta
 4. Backup your files: `cp -r ~/.0L/* ~/.0L/init-backup/`
 5. Wait until the next `epoch` (every day approximately 00:00 GMT). You'll receive GAS and be able to start mining.
 
+## (Other Account) Sending Transaction
+
+1. Copy the `account.json` to your local node.
+2. Start `cli` tool (or start with `make client`).
+3. Sumbit tx with:
+
+libra% `account cv 0 /full/path/to/account.json`
+
+If there is an issue with sequence_number out of sync. Retry the transaction.
+
 ## Start Mining
 Before you start: You will need your mnemonic, and to use `screen`.
 
