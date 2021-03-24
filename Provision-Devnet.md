@@ -5,7 +5,12 @@ A OLSF devnet runs with the following nodes. If you have permissions connect wit
 alice = 157.230.15.42
 bob = 167.71.84.248
 carol = 104.131.56.224
+
+# eve is not in genesis set, but has configs to join
+eve = 161.35.13.169
 ```
+
+
 On each devnet node:
 
 ```
