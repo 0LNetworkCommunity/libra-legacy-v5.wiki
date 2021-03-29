@@ -19,16 +19,49 @@ New tools: TXS (transaction sender), and ol-cli (for monitoring and management).
 git fetch && git checkout v4.2.8 -f
 ``` 
 
-## compile stdlib
+## Build all binaries
 
 ```
-make stdlib
+make bins
 ```
 
+## Build stdlib
 ##### Alternative to Make command:
 
 `cargo run --release -p stdlib`
 
+Then:
+
+`cargo run --release -p stdlib -- --create-upgrade-payload`
+
+## Check sha256
+
+The command above will output the sha256 hash.
+
+The hash should equal:
+
+`TBD`
+
+##### Alternative to Make command:
+`sha256sum language/stdlib/staged/stdlib.mv`
+
+## Submit the upgrade transaction
+
+### using TXS app
+
+First init txs with: 
+
+`txs init`
+
+Now look at the ~/.0L/txs.toml to check if all paths are pointing to the correct files.
+
+Next, submit the upgrade transaction. By default this will use `~/libra/language/stdlib/staged/stdlib.mv`
+
+`txs oracle-upgrade`
+
+If you build to a different address:
+
+`txs oracle-upgrade -f <stdlib.mv file path>`
 
 
 ## Restart your node
