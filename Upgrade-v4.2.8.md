@@ -61,17 +61,17 @@ The hash should equal:
 
 ### using TXS app
 
-First init txs with: 
+##### First initialize the TXS app with: 
 
 `txs init`
 
-Now look at the ~/.0L/txs.toml to check if all paths are pointing to the correct files.
+Now inspect the ~/.0L/txs.toml to check if all paths are pointing to the correct files. If your source and home paths are different than defaults, edit them. 
 
-Next, submit the upgrade transaction. By default this will use `~/libra/language/stdlib/staged/stdlib.mv`
+##### Next, submit the upgrade transaction. By default this will use `HOME/libra/language/stdlib/staged/stdlib.mv`
 
 `txs oracle-upgrade`
 
-If you build to a different address:
+Note: If your source `stdlib` to a different path than the above, and/or you haven't updated `txs.toml` configs you can also be explicit about the file:
 
 `txs oracle-upgrade -f <stdlib.mv file path>`
 
