@@ -12,7 +12,14 @@ New tools: TXS (transaction sender), and ol-cli (for monitoring and management).
 - compile Move stdlib for upgrade
 - submit transaction
 
-# Miner and CLI updates to onboard new validators
+
+## Install `lld`
+
+Ubuntu instructions.
+lld is a linker service for c compiles. The 0L dev environment now depends on it, to achieve 2-4x faster compile times.
+
+`sudo apt install -y lld`
+
 
 ## checkout v4.2.8
 
