@@ -39,8 +39,6 @@ cargo b miner
 [build]
 rustflags = ["-C", "link-arg=-fuse-ld=lld"]   
 
-
-
 root cargo.toml 
 [profile.dev.package."*"]
 # disable debug symbols for all packages except this one
@@ -102,4 +100,9 @@ rustflags = ["-C", "link-arg=-fuse-ld=zld"]
 root cargo.toml 
 [profile.dev]
 split-debuginfo = "unpacked" # Requires rustc 1.51
+
+root cargo.toml 
+[profile.dev.package."*"]
+# disable debug symbols for all packages except this one
+debug = false
 ```
