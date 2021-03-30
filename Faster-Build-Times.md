@@ -1,0 +1,73 @@
+### Ubuntu 20.04 
+
+```
+cargo b miner
+
+    // default 
+    Full build: 7m
+    Incr build: 30-54s
+    Bin Size  : 558 MB    
+
+    // w/ [build] rustflags = ["-C", "link-arg=-fuse-ld=lld"]    
+    Full build: 6:11
+    Incr build: 6-7s
+    Bin Size  : 567 MB          
+    
+    [FASTEST]
+    // w/ 1) # disable debug symbols for all packages except this one 
+          2) [build] rustflags = ["-C", "link-arg=-fuse-ld=lld"]    
+    Full build: 4:31
+    Incr build: 5-6s
+    Bin Size  : 372 MB   
+
+    // w/ 1) [build] rustflags = ["-C", "link-arg=-Wl,--compress-debug-sections=zlib-gabi"]
+          2) # Optimize all dependencies for small size
+    Full build: 
+    Incr build: 43s - 1:20
+    Bin Size  : 182 MB
+```
+
+#### Related Configs: 
+
+```
+.cargo/config
+# Dramatically increases the link performance for the eventbus
+[build]
+rustflags = ["-C", "link-arg=-fuse-ld=lld"]   
+
+Note: sudo apt-get install lld
+
+root cargo.toml 
+[profile.dev.package."*"]
+# disable debug symbols for all packages except this one
+debug = false
+   
+root cargo.toml 
+# Optimize all dependencies for small size
+[profile.dev.package."*"]
+opt-level = "z"
+
+.cargo/config
+[build]
+# Compress debug sections for small size
+rustflags = ["-C", "link-arg=-Wl,--compress-debug-sections=zlib-gabi"]
+```
+
+### macOS (MacBook Pro Mid 2015)
+
+```
+cargo b miner
+
+    // default 
+    Full build: 5:58
+    Incr build: 38sec
+
+    // w/ # disable debug symbols for all packages except this one 
+    Full build: 6:32
+    Incr build: 23sec
+
+    // w/ 1) [build] rustflags = ["-C", "link-arg=-fuse-ld=zld"]
+          2) # disable debug symbols for all packages except this one
+    Full build: 5:00
+    Incr build: 19s    
+```
