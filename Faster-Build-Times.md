@@ -1,3 +1,7 @@
+
+Here some configs and experiment results for Ubuntu and macOS faster build times.  
+Hint: Search for "FASTEST"
+
 ### Ubuntu 20.04 
 
 ```
@@ -91,7 +95,11 @@ cargo b miner
 
 #### Related Configs: 
 ```
+.cargo/config
+[build] 
+rustflags = ["-C", "link-arg=-fuse-ld=zld"]
+
 root cargo.toml 
 [profile.dev]
-split-debuginfo = "unpacked"
+split-debuginfo = "unpacked" # Requires rustc 1.51
 ```
