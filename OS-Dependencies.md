@@ -17,6 +17,7 @@ Rust codebase targets 1.46.0, which is now in the `stable` releases.
 - libgmp-dev
 - pkg-config
 - libssl-dev
+- lld
 
 ### Node management dependencies (Makefile):
 - cmake
