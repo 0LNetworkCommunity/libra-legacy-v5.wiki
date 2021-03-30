@@ -16,7 +16,7 @@ New tools: TXS (transaction sender), and ol-cli (for monitoring and management).
 ## checkout v4.2.8
 
 ```
-git fetch && git checkout v4.2.8 -f
+git fetch && git checkout v4.2.8-rc.0 -f
 ``` 
 
 ## Build all binaries
@@ -26,6 +26,10 @@ make bins
 ```
 
 ## Build stdlib
+
+`make stdlib`
+
+
 ##### Alternative to Make command:
 
 `cargo run --release -p stdlib`
