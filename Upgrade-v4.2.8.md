@@ -7,6 +7,7 @@ New tools: TXS (transaction sender), and ol-cli (for monitoring and management).
 
 ### Summary steps
 
+- update dev environment with `lld` OS dependency
 - checkout v4.2.8
 - compile Move stdlib for upgrade
 - submit transaction
