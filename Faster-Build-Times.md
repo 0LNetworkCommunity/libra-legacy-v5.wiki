@@ -63,11 +63,27 @@ cargo b miner
     Incr build: 38sec
 
     // w/ # disable debug symbols for all packages except this one 
-    Full build: 6:32
+    Full build: 4:57
     Incr build: 23sec
 
     // w/ 1) [build] rustflags = ["-C", "link-arg=-fuse-ld=zld"]
           2) # disable debug symbols for all packages except this one
-    Full build: 5:00
+    Full build: 4:32
     Incr build: 19s    
+
+    // rust 1.51 default
+    Full build: 7:55
+    Incr build: 40s
+    
+    // rust 1.51 + split-debuginfo = "unpacked"
+    Full build: 7:00
+    Incr build: 12s
+
+```
+
+#### Related Configs: 
+```
+root cargo.toml 
+[profile.dev]
+split-debuginfo = "unpacked"
 ```
