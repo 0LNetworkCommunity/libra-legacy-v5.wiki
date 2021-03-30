@@ -34,12 +34,12 @@ cargo b miner
 #### Related Configs: 
 
 ```
-.cargo/config
+.cargo/config (Note: sudo apt-get install lld)
 # Dramatically increases the link performance for the eventbus
 [build]
 rustflags = ["-C", "link-arg=-fuse-ld=lld"]   
 
-Note: sudo apt-get install lld
+
 
 root cargo.toml 
 [profile.dev.package."*"]
