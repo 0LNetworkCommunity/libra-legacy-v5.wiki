@@ -1,5 +1,5 @@
 
-Here some configs and experiment results for Ubuntu and macOS faster build times.  
+Here are some configs and experiment results for Ubuntu and macOS faster build times.  
 Hint: Search for "FASTEST"
 
 ### Ubuntu 20.04 
