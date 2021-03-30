@@ -66,6 +66,7 @@ cargo b miner
     Full build: 4:57
     Incr build: 23sec
 
+    [FASTEST w/ rust 1.46 - current 0L default version]
     // w/ 1) [build] rustflags = ["-C", "link-arg=-fuse-ld=zld"]
           2) # disable debug symbols for all packages except this one
     Full build: 4:32
@@ -79,6 +80,13 @@ cargo b miner
     Full build: 7:00
     Incr build: 12s
 
+    [FASTEST w/ rust 1.51]
+    // rust 1.51 + 
+          1) split-debuginfo = "unpacked"
+          2) [build] rustflags = ["-C", "link-arg=-fuse-ld=zld"]
+          3) # disable debug symbols for all packages except this one    
+    Full build: 6:15
+    Incr build: 7s
 ```
 
 #### Related Configs: 
