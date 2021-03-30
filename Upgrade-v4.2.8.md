@@ -23,15 +23,11 @@ lld is a linker service for c compiles. The 0L dev environment now depends on it
 
 ## checkout v4.2.8
 
-```
-git fetch && git checkout v4.2.8-rc.0 -f
-``` 
+`git fetch && git checkout v4.2.8-rc.0 -f` 
 
 ## Build all binaries
 
-```
-make bins
-```
+`make bins`
 
 ## Build stdlib
 
@@ -40,11 +36,15 @@ make bins
 
 ##### Alternative to Make command:
 
-`cargo run --release -p stdlib`
 
-Then:
+```
+# First build the Move libs
+cargo run --release -p stdlib
 
-`cargo run --release -p stdlib -- --create-upgrade-payload`
+# Then you must also, package them as a payload
+
+cargo run --release -p stdlib -- --create-upgrade-payload
+```
 
 ## Check sha256
 
