@@ -1,6 +1,25 @@
 ## Documentation on Past Issues and Possible solutions
 
-### Issue: Miner start throws error as below: 
+## Issues
+1. [Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped](#issue-1)
+2. [Miner start throws error as below](#issue-2)
+
+## Issue 1
+### Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped
+
+The validator is not voting or syncing and the file descriptor limit exceeded error is shown in the node logs. Miner is stuck at a proof unable to submit the transaction with ".....".
+
+**Temporary Solution:** This is an issue with the file descriptor limit being exceeded. 
+
+1. Go to the **libra-node.service** template you are using for starting the node. 
+2. Update **LimitNOFILE=200000**
+3. Restart node: **make daemon**
+
+*Note: This is until we figure out a better way not to reach the limit.*
+
+
+## Issue 2
+### Miner start throws error as below: 
 ``    Backlog: resubmitting missing blocks.
 The application panicked (crashed).
 Message:  called `Result::unwrap()` on an `Err` value: Failed to get state proof with error: JsonRpcError { code: -32000, message: "Server error: Epochs are not consecutive.", data: None }
