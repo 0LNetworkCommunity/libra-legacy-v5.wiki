@@ -14,6 +14,7 @@ The validator is not voting or syncing and the file descriptor limit exceeded er
 1. Go to the **libra-node.service** template you are using for starting the node. 
 2. Update **LimitNOFILE=200000**
 3. Restart node: **make daemon**
+4. Restart miner: **miner start**
 
 *Note: This is until we figure out a better way not to reach the limit.*
 
