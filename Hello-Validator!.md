@@ -23,12 +23,9 @@ These instructions target Ubuntu.
 
 7. Build the source and install binaries: `make bins`. This will take some time - brew your coffee while your code builds
 
-----------------------------------------------------------------Work in Progress ------------------------------------
-6. Run the onboarding tool.
+----------------------------------------------------------------Tests in Progress ------------------------------------
 
-Before you start: have the fixed IP address of your node, and a fun personal statement to place in your first proof.
-
-`cd ol-cli && cargo r onboard --next -t`
+8. Run the onboarding tool: `cd ol-cli && cargo r onboard --next -t`
 
 Please write down the mnemonic. No one can help you if you lose it :/
 
