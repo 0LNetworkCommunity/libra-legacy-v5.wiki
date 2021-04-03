@@ -31,4 +31,18 @@ These instructions target Ubuntu.
 
 10. The account manifest generated source is printed. Default for root is saved : `"/root/.0L/account.json"`. The account.json can be used to submit an account creation transaction on-chain. Someone with an existing account (with GAS) can do this for you.
 
-PLEASE JOIN THE NETWORK BY SHARING ACCOUNT.JSON WHILE WE TEST AND UPDATE THE LATER STEPS!
+`Onboarding stage at exit: EmptyBox`
+
+11. Load the recent state of ledger: `cargo r onboard --next -t` 
+
+`Onboarding stage at exit: ValConfigsOk`
+
+12. Start the full node: `cargo r onboard --next -t` 
+
+`Onboarding stage at exit: DbRestoredOk`
+
+13. Start the full node: `cargo r onboard --next -t` 
+
+`Onboarding stage: FullnodeIsRunning`
+
+`Onboarding stage at exit: FullnodeIsRunning`
