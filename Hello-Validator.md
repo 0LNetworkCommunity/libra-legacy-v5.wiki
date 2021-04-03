@@ -34,11 +34,7 @@ These instructions target Ubuntu.
 10. 
 
 
-
 ----------------------------------------------------------------Tests in Progress ------------------------------------
-
-
-7. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.
 
 8. Welcome to the network.
 
