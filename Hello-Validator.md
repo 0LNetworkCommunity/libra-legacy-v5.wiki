@@ -31,4 +31,4 @@ These instructions target Ubuntu.
 
 10. The account manifest generated source is printed. Default for root is saved : `"/root/.0L/account.json"`. The account.json can be used to submit an account creation transaction on-chain. Someone with an existing account (with GAS) can do this for you.
 
-PLEASE STOP HERE WHILE WE TEST AND UPDATE THE LATER STEPS!
+PLEASE JOIN THE NETWORK BY SHARING ACCOUNT.JSON WHILE WE TEST AND UPDATE THE LATER STEPS!
