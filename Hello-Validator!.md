@@ -27,7 +27,9 @@ These instructions target Ubuntu.
 
     Please save your account number and mnemonic. Write down the mnemonic, no one can help you if you lose it :/
 
-9. In the prompts, add your mnemonic, confirm your IP and generate the fun statement. You're now mining your first proof, hurray! (will take around 10-15mins). The account manifest generated source is printed. Default for root is saved : `"/root/.0L/account.json"`. The account.json can be used to submit an account creation transaction on-chain. Someone with an existing account (with GAS) can do this for you.
+9. In the prompts, add your mnemonic, confirm your IP and generate the fun statement. You're now mining your first proof, hurray! (will take around 10-15mins). 
+
+10. The account manifest generated source is printed. Default for root is saved : `"/root/.0L/account.json"`. The account.json can be used to submit an account creation transaction on-chain. Someone with an existing account (with GAS) can do this for you.
 
 10. 
 
