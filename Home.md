@@ -57,6 +57,9 @@ A good guide to Move Language:
 
 https://move-book.com/
 
+## Faster Build Times
+https://github.com/OLSF/libra/wiki/Faster-Build-Times
+
 ## Debug Rust
 https://github.com/OLSF/libra/wiki/Debug-Rust
 
