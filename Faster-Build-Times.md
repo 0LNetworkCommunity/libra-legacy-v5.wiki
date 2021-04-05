@@ -2,7 +2,7 @@
 Here are some configs and experiment results for Ubuntu and macOS faster build times.  
 Hint: Search for "FASTEST"
 
-### Ubuntu 20.04 
+### Ubuntu 20.04 - ~5x faster incremental builds:
 
 ```
 cargo b miner
@@ -55,7 +55,7 @@ opt-level = "z"
 rustflags = ["-C", "link-arg=-Wl,--compress-debug-sections=zlib-gabi"]
 ```
 
-### macOS (MacBook Pro Mid 2015)
+### macOS (MacBook Pro Mid 2015) - 5x faster incremental builds:
 
 ```
 cargo b miner
