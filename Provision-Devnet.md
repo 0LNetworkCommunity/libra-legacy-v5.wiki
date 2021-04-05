@@ -86,28 +86,57 @@ Note: if some fields are missing `make fixtures` can copy files to correct locat
 ### TL;DR
 Start Devnet
 
-`make devnet-pull devnet`
+Preferably run these commands in a `screen` or `tmux`, such as `screen -S node`, and connect with `screen -rd node`
 
-Preferably run these commands in a `screen`, such as `screen -S node`, and connect with `screen -rd node`
+`git pull <tag/branch>`
+`make devnet`
+
 
 ### Default devnet from fixtures
 
 Assumes three nodes in ceremony (Alice, Bob, Carol), plus one which will be onboarded (Eve)
 
-0. pull code
+1. Start each node from genesis fixtures 
 
-`make devnet-pull` will pull code according to `V`
+```
+# use './fixtures/genesis/current' for genesis blob and waypoint
+make devnet
 
-1. Start each node from genesis fixtures
+# use './fixtures/genesis/<version>' for fixtures
+V=<version> make devnet
 
-`make devnet`
-
-### Reset defaults
+### Don't use fixtures, and do a genesis
 
 If something is wrong with the genesis ceremony repository (github.com/OLSF/dev-genesis) then the ceremony needs to be rerun (instead of using the fixtures).
 
 0. Run ceremony on all nodes:
 `make devnet-reset`
+
+### Optional: commit genesis files to a new version in fixtures.
+```
+# copy the genesis files && commit
+
+cp ~/0L/genesis.blob ~/libra/fixtures/genesis/<version>
+cp ~/0L/waypoint ~/libra/fixtures/genesis/<version>
+```
+
+# Join a new validator to Devnet
+
+### Join a known persona, `eve` to network.
+
+Using the mnemonic from `/fixtures/memonic/eve.mnem`:
+0. pull same <version> number as above.
+1. `make devnet-onboard`
+
+### Join a new blank validator
+NOTE: backups of devnet should be created for this version number at this repo: github.com/OLSF/dev-epoch-archive 
+Do as the typical onboarding procedure.
+
+0. pull same <version> number as above, and build with `make bins`
+1. `miner keygen` to make new keys
+2. `ol onboard --next -t` to start each step of the onboarding process.
+
+NOTE: the validator-wizard will be pulling data from 
 
 
 # Mining
