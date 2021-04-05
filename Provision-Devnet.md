@@ -27,21 +27,23 @@ make devnet-pull devnet
 
 # Devnet Genesis ceremony (optional)
 
-This assumes there is a github repo which is dedicated to devnet. In the makefile the defaults are for github.com/OLSF/dev-genesis
+This assumes there is a github repo which is dedicated to devnet. These instruction assume the layout of the genesis set is found in: `github.com/OLSF/dev-genesis`.
 
-The defaults use personas: alice, bob, carol whose configs and mnemonics can be found in `/fixtures/`
+The defaults use personas in the genesis set are: `alice`, `bob`, `carol` whose configs and mnemonics can be found in `/fixtures/`
 
 Optionally change the set layout with:
-1. create a new set layout with the accounts of nodes participating in devnet, file: `util/set_layout_devnet.toml`
-2. On any of the nodes run `make set-layout`.
+1. Create a new set layout with the accounts of nodes participating in devnet, file: `util/set_layout_devnet.toml`
+2. On any of the nodes run `make set-layout` (just run once).
 
 # Node configuration
 
-## 1. OS dependencies can be installed with libra/setup.sh. Devnet nodes usually are already configured, run this only if adding new nodes.
+## 1. OS dependencies can be installed with `libra/util/setup.sh`. Devnet nodes usually are already configured, run this only if adding new nodes.
 
 ## 2. Set environment variables 
 
 ### TL;DR
+
+For each node, set the NS (namespace) for that persona, and the version number to start the network from e.g.:
 
 `export NODE_ENV=test NS=alice TEST=y V=2.4.6`
 
@@ -68,6 +70,8 @@ for `prod`, `stage` or `test`.
 
 5. Set the git branch/tag/version you are testing
 
+These "versions" need to be in `./fixtures/genesis/` they are a shortcut for configuring a devnet.
+
 `>export V=v2.4.6`
 
 ## Check env variables
@@ -81,6 +85,7 @@ Note: if some fields are missing `make fixtures` can copy files to correct locat
 
 ### TL;DR
 Start Devnet
+
 `make devnet-pull devnet`
 
 Preferably run these commands in a `screen`, such as `screen -S node`, and connect with `screen -rd node`
