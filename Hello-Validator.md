@@ -51,8 +51,10 @@ These instructions target Ubuntu.
 
 When the sync is ongoing, you'd see something like this:
 
-======================================  round is 17897__
-======================================  round is 17898__
+======================================  round is 17897\
+======================================  round is 17898\
 ======================================  round is 17899
 
 You might see some network errors due to drops, but should again see round numbers. 
+
+15. Copy the libra-node.service file for running daemon: `cp ~/libra/util/libra-node.service.template ~/.0L/libra-node.service`. If you are using a non-root user, please use `libra-node.service.non-root-templates` accordingly. 
