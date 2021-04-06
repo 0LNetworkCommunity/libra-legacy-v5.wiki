@@ -2,6 +2,8 @@
 
 This guide will help you to setup your validator on the 0L network. Welcome!
 
+the `ol` program is the entry point for a number of 0L apps. In particular `ol onboard` can step through many of the event in the process of setting up a validator node.
+
 # Requirements
 
 - A unix host machine with internet connection
@@ -23,7 +25,7 @@ These instructions target Ubuntu.
 
 7. Build the source and install binaries: `make bins`. This will take some time - brew your coffee while your code builds
 
-8. Run the onboarding tool: `cd ol-cli && cargo r onboard --next -t` 
+8. Run the onboarding tool: `ol onboard --next -t` 
 
     Please save your account number and mnemonic. Write down the mnemonic, no one can help you if you lose it :/
 
@@ -31,23 +33,21 @@ These instructions target Ubuntu.
 
 10. The account manifest generated source is printed. Default for root is saved : `"/root/.0L/account.json"`. The account.json can be used to submit an account creation transaction on-chain. Someone with an existing account (with GAS) can do this for you.
 
-`Onboarding stage at exit: EmptyBox`
-
-11. Load the recent state of ledger: `cargo r onboard --next -t` 
+You should see:
 
 `Onboarding stage at exit: ValConfigsOk`
 
-12. Start the full node: `cargo r onboard --next -t` 
+11. Fast forward to the recent state of ledger by restoring a backup: `ol onboard --next -t` or optionally `ol restore`
+
+You should see:
 
 `Onboarding stage at exit: DbRestoredOk`
 
-13. Start the full node: `cargo r onboard --next -t` 
-
-`Onboarding stage: FullnodeIsRunning`
+12. Start the full node: `cargo r onboard --next -t` or  optionally `libra-node --config fullnode.node.yaml`
 
 `Onboarding stage at exit: FullnodeIsRunning`
 
-14. Check your logs. `tail -f ~/.0L/logs/node.log`
+13. Check your logs. `tail -f ~/.0L/logs/node.log`
 
 When the sync is ongoing, you'd see something like this:
 
@@ -56,5 +56,4 @@ When the sync is ongoing, you'd see something like this:
 ======================================  round is 17899
 
 You might see some network errors due to drops, but should again see round numbers. 
-
 
