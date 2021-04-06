@@ -4,7 +4,7 @@ This guide will help you to setup your validator on the 0L network. Welcome!
 
 # Requirements
 
-- A unix host machine
+- A unix host machine with internet connection
 - The fixed IP address of the machine
 - A fun statement you want to add on your first proof
 
