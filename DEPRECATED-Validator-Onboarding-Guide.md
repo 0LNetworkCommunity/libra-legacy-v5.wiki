@@ -41,8 +41,12 @@ You do not need an account for this step, you are simply syncing the database.
 Before you start: have the fixed IP address of your node, and a fun personal statement to place in your first proof.
 
 1. Generate new keys and account: `miner keygen`. Run as many times as you like, and choose a mnemonic. **Mnemonic and keys are not saved anywhere, write them down now**. 
+
 2. Run the validator onboarding wizard, and answer questions: 
 
+Run the onboarding tool: `ol onboard --next -t` 
+
+Or directly
 `miner val-wizard`
 
 3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.
@@ -52,12 +56,41 @@ Before you start: have the fixed IP address of your node, and a fun personal sta
 ## (Onboarder instructions) Sending Transaction
 
 1. Copy the `account.json` to your local node.
-2. Start `cli` tool (or start with `make client`).
-3. Sumbit tx with:
+2. Sumbit tx with `txs` app:
+`txs create-validator <path/to/json>
 
-libra% `account cv 0 /full/path/to/account.json`
+Troubleshooting: If there is an issue with sequence_number out of sync. Retry the transaction.
 
-If there is an issue with sequence_number out of sync. Retry the transaction.
+## Fast forward to the recent state 
+
+Speed up the sync of ledger by restoring a backup: 
+```
+> ol onboard --next -t
+# you should see:
+Onboarding stage at exit: DbRestoredOk
+```
+Alternatively, do: `ol restore`.
+
+## Start the full node: 
+
+```
+> ol onboard --next -t
+# you should see:
+Onboarding stage at exit: FullnodeIsRunning
+```
+
+Alternatively: `libra-node --config fullnode.node.yaml`
+
+13. Check your logs. `tail -f ~/.0L/logs/node.log`
+
+When the sync is ongoing, you'd see something like this:
+
+======================================  round is 17897\
+======================================  round is 17898\
+======================================  round is 17899
+
+You might see some network errors due to drops, but should again see round numbers. 
+
 
 ## Start Mining
 Before you start: You will need your mnemonic, and to use `screen`.
@@ -75,6 +108,7 @@ Once in the validator set, the node can connect to other validators and sign blo
 
 ```
 cp node.yaml fullnode.node.bak.yaml
-cp validator.node.yaml node.yal
+cp validator.node.yaml node.yaml
 make daemon
 ```
+
