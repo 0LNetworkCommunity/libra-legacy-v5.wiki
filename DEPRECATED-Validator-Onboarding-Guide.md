@@ -29,8 +29,8 @@ For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 You do not need an account for this step, you are simply syncing the database.
 
-1. Restore from a backup waypoint (to sync faster). Follow this guide: https://github.com/OLSF/epoch-archive
-2. Start a fullnode to sync to the network: `cd </path/to/libra/source/> && make daemon`
+1. Restore from most recent backup in epoch-archive: `ol restore`
+2. `libra-node --config <HOME>/.0L/fullnode.node.yaml`
 
 **You can start the next steps while your node is catching up**
 
