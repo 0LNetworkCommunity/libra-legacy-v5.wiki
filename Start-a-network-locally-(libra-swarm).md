@@ -47,7 +47,7 @@ talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep 
 ## Connect a client separately
 
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
-````
+```
 cli -u http://localhost:35553 -m "/root/libra/swarm_temp/mint.key" --waypoint 0:9b41849d125394dba0f60fd7eb2e8883a52c43a46a1d64de9a5f4ca8ff7da75b --chain-id 4
 ```
 
@@ -58,7 +58,7 @@ if succeed, you can run `help` in `Libra%`
 For testing we want to mock 2 accounts, and a transfer between them, before doing the redeem function.
 
 ```
-#create account LOCALLY. No on-chain state is created with this operation. The account will not exist if queried, or tx submitted on behalf of.
+# create account LOCALLY. No on-chain state is created with this operation. The account will not exist if queried, or tx submitted on behalf of.
 libra% account create
 >> Creating/retrieving next account from wallet
 INFO 2020-06-21 02:26:36 testsuite/cli/src/libra_client.rs:268 Verified version change to: 187
