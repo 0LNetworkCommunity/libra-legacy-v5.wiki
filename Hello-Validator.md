@@ -57,4 +57,4 @@ When the sync is ongoing, you'd see something like this:
 
 You might see some network errors due to drops, but should again see round numbers. 
 
-15. Copy the libra-node.service file for running daemon: `cp ~/libra/util/libra-node.service.template ~/.0L/libra-node.service`. If you are using a non-root user, please use `libra-node.service.non-root-templates` accordingly. 
+
