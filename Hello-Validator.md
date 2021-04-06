@@ -46,3 +46,13 @@ These instructions target Ubuntu.
 `Onboarding stage: FullnodeIsRunning`
 
 `Onboarding stage at exit: FullnodeIsRunning`
+
+14. Check your logs. `tail -f ~/.0L/logs/node.log`
+
+When the sync is ongoing, you'd see something like this:
+
+======================================  round is 17897__
+======================================  round is 17898__
+======================================  round is 17899
+
+You might see some network errors due to drops, but should again see round numbers. 
