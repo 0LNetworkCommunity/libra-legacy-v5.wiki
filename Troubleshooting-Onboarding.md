@@ -3,7 +3,7 @@
 ## Issues
 1. [Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped](#issue-1)
 2. [Miner start: Epochs not consecutive](#issue-2)
-3. [DB should open] (#issue-3)
+3. [DB should open](#issue-3)
 
 ## <a id="issue-1"></a> Issue "Too many open files"
 ### Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped
