@@ -10,14 +10,6 @@ carol = 104.131.56.224
 eve = 161.35.13.169
 ```
 
-
-On each devnet node:
-
-```
-screen -rd node
-make devnet-pull devnet
-```
-
 # Summary
 
 1. (optional) Participants: Set-up the list of genesis participants
