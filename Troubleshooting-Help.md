@@ -41,7 +41,7 @@ If it is not the right one. This needs to be updated in key_store.json under the
 2. If the file is not there, this needs to be fetched from an existing node.  
 
 
-Issue: DB should open Permission Denied, db LOCK
+## Issue: DB should open Permission Denied, db LOCK
 
 ```
 2021-04-08T18:20:16.758813Z [main] ERROR common/crash-handler/src/lib.rs:38 details = '''panicked at 'DB should open.: IO error: while open a file for lock: /home/ubuntu/.0L/db/libradb/LOCK: Permission denied', libra-node/src/lib.rs:285:10'''
@@ -49,7 +49,7 @@ Issue: DB should open Permission Denied, db LOCK
 
 You may be running `libra-node` in a separate process. In that case there may be concurrent writes happening.
 
-Fix:
+**Solution:**
 
 - Stop all libra-node instances.  `killall libra-node` or if you used makefile to start systemd:  `make stop`
 - Restart libra-node
