@@ -2,9 +2,10 @@
 
 ## Issues
 1. [Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped](#issue-1)
-2. [Miner start throws error as below](#issue-2)
+2. [Miner start: Epochs not consecutive](#issue-2)
+3. [DB should open] (#issue-3)
 
-## Issue "Too many open files"
+## <a id="issue-1"></a> Issue "Too many open files"
 ### Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped
 
 The validator is not voting or syncing and the file descriptor limit exceeded error is shown in the node logs. Miner is stuck at a proof unable to submit the transaction with ".....".
@@ -19,7 +20,7 @@ The validator is not voting or syncing and the file descriptor limit exceeded er
 *Note: This is until we figure out a better way not to reach the limit.*
 
 
-## Issue: Epochs are not consecutive
+## <a id="issue-2"></a>  Issue: Epochs are not consecutive
 ### Miner starts but throws error on transaction: Failed to get state proof with error...Epochs are not consecutive
 
 ``    Backlog: resubmitting missing blocks.
@@ -42,7 +43,7 @@ If it is not the right one. This needs to be updated in key_store.json under the
 2. If the file is not there, this needs to be fetched from an existing node.  
 
 
-## Issue: DB should open... libradb/LOCK: Permission denied
+## <a id="issue-3"></a> Issue: DB should open... libradb/LOCK: Permission denied
 
 ```
 2021-04-08T18:20:16.758813Z [main] ERROR common/crash-handler/src/lib.rs:38 details = '''panicked at 'DB should open.: IO error: while open a file for lock: /home/ubuntu/.0L/db/libradb/LOCK: Permission denied', libra-node/src/lib.rs:285:10'''
