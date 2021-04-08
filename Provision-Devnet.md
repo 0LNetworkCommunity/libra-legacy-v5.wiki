@@ -20,9 +20,12 @@ make devnet-pull devnet
 
 # Summary
 
-1. (optional) Setting up a dev genesis ceremony
-2. Node configuration
-3. Commands for devnet
+1. (optional) Participants: Set-up the list of genesis participants
+2. Install: Host setup for OS and binaries
+3. Configure: create devnet mock infrastucture (git hub repositories)
+4. End-to-end: Do a full devnet start: `make devnet`
+5. Quick: Do a quick smoke test with fixture genesis.blob: `make smoke`
+6. Onboard: Onboard a new validator (eve): `make devnet-join`
 
 
 # Devnet Genesis ceremony (optional)
