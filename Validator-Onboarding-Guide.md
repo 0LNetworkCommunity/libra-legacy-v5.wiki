@@ -105,16 +105,13 @@ Once in the validator set, the node can connect to other validators and sign blo
 
 7.1. On the next epoch, change from `fullnode` mode to `validator` mode, by changing the node.yaml file:
 
-With onboarding tool:
+```
+# stop libra-node daemon
+make stop
+# and just in case, stop all processes
+killall libra-node
 
-```
-ol stop-node
-ol start-node validator
-```
-
-In your own process
-```
-# stop libra-node process, then restart with
+# then restart with
 libra-node --config validator.node.yaml
 ```
 
