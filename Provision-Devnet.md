@@ -19,6 +19,11 @@ eve = 161.35.13.169
 5. Quick: Do a quick smoke test with fixture genesis.blob: `make smoke`
 6. Onboard: Onboard a new validator (eve): `make devnet-join`
 
+# Access
+
+Access to nodes is controlled by this github administrators.
+
+Upon logging in, administrators should check the saved terminal sessions with `tmux a`.
 
 # Devnet Genesis ceremony (optional)
 
