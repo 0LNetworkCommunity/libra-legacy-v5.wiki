@@ -1,11 +1,6 @@
 # Sccache
 
-[Sccache](https://github.com/mozilla/sccache) is intended for CI use cases for projects with many workspaces (crates not included in same path). It DOES seem sccache works for the first time you build a large project  (which is one problem we are having.)
-It's not useful for iterative development.
-
-Regarding iterative development case, since all Libra projects are in the same workspace, they can benefit from the incremental compiler.
-
-Your build is very slow on some large components e.g.`librarocksdb`
+[Sccache](https://github.com/mozilla/sccache) is intended to cache build artifacts to improve build times.
 
 ## Steps
 
