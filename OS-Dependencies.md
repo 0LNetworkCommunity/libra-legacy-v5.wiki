@@ -5,11 +5,17 @@ If you are on Ubuntu 20.4 all your dependencies can be installed with `util/setu
 
 # Dependencies
 
-### Rust:
+### Installing Rust:
 
 Rust codebase targets 1.46.0, which is now in the `stable` releases.
 
 `curl https://sh.rustup.rs -sSf | sh -s -- --default-toolchain stable -y`
+
+### Rust compile helpers
+
+- sccache
+Full guide here: https://github.com/OLSF/libra/wiki/Sccache-to-improve-Rust-compile-times
+
 
 ### Build dependencies:
 - clang
