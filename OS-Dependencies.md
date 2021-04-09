@@ -14,7 +14,7 @@ Rust codebase targets 1.46.0, which is now in the `stable` releases.
 ### Rust compile helpers
 
 - sccache
-Full guide here: https://github.com/OLSF/libra/wiki/Sccache-to-improve-Rust-compile-times
+Full guide here: https://github.com/OLSF/libra/wiki/Improve-Rust-compile-times-with-sccache
 
 
 ### Build dependencies:
