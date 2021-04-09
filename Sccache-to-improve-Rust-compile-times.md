@@ -13,7 +13,7 @@ Your build is very slow on some large components e.g.`librarocksdb`
 
  `cargo install sccache`
 
-* Add an environment variable to your bash profile (e.b. ~/.bash_profile) `export RUSTC_WRAPPER=sccache`
+* Add an environment variable to your bash profile (e.g. ~/.bash_profile) `export RUSTC_WRAPPER=sccache`
 
 * You must now **Restart terminal**
 
