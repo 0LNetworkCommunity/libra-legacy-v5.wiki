@@ -9,6 +9,10 @@ Optionally connect to a cloud remote machine, instead of using local. VS Code ha
 
 Full guide here: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
+# Set up sccache for faster build times
+
+Full guide here: https://github.com/OLSF/libra/wiki/Sccache-to-improve-Rust-compile-times
+
 # Build all packages
 The project is a mono-repo, and all code is in Rust, targeting stable version 1.46.0
 
