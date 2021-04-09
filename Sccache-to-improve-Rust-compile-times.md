@@ -1,7 +1,5 @@
 # Sccache
 
-WARNING: LG isn't getting any "cache hits" by following steps below.
-
 [Sccache](https://github.com/mozilla/sccache) is intended for CI use cases for projects with many workspaces (crates not included in same path). It DOES seem sccache works for the first time you build a large project  (which is one problem we are having.)
 It's not useful for iterative development.
 
@@ -11,13 +9,31 @@ Your build is very slow on some large components e.g.`librarocksdb`
 
 ## Steps
 
-1. Install sccache with brew install sccache, or equivalent.
-2. Add an environment variable to your bash profile (e.b. ~/.bash_profile) `export RUSTC_WRAPPER=sccache`
-3. restart terminal
-4. check sccache is empty: `sccache -s` to show statistics
-5. Test it with a smaller build such as `./ol-miner/ cargo build`, then check `sccache -s` again to see if stats changed.
-6. Do a larger build and see if there are any "cache hits": `cargo build --all --bins --exclude cluster-test` (WARNING: this one can take up to an hour on some of the dev's machines).
+#### 1. Install sccache with:
 
+ `cargo install sccache`
+
+* Add an environment variable to your bash profile (e.b. ~/.bash_profile) `export RUSTC_WRAPPER=sccache`
+
+* You must now **Restart terminal**
+
+#### 2. Clear your cargo builds:
+
+`cargo clean` 
+
+#### 3. Check sccache is empty:
+
+`sccache -s` to show statistics
+
+#### 4. Build cache: 
+
+Do a clean build from source root `libra/> cargo build` . Note: this builds the cache, and will take as long as normal, no improvements yet.
+
+#### 5. Cache is ready.
+
+Clean again `cargo clean` and build now with improved build times, `cargo build`, 
+
+## Checking cache hits
 You should see a result like this with `sccache -s`
 
 ````
