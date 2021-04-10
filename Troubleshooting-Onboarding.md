@@ -36,7 +36,7 @@ Run with RUST_BACKTRACE=full to include source snippets.``
  Waypoint: No waypoint parsed from command line args. Searching for waypoint in key_store.json
 [miner/src/config.rs:46] &value = "xxxxx"
 ``
-If it is not the right one. This needs to be updated in key_store.json under the key: "genesis_waypoint". Update the value for this key with the latest waypoint and restart the miner. 
+If it is not the right one. This needs to be updated in key_store.json under the key: "oper/waypoint". Update the value for this key with the waypoint your node synced from. 
 
 **Fetching Waypoint:** 
 1. Use the waypoint value in restore_waypoint. 
