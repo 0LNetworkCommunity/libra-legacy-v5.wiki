@@ -59,5 +59,12 @@ You may be running `libra-node` in a separate process. In that case there may be
 
 ## <a id="issue-4"></a> Issue: Miner start: EOF error
 
+**Problem:** Validator node ran out of space and miner created empty block_.json file. When starting miner below error is observed: 
+
+```
+Message: Error EOF while parsing a value
+Location: miner/src/block.rs:206
+```
+**Solution:** Check if the last block proof created is empty. If so, remove the file and start the miner again. This is after the node is caught up on the network. 
 
 
