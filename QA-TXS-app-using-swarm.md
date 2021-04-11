@@ -5,7 +5,10 @@
 ```
 cd ~/libra/
 
-cargo build -p libra-node -p cli && cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 3 -s --cli-path target/debug/cli
+cargo build -p libra-node -p cli && \
+cargo run -p libra-swarm -- \
+--libra-node target/debug/libra-node \
+-c ~/libra/swarm_temp -n 3 -s --cli-path target/debug/cli
 
 ```
 
