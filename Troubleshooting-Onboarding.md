@@ -4,6 +4,7 @@
 1. [Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped](#issue-1)
 2. [Miner start: Epochs not consecutive](#issue-2)
 3. [DB should open](#issue-3)
+4. [Miner start: EOF error](#issue-4)
 
 ## <a id="issue-1"></a> Issue "Too many open files"
 ### Validator logs show "Too many open files" or "File descriptor limit exceeded" error and miner is stopped
@@ -55,4 +56,8 @@ You may be running `libra-node` in a separate process. In that case there may be
 
 - Stop all libra-node instances.  `killall libra-node` or if you used makefile to start systemd:  `make stop`
 - Restart libra-node
+
+## <a id="issue-4"></a> Issue: Miner start: EOF error
+
+
 
