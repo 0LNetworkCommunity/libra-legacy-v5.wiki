@@ -34,6 +34,6 @@ cargo r -p txs -- --swarm-path=../swarm_temp/ --swarm-persona=bob --save-path ./
 ```
 
 4.1. submit as `alice`
+```
 cargo r -p txs -- --swarm-path=../swarm_temp/ --swarm-persona=bob relay --relay-file ./noop_tx.json
-
-
+```
