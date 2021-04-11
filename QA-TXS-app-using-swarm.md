@@ -25,10 +25,15 @@ cargo r -p txs -- --swarm-path=../swarm_temp/ --swarm-persona=alice create-valid
 
 4. Relay
 
-4.1. save a noop test transaction, by bob
+This transaction will appear with bob's signature and apply changes to `bob` account. However `alice` will be submitting it. The use case is if bob's machine which signs cannot or prefers not to connect (e.g. or bob would like to sign from an offline computer/device, or in onboarding cases).
+
+4.1. save a noop test transaction, by `bob` for `alice` to later send
 
 ```
 cargo r -p txs -- --swarm-path=../swarm_temp/ --swarm-persona=bob --save-path ./noop_tx.json --no-send demo
 ```
 
-4.1. submit as alice
+4.1. submit as `alice`
+cargo r -p txs -- --swarm-path=../swarm_temp/ --swarm-persona=bob relay --relay-file ./noop_tx.json
+
+
