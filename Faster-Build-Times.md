@@ -145,7 +145,7 @@ Use `sccache`
 cargo clean 
 cargo b -p miner 
 
-// Now, this takes 3min instead of 7min - SUCCESS!
+// Now, this takes `3min` instead of `7min` - Incredible!
 cargo clean 
 cargo b -p miner 
 
