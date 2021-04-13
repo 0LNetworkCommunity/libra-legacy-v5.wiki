@@ -1,11 +1,11 @@
 
-[Emphasis](#1)  
-**1. Faster incremental builds (6s instead of 40s)**
-2. Faster clean builds (3min instead of 7min)
+[1. Faster incremental builds (6s instead of 40s)](#1)  
+[2. Faster clean builds (3min instead of 7min)](#2)
 
 ------------------------------
 
 <a name="1"/>
+
 ## 1. Faster incremental builds (6s instead of 40s)
 
 Here are some configs and experiment results for Ubuntu and macOS faster build times.  
@@ -116,5 +116,39 @@ root cargo.toml
 debug = false
 ```
 
-<a name="2"/>
-## 2.
+<a name="2"/>   
+
+## 2. Faster clean builds (3min instead of 7min)
+
+Measure your build time first:  
+
+```
+// Clean build of `miner` takes around 7min
+cargo clean 
+cargo b -p miner 
+```
+
+Setup  
+```
+cargo install sccache
+echo "export RUSTC_WRAPPER=sccache" >> ~/.bashrc
+source ~/.bashrc
+
+// macos 
+echo "export RUSTC_WRAPPER=sccache" >> ~/.profile
+source ~/.profile  
+```
+
+Use `sccache`  
+```
+// Ignore this build - caching here
+cargo clean 
+cargo b -p miner 
+
+// Now, this takes 3min instead of 7min - SUCCESS!
+cargo clean 
+cargo b -p miner 
+
+```
+
+
