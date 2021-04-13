@@ -69,7 +69,7 @@ Onboarding stage at exit: DbRestoredOk
 Onboarding stage at exit: FullnodeIsRunning
 ```
 
-4.1.b Alternatively: `libra-node --config fullnode.node.yaml`, which starts the node in the same process. If you detach your terminal it will stop. So do this in `screen` or `tmux`
+4.1.b Alternatively: `libra-node --config /root/.0L/fullnode.node.yaml`, which starts the node in the same process. If you detach your terminal it will stop. So do this in `screen` or `tmux`
 
 4.2. Check your logs. `tail -f ~/.0L/logs/node.log`
 
