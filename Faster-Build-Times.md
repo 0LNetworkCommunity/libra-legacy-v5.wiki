@@ -1,4 +1,13 @@
 
+[Emphasis](#1)  
+**1. Faster incremental builds (6s instead of 40s)**
+2. Faster clean builds (3min instead of 7min)
+
+------------------------------
+
+<a name="1"/>
+## 1. Faster incremental builds (6s instead of 40s)
+
 Here are some configs and experiment results for Ubuntu and macOS faster build times.  
 Hint: Search for "FASTEST"
 
@@ -106,3 +115,6 @@ root cargo.toml
 # disable debug symbols for all packages except this one
 debug = false
 ```
+
+<a name="2"/>
+## 2.
