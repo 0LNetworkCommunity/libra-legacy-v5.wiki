@@ -10,7 +10,7 @@
 
 * Add an environment variable to your bash profile (e.g. ~/.bash_profile) `export RUSTC_WRAPPER=sccache`
 
-* You must now **Restart terminal**
+* You must now **Restart terminal** (or `source ~/.bash_profile` without needing to restart)
 
 #### 2. Clear your cargo builds:
 
