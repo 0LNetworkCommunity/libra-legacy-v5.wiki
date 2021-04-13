@@ -88,7 +88,7 @@ Before you start: You will need your mnemonic, and to use `screen`.
 5.1. Run the miner within its own `screen` session: `screen -S miner` (or connect to an existing one with `screen -rd miner`)
 5.2. Start the miner `miner start`, enter your mnemonic.
 
-## 6. Become a Validator node
+## 6. Restart node in `validator` mode
 
 Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are eligible to enter validator set.
 
