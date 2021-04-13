@@ -1,6 +1,6 @@
 
 [1. Faster incremental builds (6s instead of 40s)](#1)  
-[2. Faster clean builds (3min instead of 7min)](#2)
+[2. Faster clean builds with 'sccache' (3min instead of 7min)](#2)
 
 ------------------------------
 
@@ -118,9 +118,9 @@ debug = false
 
 <a name="2"/>   
 
-## 2. Faster clean builds (3min instead of 7min)
+## 2. Faster clean builds with 'sccache' (3min instead of 7min)
 
-Measure your build time first:  
+Measure your build time first without 'sccache':  
 
 ```
 // Clean build of `miner` takes around 7min
