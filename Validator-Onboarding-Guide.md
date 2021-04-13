@@ -60,7 +60,7 @@ Onboarding stage at exit: DbRestoredOk
 
 3.1.b Alternatively, do: `ol restore`.
 
-## 4 Start the full node: 
+## 4 Start the node in `fullnode` mode: 
 
 4.1.a Start with onboarding tool, this starts a `libra-node` as a child process. You can close your terminal.
 ```
@@ -82,7 +82,7 @@ When the sync is ongoing, you'd see something like this:
 You might see some network errors due to drops, but should again see round numbers. 
 
 
-## 5. Start Mining
+## 5. Start producing delay proofs ("delay mining")
 Before you start: You will need your mnemonic, and to use `screen`.
 
 5.1. Run the miner within its own `screen` session: `screen -S miner` (or connect to an existing one with `screen -rd miner`)
@@ -94,7 +94,9 @@ Once the network is synced and sufficient mining has been done (20 proofs per ep
 
 Once in the validator set, the node can connect to other validators and sign blocks.
 
-6.1. On the next epoch, change from `fullnode` mode to `validator` mode, by changing the node.yaml file:
+6.1. On the next epoch, start node in `validator` mode.
+
+Restarting and point to validator node
 
 ```
 # stop libra-node daemon
