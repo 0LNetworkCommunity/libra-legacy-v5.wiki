@@ -24,19 +24,22 @@ The validator is not voting or syncing and the file descriptor limit exceeded er
 ## <a id="issue-2"></a>  Issue: Epochs are not consecutive
 ### Miner starts but throws error on transaction: Failed to get state proof with error...Epochs are not consecutive
 
-``    Backlog: resubmitting missing blocks.
+```
+Backlog: resubmitting missing blocks.
 The application panicked (crashed).
 Message:  called `Result::unwrap()` on an `Err` value: Failed to get state proof with error: JsonRpcError { code: -32000, message: "Server error: Epochs are not consecutive.", data: None }
 Location: miner/src/submit_tx.rs:57
 
 Backtrace omitted. Run with RUST_BACKTRACE=1 environment variable to display it.
-Run with RUST_BACKTRACE=full to include source snippets.``
+Run with RUST_BACKTRACE=full to include source snippets.
+
+```
 
 **Solution:** It is possible that waypoint that miner is using might be wrong. You can check the waypoint by looking at the logs on miner start. 
-``
+```
  Waypoint: No waypoint parsed from command line args. Searching for waypoint in key_store.json
 [miner/src/config.rs:46] &value = "xxxxx"
-``
+```
 If it is not the right one. This needs to be updated in key_store.json under the key: "oper/waypoint". Update the value for this key with the waypoint your node synced from. 
 
 **Fetching Waypoint:** 
