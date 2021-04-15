@@ -20,7 +20,10 @@ For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 1.5. Build the source and install binaries:
 
-`cd </path/to/libra/source/> && make bins`
+```
+cd </path/to/libra/source/> 
+sudo make bins
+```
 
 ## 2. Generate an account
 
