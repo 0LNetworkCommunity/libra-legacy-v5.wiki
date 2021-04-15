@@ -96,7 +96,7 @@ Once in the validator set, the node can connect to other validators and sign blo
 
 6.1. On the next epoch, start node in `validator` mode.
 
-Restarting and point to validator node
+Restarting and point to validator node. In a screen terminal, run the validator.
 
 ```
 # stop libra-node daemon
