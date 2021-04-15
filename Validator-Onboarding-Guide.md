@@ -108,4 +108,4 @@ killall libra-node
 libra-node --config validator.node.yaml
 ```
 
-
+6.2 Restart the miner. [Step 5]
