@@ -108,4 +108,4 @@ killall libra-node
 libra-node --config validator.node.yaml
 ```
 
-6.2 Restart the miner after your validator is running, refer to [Step 5](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide#5-start-producing-delay-proofs-delay-mining) - kill the process and restart it. 
+6.2 Restart the miner after your validator is running, refer to [Step 5](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide#5-start-producing-delay-proofs-delay-mining) - ctrl+ C and restart it. 
