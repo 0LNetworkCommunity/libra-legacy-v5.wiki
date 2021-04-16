@@ -1,6 +1,6 @@
 # Things you will need:
 
-- A unix host machine, with a fixed IP address
+- A unix host machine, e.g Linux Ubuntu 20.4, with a fixed IP address
 - The fixed IP address of the machine
 
 ## 1. Set up a host
