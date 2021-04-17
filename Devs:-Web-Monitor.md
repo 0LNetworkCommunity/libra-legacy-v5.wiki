@@ -16,6 +16,7 @@ Client side is HTML and JS, using the Svelte framework.
 
 # Development
 
+## Environment
 If you will be developing on the web stack in addition the Rust dev configs, you'll also need Node and NPM version 15.0+
 
 The dev environment for web monitor requires three running processes: 
@@ -23,18 +24,24 @@ The dev environment for web monitor requires three running processes:
 - The NPM dev server
 - The Warp web-monitor
 
-## Environment Variables
+### Environment Variables
 
 Set the following variable:
 `NODE_ENV=test`
 
+
 ## Start swarm
 
 Use the instructions here:
+
+### Fixtures
+TODO: This needs to be improved, but there is a restriction with how Abscissa parses config files.
+
 Don't forget to init the swarm 0L configs:
 
 ```
-ol --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init`
+cd /libra/ol-cli
+cargo r --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init`
 ```
 
 ## Start the Svelte dev server
@@ -53,8 +60,8 @@ You'll be starting it with `swarm` configurations. There are helper arguments fo
 
 ```
 cd /libra/ol-cli
-cargo r -- --swarm-path=<path>/<to>/libra/swarm_temp -c=<path>/<to>/libra/swarm_temp/0L.toml serve
+cargo r serve
 ```
 
 ### Open your browser on localhost:3030
-Note: npm is also running a localhost:5000, which is just the html bundle with no data api. If 3030 is not running there is no data, and the page may not render.
+Note: NPM is also running a localhost:5000, which is just the html bundle with no data api. If 3030 is not running there is no data, and the page may not render.
