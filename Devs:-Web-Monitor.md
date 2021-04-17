@@ -16,10 +16,21 @@ Client side is HTML and JS, using the Svelte framework.
 
 # Development
 
-If you will be developing on the web stack you'll need:
+If you will be developing on the web stack in addition the Rust dev configs, you'll also need Node and NPM version 15.0+
 
-- Node and NPM version 15.0+
-- knowledge of to starting a local swarm
+The dev environment for web monitor requires three running processes: 
+- A local swarm to connect to
+- The NPM dev server
+- The Warp web-monitor
+
+## Start swarm
+
+Use the instructions here:
+Don't forget to init the swarm 0L configs:
+
+```
+ol --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init`
+```
 
 ## Start the Svelte dev server
 
@@ -29,15 +40,6 @@ This updates the HTML and JS bundles as files are changed. You need this for rea
 cd /ol-cli/web-server/
 # run `npm install` if this is the first time otherwise:
 npm run dev
-```
-
-## Start swarm
-
-Use the instructions here:
-Don't forget to init the swarm 0L configs:
-
-```
-ol --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init`
 ```
 
 ## Start the Warp server
