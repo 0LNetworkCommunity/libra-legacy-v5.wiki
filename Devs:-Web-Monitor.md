@@ -60,7 +60,7 @@ You'll be starting it with `swarm` configurations. There are helper arguments fo
 
 ```
 cd /libra/ol-cli
-cargo r serve
+cargo r -- --swarm-path ../swarm_temp serve
 ```
 
 ### Open your browser on localhost:3030
