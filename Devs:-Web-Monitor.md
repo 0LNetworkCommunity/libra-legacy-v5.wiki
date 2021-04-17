@@ -23,6 +23,11 @@ The dev environment for web monitor requires three running processes:
 - The NPM dev server
 - The Warp web-monitor
 
+## Environment Variables
+
+Set the following variable:
+`NODE_ENV=test`
+
 ## Start swarm
 
 Use the instructions here:
