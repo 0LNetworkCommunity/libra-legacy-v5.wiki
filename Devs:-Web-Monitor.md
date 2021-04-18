@@ -41,7 +41,7 @@ Don't forget to init the swarm 0L configs:
 
 ```
 cd /libra/ol-cli
-cargo r --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init`
+cargo r --swarm-path=<path>/<to>/libra/swarm_temp --swarm-persona=alice init
 ```
 
 ## Start the Svelte dev server
