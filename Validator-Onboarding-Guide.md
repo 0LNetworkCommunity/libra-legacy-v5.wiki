@@ -6,8 +6,8 @@
 ## 1. Set up a host
 These instructions target Ubuntu.
 
-1.1. Set up a cloud service to which you have `ssh` access. 
-1.2. You'll want to use `screen` (or `tmux`) to persist the terminal session of the building. `screen -S build`, then you can rejoin the session with `screen -rd build`
+1.1. Set up a cloud service to which you have `ssh` access. <br>
+1.2. You'll want to use `screen` (or `tmux`) to persist the terminal session of the building. `screen -S build`, then you can rejoin the session with `screen -rd build` <br>
 1.3. Clone this repo: 
 
 `git clone https://github.com/OLSF/libra.git`
@@ -40,7 +40,7 @@ Run the onboarding tool: `ol onboard --next -t`
 Or directly
 `miner val-wizard`
 
-2.3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.
+2.3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.<br>
 2.4. Backup your files: `cp -r ~/.0L/* ~/.0L/init-backup/`
 
 #### (Onboarder instructions) Sending Transaction
