@@ -47,6 +47,6 @@ First, kill the miner using ctrl-C in the miner screen. Then restart without the
 
 Your node should now be back in the validator set and mining correctly!
 
-
+This command that will tell you the sync state of a RUNNING local node: `db-backup one-shot query node-state`
 
 
