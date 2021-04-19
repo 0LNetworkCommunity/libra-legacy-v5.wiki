@@ -31,6 +31,8 @@ You will know that your full node is syncing and catching up if you periodically
 
 "======================================  round is 219784"
 
+This command will tell you the sync state of a RUNNING local node: `db-backup one-shot query node-state`
+
 # Restart Node as a Validator
 
 Once an epoch has passed where your miner has mined proofs, your node will be eligible to rejoin the validator set. To do this, stop the node:
