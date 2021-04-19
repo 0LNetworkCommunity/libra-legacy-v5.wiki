@@ -84,6 +84,7 @@ When the sync is ongoing, you'd see something like this:
 
 You might see some network errors due to drops, but should again see round numbers. 
 
+This command will tell you the sync state of a RUNNING local node: `db-backup one-shot query node-state`
 
 ## 5. Start producing delay proofs ("delay mining")
 Before you start: You will need your mnemonic, and to use `screen`.
