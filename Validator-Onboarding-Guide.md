@@ -6,7 +6,7 @@
 ## 1. Set up a host
 These instructions target Ubuntu.
 
-1.1. Set up a cloud service to which you have `ssh` access. <br>
+1.1. Set up an Ubuntu system in a cloud service to which you have `ssh` access. <br>
 1.2. You'll want to use `screen` (or `tmux`) to persist the terminal session of the building. `screen -S build`, then you can rejoin the session with `screen -rd build` <br>
 1.3. Clone this repo: 
 
