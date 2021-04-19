@@ -32,7 +32,8 @@ Set the following variable:
 
 ## Start swarm
 
-Use the instructions here:
+Use the instructions here: https://github.com/OLSF/libra/wiki/Start-a-network-locally-(libra-swarm)
+
 
 ### Fixtures
 TODO: This needs to be improved, but there is a restriction with how Abscissa parses config files.
