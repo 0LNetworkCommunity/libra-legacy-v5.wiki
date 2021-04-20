@@ -38,7 +38,7 @@ Use the instructions here: https://github.com/OLSF/libra/wiki/Start-a-network-lo
 ### Fixtures
 TODO: This needs to be improved, but there is a restriction with how Abscissa parses config files.
 
-Don't forget to init the swarm 0L configs:
+The web monitor (and other 0L tools) depend on an ~/.0L/0L.toml file. Currently the way to mock this is by initializing the workspace:
 
 ```
 cd /libra/ol-cli
