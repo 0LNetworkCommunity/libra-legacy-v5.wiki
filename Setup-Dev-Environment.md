@@ -11,7 +11,7 @@ Full guide here: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 # Set up sccache for faster build times
 
-Full guide here: https://github.com/OLSF/libra/wiki/Sccache-to-improve-Rust-compile-times
+Full guide here: https://github.com/OLSF/libra/wiki/Improve-Rust-compile-times-with-sccache
 
 # Build all packages
 The project is a mono-repo, and all code is in Rust, targeting stable version 1.46.0
