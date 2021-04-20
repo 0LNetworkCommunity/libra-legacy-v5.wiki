@@ -14,7 +14,21 @@ These instructions target Ubuntu.
 
 1.4. Config dependencies: 
 
-`cd </path/to/libra/source/> && . util/setup.sh` 
+
+You likely need `sudo` for this.
+
+Note: after `rust` and `cargo` get installed you are prompted to set a `PATH` environment variable. Follow those instructions or reset your terminal. 
+
+
+```
+# with sudo
+sudo make deps
+
+# follow cargo instructions or reset terminal
+reset
+```
+
+Alternatively:  `cd </path/to/libra/source/> && . util/setup.sh` 
 
 For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
@@ -22,7 +36,7 @@ For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 ```
 cd </path/to/libra/source/> 
-sudo make bins
+make bins
 ```
 
 ## 2. Generate an account
