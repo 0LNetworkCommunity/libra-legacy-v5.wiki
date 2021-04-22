@@ -7,7 +7,8 @@
 These instructions target Ubuntu.
 
 1.1. Set up an Ubuntu system  to which you have `ssh` access in a cloud service. <br>
-1.2. You'll want to use `screen` (or `tmux`) to persist the terminal session of the building. `screen -S build`, then you can rejoin the session with `screen -rd build` <br>
+1.2. You'll want to use `screen` (or `tmux`) to persist the terminal session of the building. `screen -S build`, then you can rejoin the session with `screen -rd build`
+
 1.3. Clone this repo: 
 
 `git clone https://github.com/OLSF/libra.git`
@@ -49,12 +50,13 @@ Before you start: have the fixed IP address of your node, and a fun personal sta
 
 2.2. Run the validator onboarding wizard, and answer questions: 
 
-Run the onboarding tool: `ol onboard --next -t` 
+```
+# start wizard
+miner val-wizard
+```
 
-Or directly
-`miner val-wizard`
+2.3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.
 
-2.3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.<br>
 2.4. Backup your files: `cp -r ~/.0L/* ~/.0L/init-backup/`
 
 #### (Onboarder instructions) Sending Transaction
@@ -77,16 +79,19 @@ Onboarding stage at exit: DbRestoredOk
 
 3.1.b Alternatively, do: `ol restore`.
 
-## 4 Start the node in `fullnode` mode: 
+## 4 Start the node in `fullnode` mode:
 
-4.1.a Start with onboarding tool, this starts a `libra-node` as a child process. You can close your terminal.
-```
-> ol onboard --next -t
-# you should see:
-Onboarding stage at exit: FullnodeIsRunning
-```
+4.1 Within your screen or tmux session, start the node.
+Note: the instruction starts the node in the same process. If you detach your terminal it will stop. So do this in `screen` or `tmux`.
 
-4.1.b Alternatively: `libra-node --config /root/.0L/fullnode.node.yaml`, which starts the node in the same process. If you detach your terminal it will stop. So do this in `screen` or `tmux`
+Note: temporarily: as of v4.2.8 you'll need to increate your host's file descriptors. Fix is in the works. For now:
+```
+# increase file descriptors
+ulimit -n 100000
+#start node 
+libra-node --config /root/.0L/fullnode.node.yaml
+
+```
 
 4.2. Check your logs. `tail -f ~/.0L/logs/node.log`
 
@@ -108,20 +113,26 @@ Before you start: You will need your mnemonic, and to use `screen`.
 
 ## 6. Restart node in `validator` mode
 
+
 Once the network is synced and sufficient mining has been done (20 proofs per epoch/day), you are eligible to enter validator set.
 
 Once in the validator set, the node can connect to other validators and sign blocks.
 
+
 6.1. On the next epoch, start node in `validator` mode.
 
 Restarting and point to validator node. In a screen terminal, run the validator.
+
+Again, there may be an issue with file descriptors, increase with `ulimit -n 100000` before starting node
+
 
 ```
 # stop libra-node daemon
 make stop
 # and just in case, stop all processes
 killall libra-node
-
+# optionally increase file descriptors limit, temporary fix for v4.2.8
+ulimit -n 100000
 # then restart with
 libra-node --config validator.node.yaml
 ```
