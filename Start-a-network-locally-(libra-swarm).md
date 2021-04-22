@@ -123,3 +123,14 @@ Debugging the reason for the tx submission failures/ error handling is the curre
 # Debugging
 
 Use these instructions to debug https://github.com/OLSF/libra/wiki/Debugging-account-state
+
+# Troubleshooting
+
+1. Json-rpc errors when trying to query or submit transactions to libra-node.
+
+If libra-node has been updated on your branch you may need to rebuild libra-node. A json-rpc transaction that didn't have the corresponding method on the libra-node would appear as:
+
+```
+Message:  called `Result::unwrap()` on an `Err` value: Failed to query Oracle Upgrade with error: JsonRpcError { code: -32601, message: "Method not found", data: None }
+Location: ol-cli/src/node/chain_info.rs:129
+```
