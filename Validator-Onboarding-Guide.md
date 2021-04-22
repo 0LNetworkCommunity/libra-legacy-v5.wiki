@@ -69,15 +69,11 @@ Troubleshooting: If there is an issue with sequence_number out of sync. Retry th
 
 ## 3. Fast forward to the recent state 
 
-3.1.a Speed up the sync of ledger by restoring a backup: 
+Speed up the sync of ledger by restoring a backup. The following command will fetch the latest epoch archive, usually from within the last 24h.
 
 ```
-> ol onboard --next -t
-# you should see:
-Onboarding stage at exit: DbRestoredOk
+ol restore
 ```
-
-3.1.b Alternatively, do: `ol restore`.
 
 ## 4 Start the node in `fullnode` mode:
 
