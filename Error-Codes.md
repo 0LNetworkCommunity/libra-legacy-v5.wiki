@@ -30,7 +30,8 @@ The mapping of prefix is available in this table.
 |1901      | Subsidy |
 | 1902     | Stats |
 | 1903     | Stagingnet |
-| 2001     | TransactionFee |
+| 2000     | TransactionFee |
+| 2001     | TrustedAccounts |
 | 2002     | Testnet |
 | 2100     | Upgrade |
 | 2200     | ValidatorConfig |
