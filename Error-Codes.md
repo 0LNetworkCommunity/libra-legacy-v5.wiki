@@ -21,6 +21,7 @@ The mapping of prefix is available in this table.
 | ------------- |:-------------:| 
 | 0101     | Autopay |
 | 0300     | Cases |
+| 0400     | Demos |
 | 0701     | Globals |
 | 1201     | LibraAccount |
 | 1202     | LibraSystem |
