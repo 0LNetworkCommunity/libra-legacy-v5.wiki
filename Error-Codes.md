@@ -32,6 +32,7 @@ The mapping of prefix is available in this table.
 | 1903     | Stagingnet |
 | 2001     | TransactionFee |
 | 2002     | Testnet |
+| 2100     | Upgrade |
 | 2200     | ValidatorConfig |
 | 2201     | ValidatorUniverse |
 
