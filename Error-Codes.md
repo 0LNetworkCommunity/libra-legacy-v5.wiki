@@ -23,8 +23,8 @@ The mapping of prefix is available in this table.
 | 0300     | Cases |
 | 0400     | Demos |
 | 0701     | Globals |
-| 1200     | LibraAccount |
-| 1201     | LibraSystem |
+| 1200     | LibraSystem |
+| 1201     | LibraAccount |
 | 1301     | MinerState |
 | 1401     | NodeWeight |
 | 1500     | Oracle |
