@@ -20,7 +20,7 @@ The mapping of prefix is available in this table.
 | Code        | Filename           | 
 | ------------- |:-------------:| 
 | 0101     | Autopay |
-| 0301     | Cases |
+| 0300     | Cases |
 | 0701     | Globals |
 | 1201     | LibraAccount |
 | 1202     | LibraSystem |
