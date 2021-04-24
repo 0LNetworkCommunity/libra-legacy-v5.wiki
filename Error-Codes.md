@@ -13,9 +13,7 @@ For instance: `Reconfig` there could be a file prefix number e.g `1801` appended
 The corresponding error reason is `1801` & `06` & `02` === `18010602`
 
 ## File Prefix
-The file prefix is generally based on first character and counter. Alphabet to number conversion: a=01, b=02, ... z=26. The next two digits form the counter, which starts at 0 and is incremented if two files have same first character.
-For example: Reconfigure = r(18) + counter(00)
-The prefix would be 1801.
+The file prefix is based on first character and counter. Alphabet to number conversion: a=01, b=02, ... z=26. The next two digits form the counter, which starts at 0 and is incremented if two files have same first character.
 
 The mapping of prefix is available in this table. 
 
