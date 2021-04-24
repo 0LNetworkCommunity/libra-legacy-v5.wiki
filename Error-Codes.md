@@ -19,7 +19,7 @@ The mapping of prefix is available in this table.
 
 | Code        | Filename           | 
 | ------------- |:-------------:| 
-| 0101     | Autopay |
+| 0100     | Autopay |
 | 0300     | Cases |
 | 0400     | Demos |
 | 0600     | FullNodeState |
