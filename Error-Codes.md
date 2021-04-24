@@ -22,6 +22,7 @@ The mapping of prefix is available in this table.
 | 0100     | Autopay |
 | 0300     | Cases |
 | 0400     | Demos |
+| 0500 | Epoch |
 | 0600     | FullNodeState |
 | 0700     | Globals |
 | 1200     | LibraSystem |
