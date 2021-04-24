@@ -23,7 +23,7 @@ The mapping of prefix is available in this table.
 | 0300     | Cases |
 | 0400     | Demos |
 | 0600     | FullNodeState |
-| 0701     | Globals |
+| 0700     | Globals |
 | 1200     | LibraSystem |
 | 1201     | LibraAccount |
 | 1301     | MinerState |
