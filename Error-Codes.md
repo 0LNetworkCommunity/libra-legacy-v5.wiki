@@ -41,7 +41,7 @@ The mapping of prefix is available in this table.
 
 
 ## Error Categories 
-- INVALID_STATE - if testnet code is used
+- INVALID_STATE - checks if testnet or mainnet
 - REQUIRES_ADDRESS 
 - REQUIRES_ROLE - authorization required
 - REQUIRES_CAPABILITY
