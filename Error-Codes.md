@@ -27,8 +27,8 @@ The mapping of prefix is available in this table.
 | 1301     | MinerState |
 | 1401     | NodeWeight |
 | 1801     | Reconfigure |
+| 1900     | Stats |
 |1901      | Subsidy |
-| 1902     | Stats |
 | 1903     | Stagingnet |
 | 2000     | TransactionFee |
 | 2001     | TrustedAccounts |
