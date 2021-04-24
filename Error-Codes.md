@@ -41,11 +41,11 @@ The mapping of prefix is available in this table.
 
 
 ## Error Categories 
-- INVALID_STATE
-- REQUIRES_ADDRESS
-- REQUIRES_ROLE
+- INVALID_STATE - if testnet code is used
+- REQUIRES_ADDRESS 
+- REQUIRES_ROLE - authorization required
 - REQUIRES_CAPABILITY
-- NOT_PUBLISHED
+- NOT_PUBLISHED - resource is not present
 - ALREADY_PUBLISHED
 - INVALID_ARGUMENT
 - LIMIT_EXCEEDED
