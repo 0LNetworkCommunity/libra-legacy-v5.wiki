@@ -2,12 +2,12 @@
 
 A OLSF devnet runs with the following nodes. If you have permissions connect with `shh root@ip-address`
 ```
-alice = 157.230.15.42
+alice = 161.35.13.169 
 bob = 167.71.84.248
 carol = 104.131.56.224
 
 # eve is not in genesis set, but has configs to join
-eve = 161.35.13.169
+eve = 157.230.15.42
 ```
 
 # Summary
