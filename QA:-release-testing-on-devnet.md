@@ -33,9 +33,19 @@ Devnet typically starts with three nodes, personas: alice, bob, carol. A fourth,
 
 - if transaction is successfully completed, eve can start the node in validator mode.
 
+`<stop libra-node from before>
+`cargo r -p libra-node -- --config ~/.0L/validator.node.yaml`
 
 Expected result
 Eve can start in fullnode mode, and sees blocks propagated from alice
 
 ## Eve can restore from database
 
+- after a new dev network starts, alice needs to set up the devnet infrastructure with `make dev-infra`. This will publish a backup to a mock epoch-archive (like main net has), so that eve can fetch from it.
+
+`make dev-infra`
+
+
+- eve restores the saved database. The restore command automatically detects from environment variables that this is not a `prod` environment, and fetches the devnet archive.
+
+`cargo r -p ol-cli -- restore` 
