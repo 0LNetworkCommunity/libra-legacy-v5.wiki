@@ -14,9 +14,13 @@ This tests if a state machine at the previous version of stdlib, will accept upg
 This is the highest value test.
 
 NOTE: Makefiles used for automation also change between releases. So you must first create fixtures using the previous release, and then copy them over to the new release branch once. /fixtures/genesis/<version>. If anything changes in the devnet genesis configurations (ceremony, layout, ip addresses etc) these fixtures become invalid, and need to be recreated.
+
 - create fixtures
+
 `git checkout <tag of previous release> -f`
+
 `make dev-register`
+
 `cp ~/.0L/genesis* ~/libra/ol/fixtures/genesis/<tag of previous release>`
 
 
@@ -25,10 +29,13 @@ NOTE: Makefiles used for automation also change between releases. So you must fi
 `V=<version in fixtures> make devnet`
 
 - change back to release branch to be tested, and build standard library. Do this on each node in devnet.
+
 `git checkout <new release> -f`
+
 `make stdlib`
 
 - from each node submit the upgrade transaction from each node in devnet.
+
 `cargo r -p txs -- oracle-upgrade`
 
 - wait for the next epoch. and check if the network is up.
@@ -37,27 +44,34 @@ NOTE: Makefiles used for automation also change between releases. So you must fi
 Devnet typically starts with three nodes, personas: alice, bob, carol. A fourth, eve, will be added from a separate node.
 
 - Using the web-monitor alice must broadcast her account.json, which Eve will use as a template
+
 `cargo r -p ol-cli -- serve`
 
 
 - eve starting from a clean .0L folder, will start validator wizard pointing to alice template url.
-`cargo r -p miner -- val-wizard -u <alice ip and port>
+
+`cargo r -p miner -- val-wizard -u <alice ip and port>`
 
 - eve can start a node in fullnode mode.
-`cargo r -p libra-node -- --config ~/.0L/fullnode.node.yaml
+
+`cargo r -p libra-node -- --config ~/.0L/fullnode.node.yaml`
 
 - eve starts the web-monitor, so alice can see her onboarding configuration
+
 `cargo r -p ol-cli -- serve`
 
 - alice submits an onboarding transaction for eve, by pointing to eve's web-server url
-`cargo r -p txs -- create-validator -u <eve ip and port>
+
+`cargo r -p txs -- create-validator -u <eve ip and port>`
 
 - if transaction is successfully completed, eve can start the node in validator mode.
 
-`<stop libra-node from before>
+`<stop libra-node from before>`
+
 `cargo r -p libra-node -- --config ~/.0L/validator.node.yaml`
 
-Expected result
+Expected result:
+
 Eve can start in fullnode mode, and sees blocks propagated from alice
 
 ## 4. Eve can restore from database
