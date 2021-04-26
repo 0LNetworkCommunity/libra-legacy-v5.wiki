@@ -1,0 +1,41 @@
+# Scripts
+
+Scenarios which must be tested on devnet, before a release can be tagged.
+
+## Current code can startup on proposed release
+This tests if a new genesis is possible with the current stack. This is likely possible since all developers have used `swarm` to standup local networks. Different than swarm, testing on devnet confirms network connectivity, and block propagation.
+This is a low value test, because running networks will be upgrading to the propsed release, and not starting new networks at this point.
+
+## Previous release stdlib can upgrade to new release
+This tests if a state machine at the previous version of stdlib, will accept upgrade to the next release, and the network continues to operate.
+
+This is the highest value test.
+
+## A new validator can be onboarded
+Devnet typically starts with three nodes, personas: alice, bob, carol. A fourth, eve, will be added from a separate node.
+
+- Using the web-monitor alice must broadcast her account.json, which Eve will use as a template
+`cargo r -p ol-cli -- serve`
+
+
+
+- eve starting from a clean .0L folder, will start validator wizard pointing to alice template url.
+`cargo r -p miner -- val-wizard -u <alice ip and port>
+
+- eve can start a node in fullnode mode.
+`cargo r -p libra-node -- --config ~/.0L/fullnode.node.yaml
+
+- eve starts the web-monitor, so alice can see her onboarding configuration
+`cargo r -p ol-cli -- serve`
+
+- alice submits an onboarding transaction for eve, by pointing to eve's web-server url
+`cargo r -p txs -- create-validator -u <eve ip and port>
+
+- if transaction is successfully completed, eve can start the node in validator mode.
+
+
+Expected result
+Eve can start in fullnode mode, and sees blocks propagated from alice
+
+## Eve can restore from database
+
