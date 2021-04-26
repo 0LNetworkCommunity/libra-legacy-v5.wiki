@@ -22,7 +22,14 @@ NOTE: Makefiles used for automation also change between releases. So you must fi
 
 `V=<version in fixtures> make devnet`
 
-`
+- change back to release branch to be tested, and build standard library. Do this on each node in devnet.
+`git checkout <new release> -f`
+`make stdlib`
+
+- from each node submit the upgrade transaction from each node in devnet.
+`cargo r -p txs -- oracle-upgrade`
+
+- wait for the next epoch. and check if the network is up.
 
 ## 3. A new validator (eve) can be onboarded
 Devnet typically starts with three nodes, personas: alice, bob, carol. A fourth, eve, will be added from a separate node.
