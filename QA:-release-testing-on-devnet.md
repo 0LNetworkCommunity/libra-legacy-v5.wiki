@@ -2,6 +2,8 @@
 
 Scenarios which must be tested on devnet, before a release can be tagged.
 
+See here details on setting up devnet infrastructure: https://github.com/OLSF/libra/wiki/Provision-Devnet
+
 ## 1. Current code can startup on proposed release
 This tests if a new genesis is possible with the current stack. This is likely possible since all developers have used `swarm` to standup local networks. Different than swarm, testing on devnet confirms network connectivity, and block propagation.
 This is a low value test, because running networks will be upgrading to the propsed release, and not starting new networks at this point.
