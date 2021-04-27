@@ -1,6 +1,9 @@
 
 # Easy Mode:
-Assumes you are on Ubuntu 20.4, or Debian
+
+There are a lot of things to configure to set up an 0L validator. You can optionally do Hard Mode, and build from source, and write your own config files. Or use pre build binaries and templates.
+
+This assumes your host is running Ubuntu (targeting 20.4).
 
 ## Install binaries
 
@@ -18,9 +21,7 @@ onboard keygen
 
 #### Create the files
 
-You can do this with `onboard val`, which will prompt you for your mnemonic.
-
-There are a lot of configs, you should optionally use a template broadcast by another node on the network. Something like: 
+Use a template broadcast by another node on the network. Something like: 
 
 ```
 onboard val -u [their-ip-address]:3030
