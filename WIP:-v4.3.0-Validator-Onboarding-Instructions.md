@@ -1,5 +1,5 @@
 
-# Easy Mode:
+# Easy Mode
 
 There are a lot of things to configure to set up an 0L validator. You can optionally do Hard Mode, and build from source, and write your own config files. Or use pre build binaries and templates.
 
