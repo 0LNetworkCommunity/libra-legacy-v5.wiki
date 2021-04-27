@@ -32,6 +32,12 @@ ol pilot
 
 ```
 
-## Have someone submit the account creation on chain.
+#### Check our the monitor at <your-ip-address>:3030
+
+You can also view your configs at <your-ip-address>:3030/account.
+
+These will be the configs that create the account.
+
+## Have someone submit the account creation on chain
 
 Tell a friend to do: `txs create-validator -u <your-ip-address>:3030`
