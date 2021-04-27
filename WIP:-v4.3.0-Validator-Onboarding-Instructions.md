@@ -42,6 +42,8 @@ ol pilot
 
 #### Check the web monitor
 
+Go to: http://[your-ip-address]:3030
+
 You can also view your configs at [your-ip-address]:3030/account.
 
 These will be the configs that create the account.
