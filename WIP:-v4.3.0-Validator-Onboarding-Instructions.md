@@ -4,19 +4,27 @@ Assumes you are on Ubuntu 20.4, or Debian
 
 ## Install binaries
 
-`curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash`
+```
+curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash
+```
 
 ## Run `onboard` tool
 
-#### First make new keys: `onboard keygen`
+#### First make new keys:
+
+```
+onboard keygen
+```
 
 #### Create files
 
 You can do this with `onboard val`, which will prompt you for your mnemonic.
 
-There are a lot of configs, you should optionally use a template broadcast by a node on the network. Something like: 
+There are a lot of configs, you should optionally use a template broadcast by another node on the network. Something like: 
 
-`onboard val -u <upstream-node-ip>:3030`
+```
+onboard val -u <their-ip-address>:3030
+```
 
 ## Start Pilot
 
@@ -40,4 +48,9 @@ These will be the configs that create the account.
 
 ## Have someone submit the account creation on chain
 
-Tell a friend to do: `txs create-validator -u <your-ip-address>:3030`
+Tell a friend to do:
+```
+
+txs create-validator -u <your-ip-address>:3030
+
+```
