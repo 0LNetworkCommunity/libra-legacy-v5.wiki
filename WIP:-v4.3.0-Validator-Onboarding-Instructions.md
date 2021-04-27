@@ -8,7 +8,7 @@ Assumes you are on Ubuntu 20.4, or Debian
 curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash
 ```
 
-## Run `onboard` tool
+## Make config files
 
 #### First make new keys:
 
@@ -16,7 +16,7 @@ curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/instal
 onboard keygen
 ```
 
-#### Create files
+#### Create the files
 
 You can do this with `onboard val`, which will prompt you for your mnemonic.
 
@@ -26,7 +26,7 @@ There are a lot of configs, you should optionally use a template broadcast by an
 onboard val -u <their-ip-address>:3030
 ```
 
-## Start Pilot
+## Start pilot app
 
 The `pilot` app will run continuously and switch your node and miner between modes as needed. Run this in a `tmux` or `screen` instance
 
