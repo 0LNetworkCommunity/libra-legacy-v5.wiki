@@ -2,11 +2,11 @@
 # Easy Mode:
 Assumes you are on Ubuntu 20.4, or Debian
 
-### Install binaries
+## Install binaries
 
 `curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash`
 
-### Run `onboard` tool
+## Run `onboard` tool
 
 #### First make new keys: `onboard keygen`
 
@@ -18,7 +18,7 @@ There are a lot of configs, you should optionally use a template broadcast by a 
 
 `onboard val -u <upstream-node-ip>:3030`
 
-### Start Pilot
+## Start Pilot
 
 The `pilot` app will run continuously and switch your node and miner between modes as needed. Run this in a `tmux` or `screen` instance
 
@@ -32,6 +32,6 @@ ol pilot
 
 ```
 
-### Have someone submit the account creation on chain.
+## Have someone submit the account creation on chain.
 
 Tell a friend to do: `txs create-validator -u <your-ip-address>:3030`
