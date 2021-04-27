@@ -23,7 +23,7 @@ You can do this with `onboard val`, which will prompt you for your mnemonic.
 There are a lot of configs, you should optionally use a template broadcast by another node on the network. Something like: 
 
 ```
-onboard val -u <their-ip-address>:3030
+onboard val -u [their-ip-address]:3030
 ```
 
 ## Start pilot app
@@ -40,9 +40,9 @@ ol pilot
 
 ```
 
-#### Check our the monitor at <your-ip-address>:3030
+#### Check the web monitor
 
-You can also view your configs at <your-ip-address>:3030/account.
+You can also view your configs at [your-ip-address]:3030/account.
 
 These will be the configs that create the account.
 
@@ -51,6 +51,6 @@ These will be the configs that create the account.
 Tell a friend to do:
 ```
 
-txs create-validator -u <your-ip-address>:3030
+txs create-validator -u [your-ip-address]:3030
 
 ```
