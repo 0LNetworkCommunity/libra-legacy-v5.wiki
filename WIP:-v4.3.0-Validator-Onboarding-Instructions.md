@@ -27,17 +27,26 @@ Use a template broadcast by another node on the network. Something like:
 onboard val -u [their-ip-address]:3030
 ```
 
+## Restore the ledger from archive
+
+This allows the node to catch up to the state of the network quickly, from a daily archive saved to github.
+
+```
+# get the latest restore point available, likely within 24h
+ol restore
+```
+
 ## Start pilot app
 
 The `pilot` app will run continuously and switch your node and miner between modes as needed. Run this in a `tmux` or `screen` instance
 
 ```
+# or `tmux a` to reattach to a previous session
 tmux 
-// or `tmux a` to reattach to a previous session
 
 ol pilot
 
-// press <ctrl+b> then <d> to detach from tmux without stopping the app. Reattach with `tmux a`
+# press <ctrl+b> then <d> to detach from tmux without stopping the app. Reattach with `tmux a`
 
 ```
 
@@ -52,8 +61,8 @@ These will be the configs that create the account.
 ## Have someone submit the account creation on chain
 
 Tell a friend to do:
-```
 
+```
 txs create-validator -u [your-ip-address]:3030
 
 ```
