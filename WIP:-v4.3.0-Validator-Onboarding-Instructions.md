@@ -4,6 +4,8 @@ Assumes you are on Ubuntu 20.4, or Debian
 
 ### Install binaries
 
+curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash
+
 ### Run Wizard
 
 #### First make new keys: `wizard keygen`
