@@ -79,28 +79,11 @@ libra% account write ./my.mnemonic
 
 # 4. Mine
 
-You will mine the first block using 0L miner in a new terminal window, while keep the Libra client shell open in another window.
+Since 4.3.0 the `miner` has optional swarm params to fetch credentials from swarm config files. If your swarm temp files are in libra/swarm_temp, do this:
 
-## create an account
-
-1. Use `miner keygen` to generate a new account. Note the `mnemonic` and `auth key`.
-
-2. Update the `miner.toml` file with the `node port` from the libra-swarm cli printouts, plus the address from the auth `key you` created in step 1 above.
-
-
-## Mine genesis proof
-
-Delete the `blocks` directory from /miner/.
-
-NOTE: you need to observe the `waypoint` provided in the CLI prints when you started libra-swarm
-
-`cargo run genesis --release  -- --waypoint 0:<waypoint used to start cli >`
-
-You will be asked for a mnemonic, this is the mnemonic saved from step 1 above.
-
-Once the first block has been mined the process will exit.
-
-This will print out a command which will be used for the `onboarding transaction`.
+```
+cargo r -p miner -- --swarm-path ./swarm_temp --swarm-persona alice start
+```
 
 ## Onboarding
 You must submit the data from the first block on-chain. The account likely has not been initialized, so an existing account must send an `onboarding transaction`.
