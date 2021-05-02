@@ -62,8 +62,12 @@ miner val-wizard
 #### (Onboarder instructions) Sending Transaction
 
 a. Copy the `account.json` to your local node.
+
 b. Sumbit tx with `txs` app:
-`txs create-validator <path/to/json>
+
+```
+txs create-validator -f <path/to/json>
+```
 
 Troubleshooting: If there is an issue with sequence_number out of sync. Retry the transaction.
 
