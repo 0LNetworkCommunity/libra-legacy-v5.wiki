@@ -22,7 +22,11 @@
 
 #### 4. Build cache: 
 
-Do a clean build from source root `libra/> cargo build` . Note: this builds the cache, and will take as long as normal, no improvements yet.
+Do a clean build from source root:
+
+`cargo build --all --bins --exclude cluster-test` . 
+
+Note: this is what builds the cache, and will take as long as normal, no improvements yet.
 
 #### 5. Cache is ready.
 
