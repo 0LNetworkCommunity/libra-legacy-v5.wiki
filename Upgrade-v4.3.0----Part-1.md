@@ -45,7 +45,7 @@ NOTE: You will NOT build the binaries during Part 1, to prevent incompatibility 
 
 Creating staged/stdlib.mv for upgrade oracle ... (took 1.259s)                           
 sha256sum language/stdlib/staged/stdlib.mv                                           
-82fef8f77a2c046e40e17c857608f318a7db5fd64af6ca044a2e105bf82c6e25  language/stdlib/staged/stdlib.mv
+TBD  language/stdlib/staged/stdlib.mv
 ```
 
 ### Check the sha256 for stdlib.mv
@@ -54,7 +54,7 @@ The command above will output the sha256 hash.
 
 The hash should equal:
 
-`82fef8f77a2c046e40e17c857608f318a7db5fd64af6ca044a2e105bf82c6e25
+`TBD
 
 
 ###### Alternative to `make stdlib` command:
