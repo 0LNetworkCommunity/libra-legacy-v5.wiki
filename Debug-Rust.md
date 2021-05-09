@@ -37,7 +37,7 @@ E.g. for `miner` package:
               "start"
             ], // e.g. ["arg1", "arg2"]
             "env": {
-              "MNEM": "talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse"
+              "MNEM": "talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse",
               "NODE_ENV": "test"
             }, // e.g. {"ENV1": "aa", "ENV2: "bb"}
             "cwd": "${workspaceFolder}"
