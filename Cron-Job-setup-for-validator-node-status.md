@@ -20,8 +20,10 @@ After step 2, install mailutils using below command.
 
 ``sudo apt install mailutils``
 
-**Time to test: **
+Time to test: 
 echo "This email confirms that Postfix is working" | mail -s "Testing Posfix" test@utoronto.ca
+
+In case you would like to send email to gmail. Instructions here:https://askubuntu.com/questions/1112772/send-system-mail-ubuntu-18-04
 
 #### Note: These steps wont work for sending email to gmail. Additional steps might be needed. Request anyone able to set that up to update this document.  
 
