@@ -2,23 +2,22 @@
 
 1. Start Swarm
 
+Note the location of the swarm temp file path, in this example: `~/swarm_temp`.
 ```
 cd ~/libra/
 
-cargo build -p libra-node -p cli && \
-cargo run -p libra-swarm -- \
---libra-node target/debug/libra-node \
--c ~/libra/swarm_temp -n 3 -s --cli-path target/debug/cli
+cargo build -p libra-node -p cli && cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/swarm_temp -n 3 -s --cli-path target/debug/cli
 
 ```
 
 2. Send a noop demo transaction as `alice`
 
+Note: that you are using the same swarm temp path as above
 
 ```
 cd ~/libra/
 
-cargo r -p txs -- --swarm-path=./swarm_temp/ --swarm-persona=bob demo
+cargo r -p txs -- --swarm-path=~/swarm_temp/ --swarm-persona=alice demo
 ```
 
 
@@ -27,7 +26,7 @@ cargo r -p txs -- --swarm-path=./swarm_temp/ --swarm-persona=bob demo
 ```
 cd ~/libra/
 
-cargo r -p txs -- --swarm-path=./swarm_temp/ --swarm-persona=alice create-validator -f ./fixtures/onboarding/eve_init_test.json
+cargo r -p txs -- --swarm-path=~/swarm_temp/ --swarm-persona=alice create-validator -f ./fixtures/onboarding/eve_init_test.json
 ```
 
 4. Relay
