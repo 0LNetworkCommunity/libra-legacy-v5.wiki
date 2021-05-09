@@ -1,4 +1,4 @@
-## First configure start and configure
+## First configure swarm environment
 ###  Start a swarm
 Remember to export `NODE_ENV="test"`, preferably have your `.bashrc` do this.
 Note: the path to swarm files, in this example: ~/swarm_temp
