@@ -18,17 +18,30 @@ E.g. for `miner` package:
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
-        {
+    {
             "type": "lldb",
             "request": "launch",
             "name": "debug miner",
             "cargo": {
-                "args": ["build", "-p", "miner"],
+              "args": [
+                "b",
+                "-p",
+                "miner"
+              ],
             },
-            "args": ["swarm"],           // e.g. ["arg1", "arg2"]
-            "env": {"NODE_ENV": "test"}, // e.g. {"ENV1": "aa", "ENV2: "bb"}
+            "args": [
+              "--swarm-path",
+              "./swarm_temp",
+              "--swarm-persona",
+              "alice",
+              "start"
+            ], // e.g. ["arg1", "arg2"]
+            "env": {
+              "MNEM": "talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep legend hurry pitch blanket clerk impose rough degree sock insane purse"
+              "NODE_ENV": "test"
+            }, // e.g. {"ENV1": "aa", "ENV2: "bb"}
             "cwd": "${workspaceFolder}"
-        },
+    }
     ]
 }
 ```
