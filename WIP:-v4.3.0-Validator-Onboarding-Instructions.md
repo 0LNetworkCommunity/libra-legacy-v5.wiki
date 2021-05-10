@@ -8,7 +8,7 @@ This assumes your host is running Ubuntu (targeting 20.4).
 ## Install binaries
 
 ```
-curl -sL https://raw.githubusercontent.com/OLSF/libra/release-v4.3.0/util/install.sh | bash
+curl -sL https://raw.githubusercontent.com/OLSF/libra/util/install.sh | bash
 ```
 
 ## Make config files
