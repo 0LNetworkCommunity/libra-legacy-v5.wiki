@@ -21,19 +21,10 @@ onboard keygen
 
 #### Create the files
 
-Use a template broadcast by another node on the network. Something like: 
+Use a template from url (usually on another node on the network). Something like: 
 
 ```
 onboard val -u [their-ip-address]:3030
-```
-
-## Restore the ledger from archive
-
-This allows the node to catch up to the state of the network quickly, from a daily archive saved to github.
-
-```
-# get the latest restore point available, likely within 24h
-ol restore
 ```
 
 ## Start pilot app
