@@ -2,7 +2,7 @@
 
 You are here because you build your own binaries, set config files in the right places, and have `vi` muscle memory.
 
-If you took a wrong turn you may be looking for: [Easy Mode](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide---Easy-Mode).
+If you took a wrong turn you may be looking for: [Easy Mode](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide:-Easy-Mode).
 
 
 # Things you will need:
