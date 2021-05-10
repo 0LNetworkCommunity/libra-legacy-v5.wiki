@@ -27,15 +27,15 @@ Use a template from url (usually on another node on the network). Something like
 onboard val -u [their-ip-address]:3030
 ```
 
-## Start pilot app
+## Start 0L services
 
-The `pilot` app will run continuously and switch your node and miner between modes as needed. Run this in a `tmux` or `screen` instance
+The `start` subcommand will run `pilot` app which continuously checks node and miner state and changes nodes. Run this in a `tmux` or `screen` instance.
 
 ```
 # or `tmux a` to reattach to a previous session
 tmux 
 
-ol pilot
+ol start
 
 # press <ctrl+b> then <d> to detach from tmux without stopping the app. Reattach with `tmux a`
 
@@ -55,5 +55,4 @@ Tell a friend to do:
 
 ```
 txs create-validator -u [your-ip-address]:3030
-
 ```
