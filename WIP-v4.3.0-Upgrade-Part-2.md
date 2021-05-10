@@ -51,6 +51,7 @@ make daemon
 # enter `screen` or `tmux`
 # CTRL+C (to stop miner)
 
-# start miner, with operator keys signing miner txs.
-miner start --is-operator
+# start miner
+# --is-operator is a new feature, allowing mining to be done with operator keys signing txs (instead of owner key, which required mnemonic).
+miner --is-operator start 
 ```
