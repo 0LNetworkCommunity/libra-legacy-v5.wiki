@@ -8,16 +8,16 @@ the 0L.toml file, which contains configurations for all 0L tooling, has changes 
 - build binaries
 - restart services to use new binaries
 
-# Checkout and Build v4.3.1-rc.0
+# Checkout and Build v4.3.0
 
 ```
 # checkout
 
-> git fetch && git checkout v4.3.1-rc.0 -f
+> git fetch && git checkout release-v4.3.0 -f
 
 # build
 
-> make bins
+> make bins install
 ```
 
 # Migrate 0L.toml
