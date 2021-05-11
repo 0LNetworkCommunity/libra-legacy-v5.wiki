@@ -61,9 +61,11 @@ You can also view your configs at [your-ip-address]:3030/account.
 
 These will be the configs that create the account.
 
+##### Troubleshooting: If no page loads here, you may not have port `3030` open to the public.
+
 ## Have someone submit the account creation on chain
 
-Tell a friend to do:
+Tell someone with 0L GAS coin to do:
 
 ```
 txs create-validator -u [your-ip-address]:3030
