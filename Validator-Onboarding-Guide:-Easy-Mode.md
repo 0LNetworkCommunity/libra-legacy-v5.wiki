@@ -62,10 +62,6 @@ Go to: http://[your-ip-address]:3030
 
 ## Create account on chain
 
-Have someone submit the account creation on chain.  Tell someone with 0L GAS coin to do:
+Have someone submit the account creation on chain.  Tell someone with 0L GAS coin to follow these instructions: (https://github.com/OLSF/libra/wiki/Create-an-account-on-chain)
 
-```
-txs create-validator -u [your-ip-address]:3030
-```
 
-You can see the configurations that will be used for account creation here: `[your-ip-address]:3030/account`.
