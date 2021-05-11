@@ -104,11 +104,7 @@ Check your account data here: `http://<your-ip>:3030/account`
 Send the `~/.0L/account.json` or if your server is running `http://<your-ip>:3030/account` to someone that has GAS and can execute the account creation transaction for you.
 
 
-#### (Onboarder instructions) Sending Transaction
-
-https://github.com/OLSF/libra/wiki/Create-an-account-on-chain
-
-Troubleshooting: If there is an issue with sequence_number out of sync. Retry the transaction.
+The person onboarding you can follow these instructions (https://github.com/OLSF/libra/wiki/Create-an-account-on-chain)
 
 ## 3. Fast forward to the recent state 
 
