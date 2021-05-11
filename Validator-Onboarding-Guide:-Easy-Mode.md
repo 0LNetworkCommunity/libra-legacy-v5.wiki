@@ -10,7 +10,7 @@ This assumes your host is running Ubuntu (targeting 20.4).
 ## Install binaries
 
 ```
-curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
+curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | sudo bash
 ```
 
 ## Make config files
