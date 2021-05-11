@@ -7,8 +7,11 @@ If you took a wrong turn you may be looking for: [Easy Mode](https://github.com/
 
 # Things you will need:
 
-- A unix host machine, e.g Linux Ubuntu 20.4, with a fixed IP address
-- The fixed IP address of the machine
+- A unix host machine, e.g Linux Ubuntu 20.4.
+
+Settings for the host:
+- You need to set a *static* IP address for that host.
+- You need to open ports 6179, 6180, 8080, 3030 on the host
 
 ## 1. Set up a host
 These instructions target Ubuntu.
@@ -33,10 +36,10 @@ Note: after `rust` and `cargo` get installed you are prompted to set a `PATH` en
 sudo make deps
 
 # follow cargo instructions or reset terminal
-reset
+source ~/.bashrc
 ```
 
-Alternatively:  `cd </path/to/libra/source/> && . util/setup.sh` 
+Alternatively: follow the steps in `util/setup.sh` 
 
 For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
@@ -47,34 +50,63 @@ cd </path/to/libra/source/>
 make bins
 ```
 
-## 2. Generate an account
+## 2. Generate Keys
 
 (In-depth guide here: https://github.com/OLSF/libra/wiki/Account-creation-for-validators)
 
-Before you start: have the fixed IP address of your node, and a fun personal statement to place in your first proof.
+Before you start: have the static IP address of your node, and a fun personal statement to place in your first "delay proof".
 
-2.1. Generate new keys and account: `miner keygen`. Run as many times as you like, and choose a mnemonic. **Mnemonic and keys are not saved anywhere, write them down now**. 
+2.1. Generate new keys and account: 
 
-2.2. Run the validator onboarding wizard, and answer questions: 
+Run keygen as many times as you like, and choose a mnemonic. 
+
+
+## 3. STOP. WRITE THIS INFO DOWN ON PEN AND PAPER. NOW.
+
+Mnemonic and Address are not saved anywhere.
 
 ```
-# start wizard
-miner val-wizard
+onboard keygen
 ```
 
-2.3. Send the `~/.0L/account.json` to someone that has GAS and can execute the account creation transaction for you.
 
-2.4. Backup your files: `cp -r ~/.0L/* ~/.0L/init-backup/`
+## 4. Generate account files
+
+Run the validator onboarding wizard, and answer questions: 
+
+The `onboard` tool creates a number of files, necessary to create accounts on chain, configure the 0L tools, and set keys for consensus.
+
+You can use onboard with a template from file, from url, or without template.
+
+```
+# using URL to fetch a template (most common)
+onboard val -u http://<ip-address>:3030
+
+# without template, note: assumes an autopay_batch.json is in the project root.
+onboard val
+```
+
+The output of this file is an account.json, which has all configurations needed to create a validator account on chain. For convenience this is also served by the web-monitor, at `http://<your-ip>:3030/account`.
+
+#### (Optional) Start the web-monitor:
+
+`ol serve`
+
+Check your account data here: `http://<your-ip>:3030/account`
+
+#### Backup your files: 
+
+`cp -r ~/.0L/* ~/.0L/init-backup/`
+
+
+#### Onboard
+
+Send the `~/.0L/account.json` or if your server is running `http://<your-ip>:3030/account` to someone that has GAS and can execute the account creation transaction for you.
+
 
 #### (Onboarder instructions) Sending Transaction
 
-a. Copy the `account.json` to your local node.
-
-b. Sumbit tx with `txs` app:
-
-```
-txs create-validator -f <path/to/json>
-```
+https://github.com/OLSF/libra/wiki/Create-an-account-on-chain
 
 Troubleshooting: If there is an issue with sequence_number out of sync. Retry the transaction.
 
