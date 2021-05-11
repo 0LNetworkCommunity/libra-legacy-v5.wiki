@@ -27,10 +27,7 @@ From project root:
 cargo run -p libra-swarm -- [libra-node binary path] -c [storage] -n [number of nodes to simulate]
 - note the `-c <path for persistent storage for configs, logs, db>` otherwise you will get a temp folder and all logs erased on exit.
 
-
-`cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c swarm_temp/`
-
-To start swarm with a client in same terminal, pass the `-s` and `--cli-path` to cli binary.
+For example, to start swarm with a client in same terminal, pass the `-s` and `--cli-path` to cli binary:
 ```
 cd ~/libra/ && cargo build -p libra-node -p cli && NODE_ENV="stage" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 1 -s --cli-path target/debug/cli
 ```
