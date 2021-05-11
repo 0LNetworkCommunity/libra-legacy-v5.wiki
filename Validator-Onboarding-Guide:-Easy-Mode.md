@@ -1,11 +1,9 @@
 
 # Easy Mode
 
-There are a lot of things to configure to set up an 0L validator. Easy mode, makes some assumptions. 
+There are a lot of things to configure to set up an 0L validator. Easy Mode makes assumptions. 
 
 You can optionally do [Hard Mode](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide:-Hard-Mode), and build from source, and write your own config files.
-
-This assumes your host is running Ubuntu (targeting 20.4).
 
 # Things you will need:
 
