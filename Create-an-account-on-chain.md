@@ -1,4 +1,4 @@
-# For Validators
+# New Validators
 
 ## With URL (most common):
 
@@ -25,4 +25,17 @@ b. Sumbit tx with `txs` app:
 
 ```
 txs create-validator -f <path/to/json>
+```
+
+
+# New End User Accounts
+
+## With file:
+
+a. Copy the `account.json` to your local node.
+
+b. Sumbit tx with `txs` app:
+
+```
+txs create-user -f <path/to/json>
 ```
