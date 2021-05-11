@@ -27,7 +27,8 @@ curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | 
 ```
 onboard keygen
 ```
-STOP. PLEASE WRITE THIS INFO DOWN *ON PEN AND PAPER*  NOW.
+
+## STOP. WRITE THIS INFO DOWN *ON PEN AND PAPER*.  NOW.
 
 #### Create config files
 
