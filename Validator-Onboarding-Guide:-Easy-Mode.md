@@ -7,6 +7,15 @@ You can optionally do [Hard Mode](https://github.com/OLSF/libra/wiki/Validator-O
 
 This assumes your host is running Ubuntu (targeting 20.4).
 
+# Things you will need:
+
+- A cloud virtual machine running Linux Ubuntu 20.4, with 16GB Ram, and 4 Cores.
+
+Settings for the host:
+- You need to set a *static* IP address for that host.
+- You need to open ports 6179, 6180, 8080, 3030 on the host
+
+
 ## Install binaries
 
 ```
