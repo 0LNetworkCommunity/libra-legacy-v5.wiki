@@ -1,11 +1,11 @@
 
-# Easy Mode
+## Easy Mode
 
 There are a lot of things to configure to set up an 0L validator. Easy Mode makes assumptions. 
 
 You can optionally do [Hard Mode](https://github.com/OLSF/libra/wiki/Validator-Onboarding-Guide:-Hard-Mode), and build from source, and write your own config files.
 
-# Things you will need:
+### Things you will need:
 
 - A cloud virtual machine running Linux Ubuntu 20.4, with 16GB Ram, and 4 Cores.
 
