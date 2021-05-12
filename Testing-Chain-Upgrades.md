@@ -45,6 +45,9 @@ make stdlib
 ```
 
 ## Send upgrade transaction
+
+The instructions above start a swarm with 1 node. The 0th node is persona `alice`.
+
 NOTE: If you are starting swarm with N validators, you'll need to send N transactions. There are currenly fixtures/mnemonics for 4 personas, so it should be less than that.
 
 ## first initialize the 0L tools for a persona, e.g. `alice`:
