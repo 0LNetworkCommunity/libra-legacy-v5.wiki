@@ -1,0 +1,46 @@
+
+This guide is for anyone using a service provider to operate nodes.
+
+In this guide you will create credentials for a validator from the comfort of your own computer (Mac OSX, and Ubuntu for now), and submit a zip bundle to the company/person operating your network node.
+
+This will be done so that you do not share the most sensitive credentials with the node operator. You will only share keys that conduct network and consensus operations.
+
+DO NOT SHARE YOUR MNEMONIC WITH YOUR SERVICE PROVIDER. That would give anyone access to your funds in perpetuity. Only share the 0L.zip file.
+
+## Download the `onboard` utility
+
+Go to Terminal.app
+
+```
+curl
+
+```
+
+## Create Keys
+Run this as many times as you like. This creates the keys for the account. Pick a mnemonic you like.
+
+```
+onboard keygen
+``` 
+STOP. WRITE DOWN THE MNEMONIC and ACCOUNT. You will not be able to recover your account if you lose this.
+
+
+## Run the onboard wizard
+
+There are lots of configurations to do. This can be made much faster with templates, especially if you are configuring automated payment instructions. Templates can be found on URLs of network nodes.
+
+```
+onboard val -u http://<ip/address/of/template>
+```
+
+## Zip the files
+
+```
+zip -r 0L.zip ./.0L/*
+```
+
+## Send the Zip file to your operator
+
+## Delete the `onboard` app
+The app was just copied to the path you were in.
+
