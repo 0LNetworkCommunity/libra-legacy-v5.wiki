@@ -15,9 +15,11 @@ cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- 
 In another terminal:
 
 Preparing block_0.json, so miner can directly be started for "Alice":
+
 `mkdir ~/swarm_temp/0/blocks  && cp ol/fixtures/blocks/test/alice/block_0.json ~/swarm_temp/0/blocks`
 
 Start miner:
+
 ` NODE_ENV="test" cargo run -p miner -- --swarm-path=~/swarm_temp --swarm-persona=alice start`
 
 ## Explorer
