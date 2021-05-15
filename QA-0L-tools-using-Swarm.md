@@ -3,7 +3,7 @@
 Remember to export `NODE_ENV="test"`, preferably have your `.bashrc` do this.
 Note: the path to swarm files, in this example: ~/swarm_temp
 ```
-cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/swarm_temp  -n 1 -s --cli-path target/debug/cli
+cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/swarm_temp  -n 2 -s --cli-path target/debug/cli
 ```
 
 ### Initialize the 0L.toml, for the 0th address (alice)
@@ -14,6 +14,10 @@ cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- 
 
 In another terminal:
 
+Preparing block_0.json, so miner can directly be started for "Alice":
+`mkdir ~/swarm_temp/0/blocks  && cp ol/fixtures/blocks/test/alice/block_0.json ~/swarm_temp/0/blocks`
+
+Start miner:
 ` NODE_ENV="test" cargo run -p miner -- --swarm-path=~/swarm_temp --swarm-persona=alice start`
 
 ## Explorer
