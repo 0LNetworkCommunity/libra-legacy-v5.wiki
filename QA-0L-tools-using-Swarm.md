@@ -47,8 +47,10 @@ cargo r -p txs -- --swarm-path=~/swarm_temp/ --swarm-persona=alice demo
 ```
 cd ~/libra/
 
-cargo r -p txs -- --swarm-path=~/swarm_temp/ --swarm-persona=alice create-validator -f ./fixtures/onboarding/eve_init_test.json
+cargo r -p txs -- --swarm-path=~/swarm_temp/ --swarm-persona=alice create-validator -f ./ol/fixtures/onboarding/eve_init_test.json
 ```
+
+(the create-validator step for swarm still throws an arror "could not find autopay instructions" in release-v4.3.0, even with https://github.com/OLSF/libra/pull/499)
 
 ### Relay
 
