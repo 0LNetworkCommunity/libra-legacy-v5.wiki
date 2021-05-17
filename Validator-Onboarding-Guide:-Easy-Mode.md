@@ -14,13 +14,13 @@ Settings for the host:
 - You need to open ports 6179, 6180, 8080, 3030 on the host
 
 
-## Install binaries
+# 1. Install binaries
 
 ```
 curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
 
-## Make config files
+## 2. Make config files
 
 #### Make new keys, and address:
 
@@ -39,7 +39,7 @@ onboard val -u http://[their-ip-address]
 ```
 NOTE: Don't forget `http://`
 
-## Start 0L services
+# 3. Start 0L services
 
 For the next step, you will run an app within `tmux`, a terminal multiplexer, to keep it running in background.
 
