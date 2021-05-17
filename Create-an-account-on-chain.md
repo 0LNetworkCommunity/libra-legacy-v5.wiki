@@ -7,7 +7,7 @@ The node should have a web-monitor running at `http://<their-ip>:3030`.
 a. Sumbit tx with `txs` app:
 
 ```
-txs create-validator -u http://<their-ip>:3030
+txs create-validator -u http://<their-ip>
 ```
 
 ### Troubleshooting:
