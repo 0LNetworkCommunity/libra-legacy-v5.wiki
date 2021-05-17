@@ -35,7 +35,7 @@ onboard keygen
 Preferably use a template from url (usually on another node on the network). Something like: 
 
 ```
-onboard val -u [their-ip-address]:3030
+onboard val -u [their-ip-address]
 ```
 
 ## Start 0L services
@@ -56,7 +56,7 @@ ol start
 
 #### Check the web monitor
 
-Go to: http://[your-ip-address]:3030
+Go to: `http://[your-ip-address]:3030`
 
 ##### Troubleshooting: If no page loads here, you may not have port `3030` open to the public.
 
