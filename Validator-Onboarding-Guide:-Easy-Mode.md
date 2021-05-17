@@ -32,11 +32,12 @@ onboard keygen
 
 #### Create config files
 
-Preferably use a template from url (usually on another node on the network). Something like: 
+Preferably use a template from a url (usually on another node on the network). Something like: 
 
 ```
-onboard val -u [their-ip-address]
+onboard val -u http://[their-ip-address]
 ```
+NOTE: Don't forget `http://`
 
 ## Start 0L services
 
@@ -45,10 +46,15 @@ For the next step, you will run an app within `tmux`, a terminal multiplexer, to
 The `start` subcommand will run `pilot` app which continuously checks node and miner state and changes nodes. 
 
 ```
-# or `tmux a` to reattach to a previous session
-tmux 
+# start a persistent terminal session
+> tmux 
 
-ol start
+# or `tmux a` to reattach to a previous session
+> tmux a
+
+# start al 0L services
+
+> ol start
 
 # press <ctrl+b> then <d> to detach from tmux without stopping the app. Reattach with `tmux a`
 ```
