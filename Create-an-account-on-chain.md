@@ -4,11 +4,14 @@
 
 The node should have a web-monitor running at `http://<their-ip>:3030`.
 
-a. Sumbit tx with `txs` app:
+a. Submit tx with `txs` app:
+
+NOTE: don't forget `http://`
 
 ```
 txs create-validator -u http://<their-ip>
 ```
+
 
 ### Troubleshooting:
 
