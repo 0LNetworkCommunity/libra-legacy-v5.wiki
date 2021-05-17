@@ -65,9 +65,9 @@ Go to: `http://[your-ip-address]:3030`
 
 ##### Troubleshooting: If no page loads here, you may not have port `3030` open to the public.
 
-## Create account on chain
+# 4. Create account on chain
 
-Have someone submit the account creation on chain.  
+Have someone (with GAS) submit the account creation on chain.  
 
 ```
 txs create-validator -u http://[your-ip-address]
