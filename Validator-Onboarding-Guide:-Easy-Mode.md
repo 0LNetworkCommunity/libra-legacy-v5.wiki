@@ -20,7 +20,7 @@ Settings for the host:
 curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
 
-## 2. Make config files
+# 2. Make config files
 
 #### Make new keys, and address:
 
