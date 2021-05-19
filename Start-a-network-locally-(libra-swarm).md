@@ -45,7 +45,7 @@ talent sunset lizard pill fame nuclear spy noodle basket okay critic grow sleep 
 
 You must now start a CLI client. To do so in a separate process follow the instructions in the output above. Something like: 
 ```
-cli -u http://localhost:35553 -m "/root/libra/swarm_temp/mint.key" --waypoint 0:9b41849d125394dba0f60fd7eb2e8883a52c43a46a1d64de9a5f4ca8ff7da75b --chain-id 4
+cargo r -p cli -- -u http://<local-host-and-port> --waypoint <random waypoint> --chain-id 4
 ```
 
 if succeed, you can run `help` in `Libra%`
