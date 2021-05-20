@@ -29,7 +29,7 @@ cargo run -p libra-swarm -- [libra-node binary path] -c [storage] -n [number of 
 
 For example, to start swarm with a client in same terminal, pass the `-s` and `--cli-path` to cli binary:
 ```
-cd ~/libra/ && cargo build -p libra-node -p cli && NODE_ENV="stage" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 1 -s --cli-path target/debug/cli
+cd ~/libra/ && cargo build -p libra-node -p cli && NODE_ENV="test" cargo run -p libra-swarm -- --libra-node target/debug/libra-node -c ~/libra/swarm_temp -n 1 -s --cli-path target/debug/cli
 ```
 
 # 3. Use the `alice` mnemonic to connect
