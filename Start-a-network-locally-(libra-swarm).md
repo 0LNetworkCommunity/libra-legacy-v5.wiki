@@ -82,12 +82,13 @@ Since 4.3.0 the `miner` has optional swarm params to fetch credentials from swar
 cargo r -p miner -- --swarm-path ./swarm_temp --swarm-persona alice start
 ```
 
-## Onboarding
-You must submit the data from the first block on-chain. The account likely has not been initialized, so an existing account must send an `onboarding transaction`.
+## TODO: Onboarding an extra node
 
-Copy paste this into the shell and push enter.
+`Eve` doesn't have an account in an initial swarm. Some one must submit her account.json data initially.
 
-You should see a succeeded message.
+Onboard eve with
+
+`cargo run -p txs -- create-validator
 
 Now you can start ol-miner again to miner subsequent blocks.
 
