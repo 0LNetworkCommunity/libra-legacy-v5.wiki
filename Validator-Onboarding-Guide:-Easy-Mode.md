@@ -39,6 +39,11 @@ onboard val -u http://[their-ip-address]
 ```
 NOTE: Don't forget `http://`
 
+Or if you have an existing `~/.0L/autopay_batch.json`, you'll instead need to set an upstream peer.
+```
+onboard val --upstream-peer http://[their-ip-address]
+```
+
 # 3. Start 0L services
 
 For the next step, you will run an app within `tmux`, a terminal multiplexer, to keep it running in background.
