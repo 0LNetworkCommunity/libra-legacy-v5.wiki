@@ -6,7 +6,7 @@ The first thing you need to do: determine if you are a) [trying to help](#helper
 
 # <a id="helpers"> If you are trying to help: </a>
 
-### Here are the current priorities:
+### Here are the current (May/21) priorities:
 
 Getting onboarding tools stabilized (Lucas)
 
