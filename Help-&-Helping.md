@@ -1,6 +1,6 @@
 # Summary
 
-This is a volunteer effort driven by part time developers. All help is appreciated. This guide is for helping us help you to help us.
+This is a volunteer effort driven by part time developers. All help is appreciated. This guide is for helping us, help you, to help us. :)
 
 The first thing you need to do: determine if you are a) [trying to help](#helpers) or b) [if you need help](#need) .
 
