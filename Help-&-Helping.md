@@ -38,7 +38,7 @@ If you are testing code that is in active development:
 - What was the expected result.
 - What was the outcome which was not expected.
 
-# <a id="need"> If you need to help: </a>
+# <a id="need"> If you require help: </a>
 
 ## If a problem affects your node operation:
 Please do not ticket an item in GitHub until you know there is a bug in the code.
