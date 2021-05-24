@@ -1,10 +1,10 @@
 # Summary
 
-This is a volunteer effort driven by part time developers. All help is appreciated.
+This is a volunteer effort driven by part time developers. All help is appreciated. This guide is for helping us help you to help us.
 
-First you need to know if you are a) trying to help, or b) if you need help.
+The first thing you need to do: determine if you are a) [trying to help](#helpers) or b) [if you need help](#need) .
 
-# If you are trying to help:
+# <a id="helpers"> If you are trying to help: </a>
 
 ### Here are the current priorities:
 
@@ -39,7 +39,7 @@ If you are testing code that is in active development:
 - Developers may be working on higher priority items.
 
 
-# If you need help:
+# <a id="need"> If you need to help: </a>
 
 ## If a problem affects your node operation:
 Please do not ticket an item in GitHub until you know there is a bug in the code.
