@@ -19,16 +19,6 @@ Bridge experiments (Andrew)
 - Gravity Orchestrator POC
 - Move oracle contracts POC (James)
 
-
-### How can you be most helpful when you find a bug:
-
-- Ticket the issue on GitHub as a BUG.
-- What are you trying to achieve. i.e. who you are (a developer, a user, a validator), and why this is important (this is causes a network failure, I can’t develop, I can’t send a transaction on the network).
-- Be explicit about what version you are on (commit).
-- What commands you have executed from a clean state, so that it is reproducible (ie. Starting with `rm -rf ~/.0L`)
-- What was the expected result.
-- What was the outcome which was not expected.
-
 ### Be considerate of developers:
 
 If you are testing code that is in active development:
@@ -38,6 +28,15 @@ If you are testing code that is in active development:
 - Your issues may become outdated quickly.
 - Developers may be working on higher priority items.
 
+
+### How can you be most helpful when you find a bug:
+
+- Ticket the issue on GitHub as a BUG.
+- What are you trying to achieve. i.e. who you are (a developer, a user, a validator), and why this is important (this is causes a network failure, I can’t develop, I can’t send a transaction on the network).
+- Be explicit about what version you are on (commit).
+- What commands you have executed from a clean state, so that it is reproducible (ie. Starting with `rm -rf ~/.0L`)
+- What was the expected result.
+- What was the outcome which was not expected.
 
 # <a id="need"> If you need to help: </a>
 
