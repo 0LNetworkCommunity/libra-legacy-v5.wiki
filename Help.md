@@ -1,7 +1,10 @@
-# If you are wondering how to help now...
+# Summary
 
-This is a volunteer effort driven by part time developers. All help is appreciated. Here's what is most helpful.
+This is a volunteer effort driven by part time developers. All help is appreciated.
 
+The first step is to know if you are trying to help, or if you need help.
+
+If you are wondering how to help now...
 ### Here are the current priorities:
 
 Getting onboarding tools stabilized (Lucas)
