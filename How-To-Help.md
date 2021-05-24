@@ -35,7 +35,8 @@ If you are testing code that is in active development:
 - Developers may be working on higher priority items.
 
 
-### If a problem affects your node operation:
+# If you need help
+## If a problem affects your node operation:
 Please do not ticket an item in GitHub, until you know there is a bug in the code.
 
 Here's how to ask for help constructively in the #Help Desk channel:
