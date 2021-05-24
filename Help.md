@@ -2,9 +2,10 @@
 
 This is a volunteer effort driven by part time developers. All help is appreciated.
 
-The first step is to know if you are trying to help, or if you need help.
+First you need to know if you are a) trying to help, or b) if you need help.
 
-If you are wondering how to help now...
+# If you are trying to help:
+
 ### Here are the current priorities:
 
 Getting onboarding tools stabilized (Lucas)
@@ -38,9 +39,10 @@ If you are testing code that is in active development:
 - Developers may be working on higher priority items.
 
 
-# If you need help
+# If you need help:
+
 ## If a problem affects your node operation:
-Please do not ticket an item in GitHub, until you know there is a bug in the code.
+Please do not ticket an item in GitHub until you know there is a bug in the code.
 
 Here's how to ask for help constructively in the #Help Desk channel:
 - Description of what you are trying to achieve.
