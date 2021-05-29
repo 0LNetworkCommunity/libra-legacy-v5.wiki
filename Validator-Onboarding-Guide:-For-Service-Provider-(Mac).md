@@ -3,27 +3,31 @@ This guide is for anyone using a service provider to operate nodes.
 
 # TL;DR
 
+0. Download App
 ```
-# 0. Download App
 curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
 
-# 1. Create 0L keys and WRITE DOWN THE KEYS!
+```
+1. Create 0L keys and WRITE DOWN THE KEYS!
+```
 onboard-mac keygen
-
-# 2. create configs from someone's template URL, fill in <THEIR-IP-ADDRESS>
-
+```
+2. create configs from someone's template URL, fill in <THEIR-IP-ADDRESS>
+```
 onboard-mac val -u http://<THEIR-IP-ADDRESS>
+```
 
-# 3. zip and send the bundle to your operator/service provider
-
+3. zip and send the bundle to your operator/service provider
+```
 tar -czvf ./0L.tar.gz ~/.0L/*
-
-# Delete everything
-
+```
+Delete everything
+```
 rm -r ~/.0L/
 rm ./onboard-mac
-
 ```
+
+# Onboard remotely
 
 In this guide you will create credentials for a validator from the comfort of your own computer (Mac OSX, and Ubuntu for now), and submit a zip bundle to the company/person operating your network node.
 
