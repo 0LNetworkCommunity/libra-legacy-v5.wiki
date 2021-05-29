@@ -16,7 +16,7 @@ curl -L https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./
 ```
 2. Create configs from someone's template URL, fill in THE IP ADDRESS below.
 ```
-./onboard-mac val -u http://
+./onboard-mac val -u http://[ip]
 ```
 
 3. Zip and send the bundle to your operator/service provider
