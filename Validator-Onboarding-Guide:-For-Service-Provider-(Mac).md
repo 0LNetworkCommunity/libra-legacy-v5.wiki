@@ -7,7 +7,7 @@ Before you start you will need the static IP address of your node, and you will 
 
 0. Download App
 ```
-curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
+curl -L https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
 
 ```
 1. Create 0L keys and WRITE DOWN THE KEYS!
