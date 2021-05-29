@@ -1,5 +1,5 @@
 
-This guide is for anyone using a service provider to operate nodes.
+This guide is for anyone using a service provider to operate nodes, and needs to generate credentials on a Mac OSX.
 
 Before you start you will need the static IP address of your node, and you will probably want to use a template URL for configs.
 
