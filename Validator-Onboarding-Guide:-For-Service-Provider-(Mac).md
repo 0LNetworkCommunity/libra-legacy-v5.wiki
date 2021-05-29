@@ -3,21 +3,24 @@ This guide is for anyone using a service provider to operate nodes.
 
 #TL;DR
 ```
-# Download App
+# 0. Download App
 curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
 
-# Create 0L keys
+# 1. Create 0L keys and WRITE DOWN THE KEYS!
 onboard-mac keygen
 
-# WRITE DOWN THE KEYS!
-
-# create configs from a template URL
-# you will need the template URL from someone.
+# 2. create configs from a template URL
 
 onboard-mac val -u http://<THEIR-IP-ADDRESS>
 
-zip -r 0L.zip ./.0L/*
+# 3. zip and send the bundle to your operator/service provider
 
+tar -czvf ./0L.tar.gz ~/.0L/*
+
+# Delete everything
+
+rm -r ~/.0L/
+rm ./onboard-mac
 
 ```
 
