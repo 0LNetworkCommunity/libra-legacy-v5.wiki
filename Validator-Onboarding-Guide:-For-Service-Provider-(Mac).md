@@ -27,7 +27,9 @@ rm -r ~/.0L/
 rm ./onboard-mac
 ```
 
-# Onboard remotely
+# Detailed Steps
+
+## Summary
 
 In this guide you will create credentials for a validator from the comfort of your own computer (Mac OSX, and Ubuntu for now), and submit a zip bundle to the company/person operating your network node.
 
