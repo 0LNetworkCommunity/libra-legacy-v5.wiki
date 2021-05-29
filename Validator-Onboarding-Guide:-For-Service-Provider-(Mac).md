@@ -10,7 +10,7 @@ curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onb
 # 1. Create 0L keys and WRITE DOWN THE KEYS!
 onboard-mac keygen
 
-# 2. create configs from a template URL
+# 2. create configs from someone's template URL, fill in <THEIR-IP-ADDRESS>
 
 onboard-mac val -u http://<THEIR-IP-ADDRESS>
 
