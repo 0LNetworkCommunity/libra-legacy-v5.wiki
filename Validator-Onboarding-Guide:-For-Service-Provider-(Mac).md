@@ -1,7 +1,8 @@
 
 This guide is for anyone using a service provider to operate nodes.
 
-#TL;DR
+# TL;DR
+
 ```
 # 0. Download App
 curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
