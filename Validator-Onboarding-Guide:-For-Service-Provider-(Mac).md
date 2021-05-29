@@ -21,7 +21,7 @@ curl -L https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./
 
 3. Zip and send the bundle to your operator/service provider
 ```
-tar -czvf ./0L.tar.gz ~/.0L/*
+zip ./0L.zip ~/.0L/*
 ```
 Delete everything
 ```
