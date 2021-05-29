@@ -7,12 +7,12 @@ This will be done so that you do not share the most sensitive credentials with t
 
 DO NOT SHARE YOUR MNEMONIC WITH YOUR SERVICE PROVIDER. That would give anyone access to your funds in perpetuity. Only share the 0L.zip file.
 
-## Download the `onboard` utility
+## Download the `onboard` utility app
 
 Go to Terminal.app
 
 ```
-curl
+curl https://github.com/OLSF/libra/releases/latest/download/onboard -o ./onboard-mac
 
 ```
 
@@ -20,17 +20,17 @@ curl
 Run this as many times as you like. This creates the keys for the account. Pick a mnemonic you like.
 
 ```
-onboard keygen
+onboard-mac keygen
 ``` 
 STOP. WRITE DOWN THE MNEMONIC and ACCOUNT. You will not be able to recover your account if you lose this.
 
 
 ## Run the onboard wizard
 
-There are lots of configurations to do. This can be made much faster with templates, especially if you are configuring automated payment instructions. Templates can be found on URLs of network nodes.
+There are lots of configurations to do. This can be made much faster with templates, especially if you are configuring automated payment instructions. If you choose to use one, templates can be found on URLs of network nodes.
 
 ```
-onboard val -u http://<ip/address/of/template>
+onboard-mac val -u http://<ip/address/of/template>
 ```
 
 ## Zip the files
@@ -42,5 +42,6 @@ zip -r 0L.zip ./.0L/*
 ## Send the Zip file to your operator
 
 ## Delete the `onboard` app
-The app was just copied to the path you were in.
+
+The app was just copied to the path you were in. Just do `rm onboard-mac`
 
