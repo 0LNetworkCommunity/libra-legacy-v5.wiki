@@ -1,6 +1,26 @@
 
 This guide is for anyone using a service provider to operate nodes.
 
+#TL;DR
+```
+# Download App
+curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
+
+# Create 0L keys
+onboard-mac keygen
+
+# WRITE DOWN THE KEYS!
+
+# create configs from a template URL
+# you will need the template URL from someone.
+
+onboard-mac val -u http://<THEIR-IP-ADDRESS>
+
+zip -r 0L.zip ./.0L/*
+
+
+```
+
 In this guide you will create credentials for a validator from the comfort of your own computer (Mac OSX, and Ubuntu for now), and submit a zip bundle to the company/person operating your network node.
 
 This will be done so that you do not share the most sensitive credentials with the node operator. You will only share keys that conduct network and consensus operations.
@@ -8,6 +28,8 @@ This will be done so that you do not share the most sensitive credentials with t
 DO NOT SHARE YOUR MNEMONIC WITH YOUR SERVICE PROVIDER. That would give anyone access to your funds in perpetuity. Only share the 0L.zip file.
 
 ## Download the `onboard` utility app
+
+Next you will download a terminal/cli app for mac (and also make it executable).
 
 Go to Terminal.app
 
