@@ -12,7 +12,7 @@ DO NOT SHARE YOUR MNEMONIC WITH YOUR SERVICE PROVIDER. That would give anyone ac
 Go to Terminal.app
 
 ```
-curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac
+curl https://github.com/OLSF/libra/releases/latest/download/onboard-mac -o ./onboard-mac && chmod +x ./onboard-mac
 
 ```
 
