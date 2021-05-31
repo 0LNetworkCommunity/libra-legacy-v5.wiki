@@ -39,10 +39,6 @@ onboard val -u http://[their-ip-address]
 ```
 NOTE: Don't forget `http://`
 
-Or if you have an existing `~/.0L/autopay_batch.json`, you'll instead need to set an upstream peer.
-```
-onboard val --upstream-peer http://[their-ip-address]
-```
 
 # 3. Start 0L services
 
@@ -57,9 +53,9 @@ The `start` subcommand will run `pilot` app which continuously checks node and m
 # or `tmux a` to reattach to a previous session
 > tmux a
 
-# start al 0L services
+# start all 0L services and restore chain from archive
 
-> ol start
+> ol start --restore
 
 # press <ctrl+b> then <d> to detach from tmux without stopping the app. Reattach with `tmux a`
 ```
