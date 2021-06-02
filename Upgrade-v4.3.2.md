@@ -68,7 +68,7 @@ Send the transaction:
 # Update web-monitor files
 
 ```
-> make web-files
+> cp -r ol/cli/web-monitor/public/* ~/.0L/web-monitor
 ```
 
 # Restart your services
@@ -77,8 +77,6 @@ Send the transaction:
 ```
 # start the pilot functionality
 ol start
-
-
 
 #  If not using `ol start`
 
