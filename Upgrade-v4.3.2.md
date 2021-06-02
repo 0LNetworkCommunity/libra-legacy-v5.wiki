@@ -1,3 +1,8 @@
+# What happens next:
+
+- build alls binaries (includes stdlib)
+- submit vote for upgrade
+
 # Release notes
 
 Changes to Move `stdlib`:
@@ -24,10 +29,6 @@ No changes to 0L.toml, key_store.json, or node.yaml
 
 Changes to web-monitor static files
 
-### What happens next:
-
-- build alls binaries (includes stdlib)
-- submit vote for upgrade
 
 # Checkout and Build v4.3.2
 
