@@ -68,21 +68,23 @@ Send the transaction:
 # Update web-monitor files
 
 ```
-> cp -r ol/cli/web-monitor/public/* ~/.0L/web-monitor
+cp -r ol/cli/web-monitor/public/* ~/.0L/web-monitor
 ```
 
 # Restart your services
 
 `ol start is the preferred method for starting services
-```
-# start the pilot functionality
-ol start
 
-#  If not using `ol start`
+start the pilot mode:
+```
+ol start
+```
+
+#  If not using pilot mode:
 
 ## node:
-
-> libra-node --config ~/.0L/validator.node.yaml
+```
+libra-node --config ~/.0L/validator.node.yaml
 
 ```
 ## miner:
