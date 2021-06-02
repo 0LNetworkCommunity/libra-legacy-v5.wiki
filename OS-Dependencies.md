@@ -1,7 +1,7 @@
 # Quick start
-If you are on Ubuntu 20.4 all your dependencies can be installed with `util/setup.sh`
+If you are on Ubuntu 20.4 all your dependencies can be installed with `ol/util/setup.sh`
 
-`cd <path/to/libra/source> && . util/setup.sh`
+`make deps`
 
 # Dependencies
 
