@@ -31,20 +31,27 @@ Changes to web-monitor static files
 
 # Checkout and Build v4.3.2
 
+checkout:
 ```
-# checkout
 git fetch && git checkout release-v4.3.2 -f && git pull
+```
 
-# build (includes stdlib)
+build (includes stdlib):
+```
 make bins install
 ```
 
 # Submit STDLIB upgrade vote.
 
 build stdlib binaries and check the hash equals `863f424b5880e4799bbbc29e0b3f9202e71c1afead7934b56b1ef8a8e037f48c`
-```
-> make stdlib
 
+Build the binaries:
+```
+make stdlib
+```
+
+Output:
+```
 Creating staged/stdlib.mv for upgrade oracle ... (took 1.633s)
 sha256sum language/stdlib/staged/stdlib.mv
 863f424b5880e4799bbbc29e0b3f9202e71c1afead7934b56b1ef8a8e037f48c  language/stdlib/staged/stdlib.mv
@@ -85,20 +92,23 @@ ol start
 Note: `--is-operator` is a recent feature, allowing mining to be done with operator keys signing txs (instead of owner key, which required mnemonic).
 
 
+enter `tmux`
 ```
-# enter `tmux`
+tmux a
+```
 
-> tmux a
+start miner:
 
-# start miner
-
-> miner --is-operator start 
+```
+miner --is-operator start 
 ```
 
 ## start web monitor
 
 Make sure your port `3030` is open to the public. `-c` makes health checks run continuously.
 
+Start monitor, and keep running health checks:
+
 ```
-> ol serve -c
+ol serve -c
 ```
