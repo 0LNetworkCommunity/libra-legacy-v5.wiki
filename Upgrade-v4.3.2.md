@@ -36,7 +36,7 @@ checkout:
 git fetch && git checkout release-v4.3.2 -f && git pull
 ```
 
-build (includes stdlib):
+build (this includes Move stdlib):
 ```
 make bins install
 ```
