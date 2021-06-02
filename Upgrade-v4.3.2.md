@@ -61,8 +61,7 @@ sha256sum language/stdlib/staged/stdlib.mv
 Send the transaction:
 
 ```
-> txs oracle-upgrade
-
+txs oracle-upgrade
 ```
 
 # Update web-monitor files
