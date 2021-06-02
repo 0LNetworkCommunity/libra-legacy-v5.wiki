@@ -41,7 +41,7 @@ build (this includes Move stdlib):
 make bins install
 ```
 
-# Submit STDLIB upgrade vote.
+# Submit upgrade vote.
 
 build stdlib binaries and check the hash equals `761ba4bad87773d7eae4e2ded2978359f631c37794054b0ea671cc5c481d1f90`
 
