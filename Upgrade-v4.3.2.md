@@ -33,12 +33,10 @@ Changes to web-monitor static files
 
 ```
 # checkout
-
-> git fetch && git checkout release-v4.3.2 -f && git pull
+git fetch && git checkout release-v4.3.2 -f && git pull
 
 # build (includes stdlib)
-
-> make bins install
+make bins install
 ```
 
 # Submit STDLIB upgrade vote.
