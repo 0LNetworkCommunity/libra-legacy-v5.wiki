@@ -102,7 +102,7 @@ start miner:
 miner --is-operator start 
 ```
 
-## start web monitor
+## monitor:
 
 Make sure your port `3030` is open to the public. `-c` makes health checks run continuously.
 
