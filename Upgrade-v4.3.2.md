@@ -65,6 +65,8 @@ txs oracle-upgrade
 # Update web-monitor files
 
 ```
+# if web folder does not exist
+mkdir ~/.0L/web-monitor
 cp -r ol/cli/web-monitor/public/* ~/.0L/web-monitor
 ```
 
