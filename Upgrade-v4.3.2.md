@@ -44,20 +44,17 @@ make bins install
 
 # Submit upgrade vote.
 
-build stdlib binaries and check the hash equals `761ba4bad87773d7eae4e2ded2978359f631c37794054b0ea671cc5c481d1f90`
 
-Build the binaries:
-```
-make stdlib
-```
+The step above also built stdlib and created the upgrade bundle.
 
-Output:
+You can check the hash with:
+
 ```
-Creating staged/stdlib.mv for upgrade oracle ... (took 1.627s)
 sha256sum language/stdlib/staged/stdlib.mv
-761ba4bad87773d7eae4e2ded2978359f631c37794054b0ea671cc5c481d1f90  language/stdlib/staged/stdlib.mv
-
 ```
+
+v4.3.2 hash is: `761ba4bad87773d7eae4e2ded2978359f631c37794054b0ea671cc5c481d1f90`
+
 
 Send the transaction:
 
