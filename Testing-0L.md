@@ -12,7 +12,7 @@ Run with:
 # example
 > cargo test 0L
 
-# Tests can be parallelized. If you suspect side-effects. Run with 
+# Are usually parallelized by default. If you suspect side-effects you should disable this. Instead run with:
 > cargo test <keyword> -- --test-threads 1
 # example
 > cargo test 0L -- --test-threads 1
