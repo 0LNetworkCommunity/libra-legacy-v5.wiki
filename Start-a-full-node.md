@@ -14,7 +14,7 @@ These instructions target Ubuntu.
 
 1.4. Config dependencies: 
 
-`cd </path/to/libra/source/> && . util/setup.sh` 
+`cd </path/to/libra/source/> && . ol/util/setup.sh` 
 
 For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
