@@ -1,3 +1,5 @@
+WIKI MOVED TO: https://github.com/OLSF/libra/blob/main/ol/documentation/devs/swarm_qa_tools.md
+
 ## First configure swarm environment
 ###  Start a swarm
 Remember to export `NODE_ENV="test"`, preferably have your `.bashrc` do this.
