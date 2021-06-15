@@ -13,6 +13,14 @@ Full guide here: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 Full guide here: https://github.com/OLSF/libra/wiki/Improve-Rust-compile-times-with-sccache
 
+# Set Environment Variables
+
+in your .bashrc you should add:
+
+```
+NODE_ENV=test
+TEST=y
+```
 # Build all packages
 The project is a mono-repo, and all code is in Rust, targeting stable version 1.46.0
 
