@@ -17,7 +17,7 @@ Settings for the host:
 # 1. Install binaries
 
 ```
-curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
+export PATH=$PATH:~/bin && curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
 
 # 2. Make config files
