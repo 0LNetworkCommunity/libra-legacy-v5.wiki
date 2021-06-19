@@ -47,7 +47,7 @@ For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
 ```
 cd </path/to/libra/source/> 
-make bins
+make bins install
 ```
 
 ## 2. Generate Keys
