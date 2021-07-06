@@ -1,4 +1,4 @@
-# Roadmap:
+# Roadmap
 
 1. Changes to Wallets
    1. Slow Wallet tag
