@@ -1,4 +1,52 @@
-# Done & awaiting merge:
+# Roadmap:
+
+1. Changes to Wallets
+  1. Slow Wallet tag
+  1. Community Wallet logic
+
+1. Genesis from archive
+  1. create a genesis blob from epoch snapshot
+  1. modify snapshot to update state before saving genesis.
+
+1. Update to upstream
+   1. Package 0L changes as a module
+   1. Regex libra->diem
+
+### V.5.0.0 + 
+
+1. Packaging of non-stdlib smart contract (module) - Documentation (AD)
+
+1. Audit
+  1. Audit of v5 Move contracts.
+  1. Formal verification of access control to functions.
+
+1. Cross chain prototype (ZM)
+   1. Move Contracts (LG)
+   1. Orchestration
+   1. Solidity gravity contracts
+
+1. On-chain upgrade that alters state
+   1. State migration for breaking changes to struct schema.
+   1. Upgrade procedure for new modules and functions.
+   1. Utilize “migration” pattern with rollback from traditional software development
+
+1. High-quality wallet implementation (Human Protocol)
+
+1. Changes Validator logic to Operator logic (LG)
+   1. Subsidy to adjust based on Operator count (not validator) (LG)
+
+1. Decentralized Module Publishing
+   1. Rights to upgrade to be distributed to accounts
+   1. Accounts with decentralized publishing enabled, registered to 0x0
+   1. Oracles execute decentralized publishing
+
+1. Proof of weight consensus changes
+   1. Should be able to invoke a switch to this based on upgrade
+   1. Should remove any scalability constraints associated with VDF
+   1. Economics module update 
+
+
+# Done
 
 ### v4.2.7
 
@@ -17,13 +65,6 @@
 
 1. Jail refactor https://github.com/OLSF/libra/pull/350
 
-### v4.4.0
-
-1. ZKP module (Gokhan, Shiquan)
-
-# Roadmap:
-### v4 +
-
 1. Onboarding Moonshot https://github.com/OLSF/libra/projects/7
 
 1. Autopay v2 escrowing
@@ -31,39 +72,4 @@
    1. Separate funds into escrow
    1. Deduct from escrow at limit, evert tick
 
-### FEATURE FREEZE
-
-1. Update to upstream
-   1. Package 0L changes as a module
-   1. Regex libra->diem
-
-### V.5.0.0 + 
-
-1. Packaging of non-stdlib smart contract (module) - Documentation (AD)
-
-1. On-chain upgrade that alters state
-   1. State migration for breaking changes to struct schema.
-   1. Upgrade procedure for new modules and functions.
-   1. Utilize “migration” pattern with rollback from traditional software development
-
-1. High-quality wallet implementation (Human Protocol)
-
-1. Cross chain prototype (ZM)
-   1. Move Contracts (LG)
-   1. Orchestration
-   1. Solidity gravity contracts
-
-1.  Formal verification specs for 0L stdlib changes (KN)
-
-1. Changes Validator logic to Operator logic (LG)
-   1. Subsidy to adjust based on Operator count (not validator) (LG)
-
-1. Decentralized Module Publishing
-   1. Rights to upgrade to be distributed to accounts
-   1. Accounts with decentralized publishing enabled, registered to 0x0
-   1. Oracles execute decentralized publishing
-
-1. Proof of weight consensus changes
-   1. Should be able to invoke a switch to this based on upgrade
-   1. Should remove any scalability constraints associated with VDF
-   1. Economics module update 
+1. ZKP module (Gokhan, Shiquan)
