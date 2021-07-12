@@ -19,7 +19,7 @@ Settings for the host:
 Export the `~/bins` directory to be in search path, and download the binaries with a script.
 
 ```
-export PATH=$PATH:~/bin && echo export PATH=$PATH:~/bin >> ~/.bashrc
+export PATH=$PATH:~/bin && echo export PATH=\$PATH:~/bin >> ~/.bashrc
 
 curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
