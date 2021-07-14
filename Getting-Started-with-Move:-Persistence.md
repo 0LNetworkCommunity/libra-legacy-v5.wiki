@@ -38,11 +38,11 @@ address 0x1{
           move_to<State>(sender, State{ hist: Vector::empty() });
         }
 
-        // To read or write to a Resource Struct an `acquires` tag is needed to permission a function. NOTE all downsteam functions will also need permission on that data struct, i.e. need the same `acquires` parameters.
+        // To read or write to a Resource Struct an `acquires` tag is needed to permission a function. NOTE all downstream functions will also need permission on that data struct, i.e. need the same `acquires` parameters.
         public fun add_stuff(sender: &signer ) acquires State {
           assert(is_testnet(), 01);
 
-          // Resource Struct state is always "borrowed" and "moved" and generally cannot be copied. A struct can be mutably borrowed, if it is written to, useing `borrow_global_mut`. Note the Type State
+          // Resource Struct state is always "borrowed" and "moved" and generally cannot be copied. A struct can be mutably borrowed, if it is written to, using `borrow_global_mut`. Note the Type State
           let st = borrow_global_mut<State>(Signer::address_of(sender));
           // the `&` as in Rust makes the assignment to a borrowed value. Each Vector operation below with use a st.hist and return it before the next one can execute.
           let s = &mut st.hist;
