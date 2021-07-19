@@ -19,18 +19,19 @@ Changes to web-monitor static files
 
 checkout:
 ```
-git fetch && git checkout release-v4.3.2 -f && git pull
+git fetch && git checkout release-v4.3.3 -f && git pull
 ```
 
 build (this includes Move stdlib):
 ```
+# this installs to $HOME/bins
 make bins install
 ```
 
 # Submit upgrade vote.
 
 
-The step above also built stdlib and created the upgrade bundle.
+The step above also builds stdlib and created the upgrade bundle.
 
 You can check the hash with:
 
@@ -38,10 +39,10 @@ You can check the hash with:
 sha256sum language/stdlib/staged/stdlib.mv
 ```
 
-v4.3.2 hash is: `761ba4bad87773d7eae4e2ded2978359f631c37794054b0ea671cc5c481d1f90`
+v4.3.3 hash is: `TBD`
 
 
-Send the transaction:
+Send the upgrade transaction:
 
 ```
 txs oracle-upgrade
