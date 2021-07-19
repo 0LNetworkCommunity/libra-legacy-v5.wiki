@@ -16,6 +16,7 @@ Changes to Move stdlib:
 
 a52aa6bf57 Migration framework (#588): : epoch reconfigurations can optionally migrate to new data stuctures
 a52aa6bf57 Wallet types (#588): explicit Slow wallet on all accounts. Opt-in CommunityWallet, for receiving AutoPay. CommunityWallet has opt-in covenant for reviewable transactions. 
+4eca03bcb5  Audit validators and web-monitor (#602). Checks that validators have all configurations up to date to enter the validator set. Includes check on Operator and Autopay configurations. Web monitor displays the status.
 
 TXS:
 
