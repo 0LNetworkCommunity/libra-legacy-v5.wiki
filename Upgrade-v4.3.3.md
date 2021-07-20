@@ -67,7 +67,7 @@ You can check the hash with:
 sha256sum language/stdlib/staged/stdlib.mv
 ```
 
-v4.3.3 hash is: `TBD`
+v4.3.3 hash is: `84c2f5e9527dcd1d4a635dd2103f7a4e98ed46451841fa84febf33c6c5cfe934`
 
 
 Send the upgrade transaction:
