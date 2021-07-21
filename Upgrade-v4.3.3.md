@@ -7,29 +7,29 @@
 
 CLI:
 
-added checkup tool to analyze 0L.toml file for misconfigurations (#595)
-Query payment events from cli (#591)
-29d96028fc Restore to use tar instead of unzip (#578)
-117a35778a Passing source-path from command line argument to init of swarm (init_cmd.rs), so it can be written into 0L.toml (#569)
+* added checkup tool to analyze 0L.toml file for misconfigurations (#595)
+* Query payment events from cli (#591)
+* 29d96028fc Restore to use tar instead of unzip (#578)
+* 117a35778a Passing source-path from command line argument to init of swarm (init_cmd.rs), so it can be written into 0L.toml (#569)
 
 Changes to Move stdlib:
 
-a52aa6bf57 Migration framework (#588): : epoch reconfigurations can optionally migrate to new data stuctures
-a52aa6bf57 Wallet types (#588): explicit Slow wallet on all accounts. Opt-in CommunityWallet, for receiving AutoPay. CommunityWallet has opt-in covenant for reviewable transactions. 
-4eca03bcb5  Audit validators and web-monitor (#602). Checks that validators have all configurations up to date to enter the validator set. Includes check on Operator and Autopay configurations. Web monitor displays the status.
+* a52aa6bf57 Migration framework (#588): epoch reconfigurations can optionally migrate to new data stuctures
+* a52aa6bf57 Wallet types (#588): explicit Slow wallet on all accounts. Opt-in CommunityWallet, for receiving AutoPay. CommunityWallet has opt-in covenant for reviewable transactions. 
+* 4eca03bcb5  Audit validators and web-monitor (#602). Checks that validators have all configurations up to date to enter the validator set. Includes check on Operator and Autopay configurations. Web monitor displays the status.
 
 TXS:
 
-9a1f19b76a Add key rotation subcommand in TXS (#594)
+* 9a1f19b76a Add key rotation subcommand in TXS (#594)
 
 Web:
 
-0999ae444f Web monitor: fixes cache issues and adds improvements (#579)
-429ba9f24c [Web monitor] updates autopay messages (#577)
+* 0999ae444f Web monitor: fixes cache issues and adds improvements (#579)
+* 429ba9f24c [Web monitor] updates autopay messages (#577)
 
 Miner:
 
-db77926044 Fixed: Tx panics should not stop miner (#520) (#566)
+* db77926044 Fixed: Tx panics should not stop miner (#520) (#566)
 
 Misc:
 
