@@ -23,10 +23,22 @@ export PATH=$PATH:~/bin && echo export PATH=\$PATH:~/bin >> ~/.bashrc
 
 curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
+2. start a persistent terminal session
 
-# 2. Make config files
+Recommended multiplexer is `tmux`.
+
+```
+> tmux 
+
+# or `tmux a` to reattach to a previous session
+> tmux a
+```
+
+# 3. Make config files
 
 #### Make new keys, and address:
+
+From within your `tmux` instance:
 
 ```
 onboard keygen
@@ -51,12 +63,6 @@ For the next step, you will run an app within `tmux`, a terminal multiplexer, to
 The `start` subcommand will run `pilot` app which continuously checks node and miner state and changes nodes. 
 
 ```
-# start a persistent terminal session
-> tmux 
-
-# or `tmux a` to reattach to a previous session
-> tmux a
-
 # start all 0L services and restore chain from archive
 
 > ol start --restore
