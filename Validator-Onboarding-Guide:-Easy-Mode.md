@@ -34,7 +34,7 @@ Recommended multiplexer is `tmux`.
 > tmux a
 ```
 
-# 3. Make config files
+# 3. Make keys
 
 #### Make new keys, and address:
 
@@ -46,7 +46,7 @@ onboard keygen
 
 ## STOP. WRITE THIS INFO DOWN *ON PEN AND PAPER*.  NOW.
 
-#### Create config files
+# 4. Create config files
 
 Preferably use a template from a url (usually on another node on the network). Something like: 
 
@@ -55,11 +55,11 @@ onboard val -u http://[their-ip-address]
 ```
 NOTE: Don't forget `http://`
 
-# 3. Wait
+# 5. Wait
 
 Your `miner` will produce a proof which is needed to create an account. This will take 10-15 minutes.
 
-# 4. Start 0L services
+# 6. Start 0L services
 
 The `start` subcommand will run `pilot` app which continuously checks node and miner state and changes nodes. 
 
@@ -77,7 +77,7 @@ Go to: `http://[your-ip-address]:3030`
 
 ##### Troubleshooting: If no page loads here, you may not have port `3030` open to the public.
 
-# 5. Create account on chain
+# 7. Create account on chain
 
 Have someone (with GAS) submit the account creation on chain.  
 
