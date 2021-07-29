@@ -122,7 +122,7 @@ Note: the instruction starts the node in the same process. If you detach your te
 Note: temporarily: as of v4.2.8 you'll need to increate your host's file descriptors. Fix is in the works. For now:
 ```
 # increase file descriptors
-ulimit -n 100000
+ulimit -n 200000
 #start node 
 libra-node --config /root/.0L/fullnode.node.yaml
 
