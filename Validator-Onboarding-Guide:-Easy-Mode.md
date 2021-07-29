@@ -23,7 +23,7 @@ export PATH=$PATH:~/bin && echo export PATH=\$PATH:~/bin >> ~/.bashrc
 
 curl -sL https://raw.githubusercontent.com/OLSF/libra/main/ol/util/install.sh | bash
 ```
-# 2. start a persistent terminal session
+# 2. Start a persistent terminal session
 
 Recommended multiplexer is `tmux`.
 
