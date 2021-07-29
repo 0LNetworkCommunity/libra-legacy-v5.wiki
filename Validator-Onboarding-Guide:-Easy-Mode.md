@@ -55,10 +55,11 @@ onboard val -u http://[their-ip-address]
 ```
 NOTE: Don't forget `http://`
 
+# 3. Wait
 
-# 3. Start 0L services
+Your `miner` will produce a proof which is needed to create an account. This will take 10-15 minutes.
 
-For the next step, you will run an app within `tmux`, a terminal multiplexer, to keep it running in background.
+# 4. Start 0L services
 
 The `start` subcommand will run `pilot` app which continuously checks node and miner state and changes nodes. 
 
@@ -76,7 +77,7 @@ Go to: `http://[your-ip-address]:3030`
 
 ##### Troubleshooting: If no page loads here, you may not have port `3030` open to the public.
 
-# 4. Create account on chain
+# 5. Create account on chain
 
 Have someone (with GAS) submit the account creation on chain.  
 
