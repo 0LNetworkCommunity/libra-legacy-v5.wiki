@@ -27,7 +27,7 @@ The important feature of this file is that it is essentially identical to the st
 
 2. Run the stdlib compiler to include stdlib with the dummy function in Upgrade.
 
-`ol/util/build-diem-framework.sh`
+`ol/util/build-stdlib.sh`
 
 3. Create a concatenated stdlib.mv file.
 
@@ -41,4 +41,4 @@ The important feature of this file is that it is essentially identical to the st
 
 5. Important, you must now *comment away* the foo() code again in Upgrade.move.
 6. Rebuild stdlib again.  Otherwise the e2e test will be starting from an stdlib which includes foo(), when it should not.  
-`ol/util/build-diem-framework.sh`
+`ol/util/build-stdlib.sh`
