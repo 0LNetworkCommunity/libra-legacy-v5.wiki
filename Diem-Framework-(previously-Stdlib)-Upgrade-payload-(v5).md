@@ -6,7 +6,7 @@ Generate a stdlib file which can be used in the Upgrade Oracle.
 
 You need a newly compiled stdlib, otherwise you risk using stale code.
 
- `ol/util/build-stdlib.sh`
+ `ol/util/build-diem-framework.sh`
  
 #### 2. Create a concatenated stdlib.mv file.
 
@@ -27,7 +27,7 @@ The important feature of this file is that it is essentially identical to the st
 
 2. Run the stdlib compiler to include stdlib with the dummy function in Upgrade.
 
-`ol/util/build-stdlib.sh`
+`ol/util/build-diem-framework.sh`
 
 3. Create a concatenated stdlib.mv file.
 
@@ -41,4 +41,4 @@ The important feature of this file is that it is essentially identical to the st
 
 5. Important, you must now *comment away* the foo() code again in Upgrade.move.
 6. Rebuild stdlib again.  Otherwise the e2e test will be starting from an stdlib which includes foo(), when it should not.  
-`ol/util/build-stdlib.sh`
+`ol/util/build-diem-framework.sh`
