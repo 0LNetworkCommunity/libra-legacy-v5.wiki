@@ -6,7 +6,7 @@ Generate a stdlib file which can be used in the Upgrade Oracle.
 
 You need a newly compiled stdlib, otherwise you risk using stale code.
 
- `ol/util/build-diem-framework.sh`
+ `ol/util/build-stdlib.sh`
  
 #### 2. Create a concatenated stdlib.mv file.
 
