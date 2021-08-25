@@ -36,7 +36,7 @@ The important feature of this file is that it is essentially identical to the st
 
 3. Create a concatenated stdlib.mv file: `ol/util/create-upgrade-payload.sh`.  
    This should write a stdlib file to `stdlib/staged/stdlib.mv`  
-   Check: Open `stdlib.mv` as text and search/verify both `ol_oracle_upgrade_foo_tx` and `foo` words exist.
+   Check: Open `stdlib.mv` as text and search/verify both `ol_oracle_upgrade_foo_tx` and `foo` exist (in different lines).
 
 4. Copy `fn encode_ol_oracle_upgrade_foo_tx_script_function()` from `sdk/transaction-builder/src/stdlib.rs` into `ol_oracle_setup.rs`
 
