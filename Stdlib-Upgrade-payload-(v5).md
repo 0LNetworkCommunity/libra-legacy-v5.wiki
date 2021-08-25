@@ -16,10 +16,13 @@ You need a newly compiled stdlib, otherwise you risk using stale code.
 
 
 ## e2e Testing
+
+`cargo test -p language-e2e-testsuite -- --nocapture test_successful_upgrade_txs`  
+
 The e2e test simulates the oracle process, by updating the stdlib to include a new function, foo(). 
 
-Note:  
-The following steps are required when there is a major change in move-stdlib or Move lang etc.. (e.g. upgrade to new diem-core version).
+**Note:** 
+The following steps are required when there is a major change in move-stdlib or Move lang etc.. (e.g. upgrade to new diem-core version). Otherwise, this test expected to pass without any code/file change.
 
 ### Generate fixtures.
 On every major Stdlib refactor (including renaming of *resource structs*), new fixtures for e2e tests need to be generated.
