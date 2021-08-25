@@ -13,6 +13,14 @@ Settings for the host:
 - You need to set a *static* IP address for that host.
 - You need to open ports 6179, 6180, 8080, 3030 on the host
 
+
+6179, 6180 should be open to all, it's for consensus and uses noise encryption. 
+
+3030 is for your web dashboard, so could just be your home ip if it's fixed.
+
+8080 is for json RPC, you may not need this unless you want to send tx from a client to that node.
+
+
 ## 1. Set up a host
 These instructions target Ubuntu.
 
