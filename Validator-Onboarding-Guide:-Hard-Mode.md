@@ -47,7 +47,7 @@ sudo make deps
 source ~/.bashrc
 ```
 
-Alternatively: follow the steps in `util/setup.sh` 
+Alternatively: follow the steps in `ol/util/setup.sh` 
 
 For more details: https://github.com/OLSF/libra/wiki/OS-Dependencies
 
