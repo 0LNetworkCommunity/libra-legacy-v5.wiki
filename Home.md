@@ -3,7 +3,9 @@ Updated: Dec 20 2021
 
 This document summarizes all the Eng projects in a human-readable format sorted by priority and objective. See Project board for details on each task: https://github.com/OLSF/libra/projects/6
 
-### Looking for Documentation?
+Help Requested: Hustle Karma coordinators can turn these actions into Karma Tasks with bounties.
+
+### Are you Looking for Documentation?
 Documentation Does not exist in the Wiki, it's in the `./ol/documentation` folder of the repo.
 
 For a general overview: https://github.com/OLSF/libra#readme
@@ -11,10 +13,6 @@ For a general overview: https://github.com/OLSF/libra#readme
 Or visit the documentation folders:
 * https://github.com/OLSF/libra/tree/main/ol/documentation/core-devs
 * https://github.com/OLSF/libra/tree/main/ol/documentation/node-ops
-
-# ENG Working Group Priorities
-
-Help Requested: Hustle Karma coordinators can turn these actions into Karma Tasks with bounties.
 
 # Strategic Priorities (sorted)
 1. Make Network Reliable
