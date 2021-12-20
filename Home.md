@@ -1,4 +1,7 @@
-# 0L Projects
+# 0L Roadmap
+Updated: Dec 20 2021
+
+This document summarizes all the Eng projects in a human-readable format sorted by priority and objective. See Project board for details on each task: https://github.com/OLSF/libra/projects/6
 
 ### Looking for Documentation?
 Documentation Does not exist in the Wiki, it's in the `./ol/documentation` folder of the repo.
@@ -10,10 +13,6 @@ Or visit the documentation folders:
 * https://github.com/OLSF/libra/tree/main/ol/documentation/node-ops
 
 # ENG Working Group Priorities
-Updated: Dec 20 2021
-
-# What
-This document summarizes all the Eng projects in a human readable format sorted by priority and objective. See Project board for details on each task: https://github.com/OLSF/libra/projects/6
 
 Help Requested: Hustle Karma coordinators can turn these actions into Karma Tasks with bounties.
 
