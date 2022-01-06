@@ -18,7 +18,7 @@ Or visit the documentation folders:
 1. Make Network Reliable
 2. Redirect efforts of volunteers away from operating infrastructure into productive labor
 3. Make Carpe part of security model and participatory
-4. Connecting assets from between chains
+4. Cross chain interfaces
 
 # Network Reliability
 
