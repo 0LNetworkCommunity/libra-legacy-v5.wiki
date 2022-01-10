@@ -102,7 +102,9 @@ Goal: Make Validators into DAOs ("teams"), and decentralize the responsibility a
 Goal: allow assets to flow between chains.
 
 1. Ethereum Bridge
-https://docs.google.com/document/d/1jGj4PZSqYMMmOfLnPS-SCZ_hzmUfRt608pfeE_1jKVw/edit?usp=sharing
+High level definitions:
+https://docs.google.com/document/d/1jGj4PZSqYMMmOfLnPS-SCZ_hzmUfRt608pfeE_1jKVw
+
     1. Eth development environment
     1. Eth Merkle solidity POC (from Optics)
     1. Bridge orchestrator POC
