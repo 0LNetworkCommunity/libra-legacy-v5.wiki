@@ -82,7 +82,7 @@ Goal: Carpe is in Alpha mode. Moving to a wider beta release requires reliabilit
 
 1. PRIORITY error reliability: every action should have a corresponding human readable error, and UI for the error.
 Every account action should have a UX to confirm that the action will take place. No silent actions.
-Carpe being disconnected from a fullnode doesn't show any UI presently. Need a separate interface which shows it cannot connect to the network.
+Carpe being disconnected from a fullnode doesn't show any UI presently. Need a separate interface which shows it cannot connect to the network. https://github.com/OLSF/libra/issues/933
 1. Mac OSX keychain access is being requested after every proof. Users may have mining interrupted and be unaware.
 1. Over the Air upgrades: deploy changes across code 
 1. Move repo to /libra: It's too difficult to manage separate repos.
