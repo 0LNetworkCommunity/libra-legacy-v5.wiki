@@ -26,6 +26,16 @@ Documentation lives in the `./ol/documentation` folder of the repo.
 
 # Redirect Time of Contributors
 
+## Off-Chain Infrastructure
+1. Rex Testnet: 
+    1. Identify "managers" of Rex, which will provide nodes
+    1. Patch `make` scripts for deploying Rex
+    1. Turn `make` scripts into Rust programs for starting network
+
+1. Epoch Archive
+   1. Grant more users ability to write to epoch-archive
+   1. Patch `make` tooling
+
 ##  Node Ops Automation
 Goal: people have a limited amount of time to spend on 0L. We want to direct those efforts to productive uses. Managing Node downtime is not a productive use.
 
