@@ -3,46 +3,26 @@ Updated: Dec 20 2021
 
 This document summarizes all the Eng projects in a human-readable format sorted by priority and objective. See Project board for details on each task: https://github.com/OLSF/libra/projects/6
 
-Help Requested: Hustle Karma coordinators can turn these actions into Karma Tasks with bounties.
+### Looking for the Documentation?
+Documentation lives in the `./ol/documentation` folder of the repo.
+* general overview: https://github.com/OLSF/libra#readme
+* core devs: https://github.com/OLSF/libra/tree/main/ol/documentation/core-devs
+* operators: https://github.com/OLSF/libra/tree/main/ol/documentation/node-ops
 
-### Are you Looking for Documentation?
-Documentation Does not exist in the Wiki, it's in the `./ol/documentation` folder of the repo.
+# Strategic Priorities Q1 2022 (sorted)
 
-For a general overview: https://github.com/OLSF/libra#readme
-
-Or visit the documentation folders:
-* https://github.com/OLSF/libra/tree/main/ol/documentation/core-devs
-* https://github.com/OLSF/libra/tree/main/ol/documentation/node-ops
-
-# Strategic Priorities (sorted)
 1. Make Network Reliable
 2. Redirect efforts of volunteers away from operating infrastructure into productive labor
 3. Make Carpe part of security model and participatory
 4. Cross chain interfaces
+5. Catch up to upstream Diem
 
 # Network Reliability
 
-## Debugging Dec Incident
-1. Determine what in Diem upstream causes TX Script invariants from leading to resource exhaustion. 
-    1. Is there something specific to script prologue invariants? 
-    1. Is keeping the TX in mempool a problem? (patched)
-    1. Mempool Resubmissions? (patched)
-
-## Upgrade Oracle Refactor
-Goal: Upgrade oracle has instability when transactions are submitted concurrently with Upgrade Tick
-
-1. Upgrades should issue a reconfiguration.
-    1. Possibly the Rust code for end of epoch reconfiguration could optionally run upgrades if there are payloads.
-
 ## Update Error Reporting
-Revert to the Diem standard of error reporting in Move (requires network upgrade)
-How to make the the Functional tests useful (change diem_vm/errors)
-Create 0L error parser in ol/types, to use throughout tooling (including Carpe)
-
-# Upstream Merge 1.4
-Goal: pull in the latest major version changes from Diem.
-Finalize Merge
-QA
+- Revert to the Diem standard of error reporting in Move (requires network upgrade)
+- How to make the the Functional tests useful (change diem_vm/errors)
+- Create 0L error parser in ol/types, to use throughout tooling (including Carpe)
 
 # Redirect Time of Contributors
 
@@ -109,6 +89,11 @@ https://docs.google.com/document/d/1jGj4PZSqYMMmOfLnPS-SCZ_hzmUfRt608pfeE_1jKVw
     1. Eth Merkle solidity POC (from Optics)
     1. Bridge orchestrator POC
     1. Merge Secp and keccak hashes (figure out deployment path)
+
+# Upstream Merge v6
+Goal: pull in the latest major version changes from Diem.
+Finalize Merge
+QA
 
 
 
